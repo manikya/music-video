@@ -2,7 +2,6 @@
 .DS_Store
 .venv/
 .idea/
-.claude/
 node_modules/
 dist/
 __pycache__/
