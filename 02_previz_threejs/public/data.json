@@ -1,0 +1,8874 @@
+{
+ "version": 6,
+ "title_si": "තහනම් පෙමකට බැඳුණු",
+ "title_en": "Forbidden Love",
+ "duration": 227.976688,
+ "fps": 24,
+ "characters": {
+  "M": {
+   "label": "[MALE]",
+   "card_color": "#6fa8ff",
+   "identity": "30-year-old Sri Lankan man, warm brown skin, oval face, short neatly styled black hair, light even beard stubble, dark brown deep-set eyes\n",
+   "wardrobe": "cream cotton shirt and dark trousers",
+   "default": "outdoor",
+   "looks": [
+    {
+     "name": "outdoor",
+     "glb": "M",
+     "text": "cream cotton shirt and dark trousers",
+     "shots": [
+      "01A",
+      "01D",
+      "04A",
+      "04C",
+      "04D",
+      "05A",
+      "05B",
+      "05C",
+      "05C2",
+      "05C3",
+      "05D",
+      "08B",
+      "08C",
+      "08E",
+      "10A"
+     ]
+    },
+    {
+     "name": "home",
+     "glb": "M_home",
+     "text": "white or striped cotton sarong and a plain white short-sleeved shirt",
+     "shots": [
+      "02A1",
+      "02A2",
+      "03A",
+      "06B",
+      "07B",
+      "07D",
+      "07E",
+      "11A",
+      "11B"
+     ]
+    }
+   ],
+   "props": "silver round-face wristwatch on left wrist, plain gold wedding band on left ring finger"
+  },
+  "F": {
+   "label": "[FEMALE]",
+   "card_color": "#ff7a8a",
+   "identity": "22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes\n",
+   "wardrobe": "deep maroon silk saree with a gold border, fitted short-sleeved blouse",
+   "default": "formal",
+   "looks": [
+    {
+     "name": "formal",
+     "glb": "F_saree",
+     "text": "deep maroon silk saree with a gold border, fitted short-sleeved blouse",
+     "shots": [
+      "02B1",
+      "02B2",
+      "08A",
+      "08C",
+      "08D",
+      "09A"
+     ]
+    },
+    {
+     "name": "fantasy",
+     "glb": "F_saree_gold",
+     "text": "soft gold/cream saree with a red border",
+     "shots": [
+      "05A",
+      "05B",
+      "05C",
+      "05C2",
+      "05C3",
+      "05D"
+     ]
+    },
+    {
+     "name": "everyday",
+     "glb": "F_day",
+     "text": "simple off-white cotton long skirt and blouse, or an ankle-length cotton frock with a muted print",
+     "shots": [
+      "01C",
+      "03B",
+      "03C",
+      "03D",
+      "04B",
+      "04C",
+      "04E",
+      "07A",
+      "07C",
+      "10B",
+      "10C",
+      "10D",
+      "10E",
+      "10E2",
+      "10F"
+     ]
+    },
+    {
+     "name": "nightdress",
+     "glb": "F_night",
+     "text": "simple long pale cotton nightdress",
+     "shots": [
+      "06A"
+     ]
+    }
+   ],
+   "props": "small gold stud earrings (no ring, no wedding band)"
+  },
+  "D": {
+   "label": "[DAUGHTER]",
+   "card_color": "#f2c46d",
+   "identity": "his daughter, about 6 years old; warm brown skin, round cheerful face, big dark eyes, black hair in a neat high ponytail; her face is shown; playful and affectionate\n",
+   "wardrobe": "simple cotton frock",
+   "default": "home",
+   "looks": [
+    {
+     "name": "home",
+     "glb": "D",
+     "text": "pale-yellow cotton frock with a small coral flower print, barefoot, black hair in a neat high ponytail",
+     "shots": [
+      "11A",
+      "11B"
+     ]
+    }
+   ]
+  },
+  "S": {
+   "label": "[SON]",
+   "card_color": "#8fb8e0",
+   "identity": "his little son, about 3 years old; warm brown skin, round chubby cheeks, big dark eyes, short black hair; his face is shown; shy and sweet\n",
+   "wardrobe": "small cotton shirt and shorts",
+   "default": "home",
+   "looks": [
+    {
+     "name": "home",
+     "glb": "S",
+     "text": "small pale-blue cotton shirt and dark-blue shorts, barefoot, short black hair",
+     "shots": [
+      "11A",
+      "11B"
+     ]
+    }
+   ]
+  },
+  "P": {
+   "label": "[MOTHER]",
+   "card_color": "#9aa3ad",
+   "identity": "her mother. Never show her face. Only a hand and shoulder, or out of focus",
+   "wardrobe": "muted green/grey cotton saree with blouse",
+   "default": "all",
+   "looks": [
+    {
+     "name": "all",
+     "glb": "P_saree",
+     "text": "muted green/grey cotton saree with blouse",
+     "shots": [
+      "02B1",
+      "08A",
+      "08C",
+      "08D"
+     ]
+    }
+   ]
+  },
+  "W": {
+   "label": "[WIFE]",
+   "card_color": "#9aa3ad",
+   "identity": "his wife, early 30s, warm and loving; her face is shown. Kind eyes, an easy smile, dark hair in a bun; a loving partner in a happy marriage, never cold or distant\n",
+   "wardrobe": "lavender cotton dress",
+   "default": "home",
+   "looks": [
+    {
+     "name": "home",
+     "glb": "W_home",
+     "text": "lavender cotton dress",
+     "shots": [
+      "06B",
+      "11A",
+      "11B"
+     ]
+    },
+    {
+     "name": "gathering",
+     "glb": "W_saree",
+     "text": "elegant teal/blue silk saree with blouse",
+     "shots": [
+      "08B"
+     ]
+    }
+   ]
+  }
+ },
+ "palette": {
+  "intro": {
+   "tones": [
+    "#1b2340",
+    "#0d1a22"
+   ],
+   "grade": "indigo and teal, one small amber practical"
+  },
+  "hook": {
+   "tones": [
+    "#14202c",
+    "#3a2a18"
+   ],
+   "grade": "cool moonlight vs warm tungsten, amber is longing"
+  },
+  "chorus1": {
+   "tones": [
+    "#1a2438",
+    "#0a1420"
+   ],
+   "grade": "moon-silver and navy, no warmth"
+  },
+  "interlude1": {
+   "tones": [
+    "#4a5a50",
+    "#2c3a2e"
+   ],
+   "grade": "mist green, wet earth, muted tea-leaf gold"
+  },
+  "fantasy": {
+   "tones": [
+    "#e0a85a",
+    "#7a5530"
+   ],
+   "grade": "honey gold, cream, halation, soft flare"
+  },
+  "verse1_end": {
+   "tones": [
+    "#1a2230",
+    "#0c1018"
+   ],
+   "grade": "cold desaturated blue-black"
+  },
+  "interlude2": {
+   "tones": [
+    "#2a1a0a",
+    "#050403"
+   ],
+   "grade": "black with a single amber flame"
+  },
+  "verse2": {
+   "tones": [
+    "#3a2a1a",
+    "#0f1c24"
+   ],
+   "grade": "warm lantern bokeh trapped in cool teal evening"
+  },
+  "rain": {
+   "tones": [
+    "#2a3644",
+    "#141c24"
+   ],
+   "grade": "slate blue drizzle, amber streetlamp orbs"
+  },
+  "final": {
+   "tones": [
+    "#4a3a6a",
+    "#c98a7a"
+   ],
+   "grade": "violet-blue opening to pale rose-gold, quiet, not happy"
+  },
+  "outro": {
+   "tones": [
+    "#e8c2a0",
+    "#9a8a7a"
+   ],
+   "grade": "pale peach, silver wet sand, fading gold"
+  }
+ },
+ "lyrics": [
+  {
+   "start": 26,
+   "end": 33.5,
+   "text": "තහනම් පෙමකට බැඳුණු සුපෙම් යුවතී",
+   "en": "Bound to a forbidden love, dear maiden",
+   "who": "M"
+  },
+  {
+   "start": 34,
+   "end": 39,
+   "text": "අප අපම රවටනා...",
+   "en": "We deceive ourselves…",
+   "who": "F"
+  },
+  {
+   "start": 39,
+   "end": 45,
+   "text": "නිම් හිම් නැති දුර සිතුම් සාගරේ",
+   "en": "In an endless ocean of distant thoughts",
+   "who": "M"
+  },
+  {
+   "start": 45,
+   "end": 50,
+   "text": "නිම් හිම් නැති දුර සිතුම් සාගරේ",
+   "en": "In an endless ocean of distant thoughts",
+   "who": "M"
+  },
+  {
+   "start": 50,
+   "end": 54.5,
+   "text": "රළ පෙළ ඉකි ගසනා",
+   "en": "The waves sob",
+   "who": "F"
+  },
+  {
+   "start": 54.5,
+   "end": 59.5,
+   "text": "රැය නොනිදා ගෙවුනා",
+   "en": "The night passed sleepless",
+   "who": "F"
+  },
+  {
+   "start": 84,
+   "end": 94,
+   "text": "මා හමුවූවා නම් බිරිඳක් වී ජීවන ගමනේ",
+   "en": "Had I met you as a wife on life's journey",
+   "who": "F"
+  },
+  {
+   "start": 94,
+   "end": 103,
+   "text": "මිහිරි මෙවන් මතක පෙළක් නෑ හද සන්තානේ",
+   "en": "There'd be no such sweet memories in my heart",
+   "who": "M"
+  },
+  {
+   "start": 103,
+   "end": 108,
+   "text": "මා අද තනි යහනේ",
+   "en": "Today I lie on a lonely bed",
+   "who": "F"
+  },
+  {
+   "start": 108,
+   "end": 112.5,
+   "text": "මා හද අන් තුරුලේ",
+   "en": "My heart is in another's embrace",
+   "who": "M"
+  },
+  {
+   "start": 137,
+   "end": 148,
+   "text": "රහසින් බැඳුනා නම් කවුරුවත් ජීවන ගමනේ",
+   "en": "If someone binds themselves in secret on life's journey",
+   "who": "F"
+  },
+  {
+   "start": 148,
+   "end": 157,
+   "text": "නුහුරු හැඟුම් සලිත සිතුම් මා හද කළඹාවී",
+   "en": "Unfamiliar feelings, trembling thoughts stir my heart",
+   "who": "M"
+  },
+  {
+   "start": 157,
+   "end": 161,
+   "text": "නුහුරට හුරු හුළඟේ",
+   "en": "In a wind grown used to the unfamiliar",
+   "who": "F"
+  },
+  {
+   "start": 161,
+   "end": 165.5,
+   "text": "එහෙමයි හිත් හැඬුවේ",
+   "en": "That is how our hearts wept",
+   "who": "M"
+  },
+  {
+   "start": 165.5,
+   "end": 173,
+   "text": "තහනම් පෙමකට බැඳුණු සුපෙම් යුවතී",
+   "en": "Bound to a forbidden love, dear maiden",
+   "who": "M"
+  },
+  {
+   "start": 173,
+   "end": 178,
+   "text": "අප අපම රවටනා...",
+   "en": "We deceive ourselves…",
+   "who": "F"
+  },
+  {
+   "start": 178,
+   "end": 184,
+   "text": "නිම් හිම් නැති දුර සිතුම් සාගරේ",
+   "en": "In an endless ocean of distant thoughts",
+   "who": "M"
+  },
+  {
+   "start": 184,
+   "end": 189,
+   "text": "නිම් හිම් නැති දුර සිතුම් සාගරේ",
+   "en": "In an endless ocean of distant thoughts",
+   "who": "M"
+  },
+  {
+   "start": 189,
+   "end": 194.5,
+   "text": "රළ පෙළ ඉකි ගසනා",
+   "en": "The waves sob",
+   "who": "F"
+  },
+  {
+   "start": 194.5,
+   "end": 199.5,
+   "text": "රැය නොනිදා ගෙවුනා",
+   "en": "The night passed sleepless",
+   "who": "F"
+  }
+ ],
+ "shots": [
+  {
+   "id": "01A",
+   "scene": 1,
+   "section": "intro",
+   "title": "Cold open — the last chord",
+   "t0": 0,
+   "t1": 5,
+   "lens": 50,
+   "aspect": "2.39",
+   "move": "static, then a slow tilt up from his hands on the keys to his face",
+   "action": "his fingers lift off the last chord on the keys of an old upright piano standing on the cliff edge at violet dawn, a handwritten song sheet on the music stand; the camera tilts up to his face, eyes closed; hard cut to black water",
+   "viral": true,
+   "set": "coast",
+   "variant": null,
+   "time": "predawn",
+   "light": {
+    "key": {
+     "type": "dir",
+     "pos": [
+      -6,
+      4,
+      -14
+     ],
+     "target": [
+      24.6,
+      26.4,
+      1
+     ],
+     "color": "#ffb48a",
+     "intensity": [
+      [
+       0,
+       3.5
+      ],
+      [
+       0.5,
+       3.5
+      ],
+      [
+       1,
+       0.15
+      ]
+     ]
+    },
+    "rim": {
+     "type": "spot",
+     "pos": {
+      "behind": "M",
+      "d": 2.5,
+      "side": 1.3,
+      "up": 0.1
+     },
+     "target": "M@1.35",
+     "color": "#ff9c7a",
+     "intensity": [
+      [
+       0,
+       0
+      ],
+      [
+       0.5,
+       0
+      ],
+      [
+       1,
+       4
+      ]
+     ],
+     "angle": 50,
+     "penumbra": 1,
+     "distance": 20
+    },
+    "practicals": [
+     {
+      "type": "point",
+      "pos": [
+       26.8,
+       26.45,
+       2.25
+      ],
+      "color": "#ffb060",
+      "intensity": 0.6,
+      "distance": 3,
+      "flicker": 0.2
+     }
+    ],
+    "ambient": {
+     "key": 0.8,
+     "hemi": [
+      [
+       0,
+       1.5
+      ],
+      [
+       0.55,
+       1.5
+      ],
+      [
+       1,
+       0.3
+      ]
+     ]
+    },
+    "exposure": 3.4,
+    "grade": "dawn_violet",
+    "bloom": {
+     "strength": 0.2,
+     "threshold": 3
+    }
+   },
+   "sky": null,
+   "cam": {
+    "lens": 50,
+    "focus": 1.4,
+    "focusTo": 1.9,
+    "fstop": 3.2,
+    "keys": [
+     [
+      0,
+      [
+       27.55,
+       25.85,
+       3.25
+      ],
+      [
+       26.85,
+       25.78,
+       2
+      ]
+     ],
+     [
+      0.55,
+      [
+       27.5,
+       25.9,
+       3.2
+      ],
+      [
+       26.9,
+       25.85,
+       2
+      ]
+     ],
+     [
+      0.85,
+      [
+       27.2,
+       26.1,
+       3
+      ],
+      [
+       27.35,
+       26.4,
+       2
+      ]
+     ],
+     [
+      1,
+      [
+       27.1,
+       26.15,
+       2.95
+      ],
+      [
+       27.35,
+       26.5,
+       2
+      ]
+     ]
+    ]
+   },
+   "frame": {
+    "who": "M",
+    "size": "cu",
+    "eyes": [
+     [
+      0,
+      -0.28
+     ],
+     [
+      0.55,
+      -0.2
+     ],
+     [
+      0.85,
+      0.4
+     ],
+     [
+      1,
+      0.42
+     ]
+    ]
+   },
+   "crop": [
+    "first",
+    "mid"
+   ],
+   "figs": [
+    {
+     "who": "M",
+     "at": [
+      27.35,
+      25,
+      2
+     ],
+     "yaw": -90,
+     "poses": [
+      [
+       0,
+       "sit+piano-play"
+      ],
+      [
+       0.3,
+       "sit+piano-play"
+      ],
+      [
+       0.45,
+       "sit+piano-lift"
+      ],
+      [
+       0.7,
+       "sit+piano-lift+head-up"
+      ]
+     ],
+     "face": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       0.55,
+       "neutral"
+      ],
+      [
+       0.8,
+       "eyes-closed"
+      ]
+     ],
+     "model": "M"
+    }
+   ],
+   "props": [
+    {
+     "type": "piano",
+     "at": [
+      26.45,
+      25,
+      2
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    },
+    {
+     "type": "piano_bench",
+     "at": [
+      27.35,
+      25,
+      2
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    },
+    {
+     "type": "song_sheet",
+     "on": "piano",
+     "mount": "stand",
+     "flutter": 0.4
+    }
+   ],
+   "fx": {
+    "noPalms": true
+   },
+   "info": {
+    "fn": "hook",
+    "frame": "medium close-up, against open sky",
+    "why": "one unexplained image asks the question the film answers at 2:45",
+    "location": "cliff_piano",
+    "start_frame": "His fingers rest on the keys of an old upright piano on a cliff edge against violet pre-dawn sky, a handwritten song sheet with unreadable marks on the music stand, rose light at the horizon",
+    "pressure": "wind gusting up from below, lifting the corner of the song sheet and pulling at his shirt cuff",
+    "micro": "the last chord keeps ringing for an instant after his fingers leave the keys; the sheet corner flutters",
+    "motif": "the song (flash-forward to 10A)",
+    "light": "pre-dawn violet sky, rose at the horizon, the first light on the old piano's worn wood and keys",
+    "sound": "wind, the last piano chord ringing out, then the first piano notes of the song land on the cut",
+    "end_frame": "his face, eyes closed, above the piano against violet sky, the song sheet at the frame edge",
+    "risk": "low-medium (one man, one piano, one sheet; simple chord shape, handwriting unreadable)"
+   },
+   "note": "cold open on the cliff, the last chord lifts off the keys of the old upright (song sheet on the stand), then a tilt and push up to his face in silhouette against the violet dawn, eyes closed; flash-forward of the 10A dawn"
+  },
+  {
+   "id": "01B",
+   "scene": 1,
+   "section": "intro",
+   "title": "The coast",
+   "t0": 5,
+   "t1": 11,
+   "lens": 24,
+   "aspect": "2.39",
+   "move": "slow drone push-in with a 5° down-tilt toward the shoreline",
+   "action": "swells roll toward a curved cove of black boulders; palms sway on the headland",
+   "viral": false,
+   "set": "coast",
+   "variant": null,
+   "time": "bluehour",
+   "light": {
+    "ambient": {
+     "key": 0.8
+    },
+    "practicals": [
+     {
+      "type": "point",
+      "pos": [
+       40,
+       26.6,
+       9.5
+      ],
+      "color": "#ffb35c",
+      "intensity": 400,
+      "distance": 40
+     }
+    ],
+    "grade": "moon_blue"
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     -70,
+     46,
+     62
+    ],
+    "to": [
+     -48,
+     36,
+     44
+    ],
+    "look": [
+     8,
+     6,
+     -6
+    ],
+    "lookTo": [
+     14,
+     10,
+     0
+    ]
+   },
+   "frame": null,
+   "crop": null,
+   "figs": [],
+   "props": [],
+   "fx": {},
+   "info": {
+    "fn": "establish",
+    "frame": "extreme wide aerial",
+    "why": "the camera approaches the place where everything happens",
+    "location": "coast",
+    "start_frame": "An extreme-wide aerial shows black swells, a curved cove of boulders, wind-bent palms, and one tiny amber window on the upper-right headland beneath indigo sky",
+    "pressure": "low coastal mist drifting over the water",
+    "micro": "one palm frond whips across the line of the lit window",
+    "motif": "water; a single amber window on the headland, tiny in frame",
+    "light": "deep indigo sky, thin amber line on the horizon",
+    "sound": "flute enters",
+    "end_frame": "the cove fills the frame, the lit window small on the headland at upper right",
+    "risk": "low"
+   },
+   "note": ""
+  },
+  {
+   "id": "01C",
+   "scene": 1,
+   "section": "intro",
+   "title": "A figure on the sand",
+   "t0": 11,
+   "t1": 17,
+   "lens": 35,
+   "aspect": "2.39",
+   "move": "static",
+   "action": "far down the wet beach a woman stands still at the waterline; the end of her saree lifts in the wind",
+   "viral": false,
+   "set": "coast",
+   "variant": null,
+   "time": "bluehour",
+   "light": {
+    "key": {
+     "type": "spot",
+     "pos": {
+      "behind": "F",
+      "d": -3,
+      "side": -2,
+      "up": 1.2
+     },
+     "target": "F",
+     "color": "#9db4e8",
+     "intensity": 14,
+     "angle": 40,
+     "penumbra": 0.9,
+     "distance": 15
+    },
+    "rim": {
+     "type": "spot",
+     "pos": {
+      "behind": "F",
+      "d": 3,
+      "side": 1,
+      "up": 1.2
+     },
+     "target": "F",
+     "color": "#ffb060",
+     "intensity": 25,
+     "angle": 34,
+     "penumbra": 0.9,
+     "distance": 15
+    },
+    "grade": "moon_blue",
+    "bloom": {
+     "strength": 0.25,
+     "threshold": 1.5
+    }
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     -9,
+     0.6,
+     7.5
+    ],
+    "look": [
+     -2,
+     1,
+     0.6
+    ],
+    "focus": "F",
+    "fstop": 2.8
+   },
+   "frame": null,
+   "crop": null,
+   "figs": [
+    {
+     "who": "F",
+     "at": [
+      -2,
+      0,
+      1.2
+     ],
+     "yaw": 180,
+     "pose": "stand",
+     "model": "F_day"
+    }
+   ],
+   "props": [],
+   "fx": {},
+   "info": {
+    "fn": "establish",
+    "frame": "wide, low near the sand",
+    "why": "the space is still; only the wind and her saree move",
+    "location": "coast",
+    "start_frame": "In a low wide view, a tiny woman stands at the waterline in profile, her saree end held sideways by wind above mirror-wet sand and shallow foam",
+    "pressure": "wind flattening the shallow foam, wet sand reflecting the sky",
+    "micro": "she doesn't move while everything around her does",
+    "motif": "water at her feet",
+    "light": "blue hour silhouette, no face visible",
+    "sound": "waves, flute phrase",
+    "end_frame": "tiny silhouette, the saree end streaming sideways",
+    "risk": "low (silhouette, identity not needed)"
+   },
+   "note": ""
+  },
+  {
+   "id": "01D",
+   "scene": 1,
+   "section": "intro",
+   "title": "The lit window",
+   "t0": 17,
+   "t1": 26,
+   "lens": 50,
+   "aspect": "2.39",
+   "move": "slow push-in from the house on the headland to the rain-streaked window",
+   "action": "an old walauwa house on the headland, one window lit warm amber; the first raindrops streak past; we push in until rain runs down the pane and a blurred man sits at a desk behind it, still",
+   "viral": false,
+   "set": "coast",
+   "variant": null,
+   "time": "bluehour",
+   "light": {
+    "practicals": [
+     {
+      "type": "point",
+      "pos": [
+       38.8,
+       26.6,
+       8
+      ],
+      "color": "#ffa44a",
+      "intensity": 70,
+      "distance": 40,
+      "flicker": 0.05
+     }
+    ],
+    "ambient": {
+     "key": 0.6
+    },
+    "grade": "moon_blue",
+    "bloom": {
+     "strength": 0.3,
+     "threshold": 1
+    }
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     21,
+     26.2,
+     17
+    ],
+    "to": [
+     32.5,
+     26.5,
+     10.8
+    ],
+    "look": [
+     40,
+     26.6,
+     8
+    ],
+    "ease": "inout"
+   },
+   "frame": null,
+   "crop": null,
+   "figs": [],
+   "props": [],
+   "fx": {
+    "rain": [
+     [
+      0,
+      0.1
+     ],
+     [
+      0.4,
+      0.5
+     ]
+    ]
+   },
+   "info": {
+    "fn": "pressure",
+    "frame": "wide exterior, ending medium at the glass",
+    "why": "the rain arrives and the camera moves toward the person behind the only light",
+    "location": "his_house",
+    "start_frame": "A wide blue-night exterior frames the old headland house, palms and first rain visible around one warm amber window containing a blurred seated male silhouette",
+    "pressure": "rain starting, wind in the palms beside the house, drops sliding down the cold glass",
+    "micro": "a shadow crosses the amber window and stops; behind the glass his silhouette exhales, shoulders drop",
+    "motif": "amber = longing; rain on his glass (recurring)",
+    "light": "cool blue night, single warm window; amber lamp inside, blue outside",
+    "sound": "rain rising under the piano, then rain on glass as the piano resolves into the first vocal",
+    "end_frame": "the glass fills the frame, his shape soft behind the drops",
+    "risk": "low (generate as two clips — exterior window, then glass push)"
+   },
+   "note": "merged with old 01E; the AI pass continues the push through the glass to his blurred shape at the desk"
+  },
+  {
+   "id": "02A1",
+   "scene": 2,
+   "section": "hook",
+   "title": "Rain on his glass",
+   "t0": 26,
+   "t1": 30,
+   "lens": 50,
+   "aspect": "2.39",
+   "move": "slow dolly push-in",
+   "action": "he sits at his old upright piano in front of the rain-streaked window and plays a quiet phrase, then lifts his hands from the keys and slowly exhales, looking toward the dark sea; he is alone",
+   "viral": false,
+   "set": "his_room",
+   "variant": null,
+   "time": "night",
+   "light": {
+    "key": {
+     "type": "spot",
+     "pos": [
+      -2.15,
+      1.58,
+      -0.2
+     ],
+     "target": "M@1.25",
+     "color": "#ffb070",
+     "intensity": 3.2,
+     "angle": 60,
+     "penumbra": 0.9,
+     "distance": 8
+    },
+    "fill": {
+     "type": "spot",
+     "pos": [
+      0,
+      2.2,
+      -1.9
+     ],
+     "target": "M@1.3",
+     "color": "#7f97c8",
+     "intensity": 3,
+     "angle": 55,
+     "penumbra": 1,
+     "distance": 9
+    },
+    "rim": {
+     "type": "spot",
+     "pos": [
+      -0.2,
+      1.9,
+      -0.7
+     ],
+     "target": "M@1.4",
+     "color": "#ffbf80",
+     "intensity": 2.5,
+     "angle": 40,
+     "penumbra": 1
+    },
+    "exposure": 0.8,
+    "grade": "warm_amber"
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     -1.6,
+     1.3,
+     1.15
+    ],
+    "to": [
+     -1.55,
+     1.3,
+     0.7
+    ],
+    "look": [
+     -1.55,
+     1.2,
+     -0.7
+    ],
+    "focus": "M",
+    "fstop": 2.8,
+    "lens": 50
+   },
+   "frame": null,
+   "crop": null,
+   "figs": [
+    {
+     "who": "M",
+     "at": [
+      -1.25,
+      0,
+      -0.7
+     ],
+     "yaw": -90,
+     "poses": [
+      [
+       0,
+       "sit+piano-play"
+      ],
+      [
+       0.55,
+       "sit+piano-play"
+      ],
+      [
+       0.7,
+       "sit+piano-lift"
+      ],
+      [
+       0.85,
+       "sit+piano-sit+head-up"
+      ]
+     ],
+     "face": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       0.7,
+       "sad"
+      ]
+     ],
+     "lookAt": [
+      [
+       0,
+       [
+        -2,
+        0.9,
+        -0.7
+       ]
+      ],
+      [
+       0.62,
+       [
+        -2,
+        0.9,
+        -0.7
+       ]
+      ],
+      [
+       0.8,
+       [
+        0,
+        1.6,
+        -2
+       ]
+      ]
+     ],
+     "tone": 0.4,
+     "model": "M_home"
+    }
+   ],
+   "props": [
+    {
+     "type": "piano",
+     "at": [
+      -2.18,
+      0,
+      -0.7
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    },
+    {
+     "type": "piano_bench",
+     "at": [
+      -1.25,
+      0,
+      -0.7
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    },
+    {
+     "type": "song_sheet",
+     "on": "piano",
+     "mount": "stand"
+    }
+   ],
+   "fx": {
+    "fill": 1
+   },
+   "info": {
+    "fn": "pressure",
+    "frame": "medium close-up",
+    "why": "the push lands as he finally exhales",
+    "location": "his_study",
+    "start_frame": "Through rain-streaked glass, a seated man is held in medium close-up at an old upright piano between amber lamplight and blue moonlight, his hands on the keys, facing the dark sea",
+    "pressure": "tungsten lamp warming his right cheek, cold moonlight on the left; rain running down the glass",
+    "micro": "his fingers rest on the last key, the phrase fades, a long exhale through the nose, eyes drop a fraction",
+    "motif": "rain on glass, his reflection over the dark sea",
+    "light": "warm/cool split face",
+    "sound": "male vocal begins",
+    "end_frame": "his hands resting on the keys, his face half amber, half blue, eyes lowered",
+    "risk": "low (one man at a piano; keep the hands simple)"
+   },
+   "note": "he is alone; plays a quiet phrase at the old upright (west wall) beside the rain window, lifts his hands and exhales, looking toward the dark sea"
+  },
+  {
+   "id": "02A2",
+   "scene": 2,
+   "section": "hook",
+   "title": "The song and the ring",
+   "t0": 30,
+   "t1": 34,
+   "lens": 85,
+   "aspect": "2.39",
+   "move": "static",
+   "action": "on the music stand of the old upright piano lies a handwritten song sheet; he pencils a line, his ring hand stops the pencil, then his hand comes to rest on the keys",
+   "viral": true,
+   "set": "his_room",
+   "variant": null,
+   "time": "night",
+   "light": {
+    "key": {
+     "type": "spot",
+     "pos": [
+      -2.15,
+      1.6,
+      -0.1
+     ],
+     "target": [
+      -1.95,
+      1.3,
+      -0.7
+     ],
+     "color": "#ffb070",
+     "intensity": 2.5,
+     "angle": 40,
+     "penumbra": 0.9,
+     "distance": 5
+    },
+    "fill": {
+     "type": "spot",
+     "pos": [
+      -0.6,
+      1.8,
+      0.4
+     ],
+     "target": [
+      -1.9,
+      1.2,
+      -0.7
+     ],
+     "color": "#7f97c8",
+     "intensity": 1.2,
+     "angle": 50,
+     "penumbra": 1,
+     "distance": 6
+    },
+    "ambient": {
+     "key": 0.5,
+     "hemi": 0.6
+    },
+    "exposure": 0.6,
+    "grade": "warm_amber",
+    "bloom": {
+     "strength": 0.2,
+     "threshold": 0.8
+    }
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     -1.25,
+     1.5,
+     0.55
+    ],
+    "look": [
+     -1.95,
+     1.3,
+     -0.65
+    ],
+    "lens": 85,
+    "focus": 1.45,
+    "fstop": 2.4
+   },
+   "frame": null,
+   "crop": "ok",
+   "figs": [
+    {
+     "who": "M",
+     "at": [
+      -1.45,
+      0,
+      -0.7
+     ],
+     "yaw": -90,
+     "poses": [
+      [
+       0,
+       "sit+piano-write"
+      ],
+      [
+       0.5,
+       "sit+piano-write"
+      ],
+      [
+       0.62,
+       "sit+piano-stop"
+      ],
+      [
+       0.8,
+       "sit+piano-stop"
+      ],
+      [
+       0.9,
+       "sit+piano-sit"
+      ]
+     ],
+     "face": "neutral",
+     "lookAt": [
+      -1.95,
+      1.3,
+      -0.7
+     ],
+     "tone": 0.5,
+     "model": "M_home"
+    }
+   ],
+   "props": [
+    {
+     "type": "piano",
+     "at": [
+      -2.18,
+      0,
+      -0.7
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    },
+    {
+     "type": "piano_bench",
+     "at": [
+      -1.45,
+      0,
+      -0.7
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    },
+    {
+     "type": "song_sheet",
+     "on": "piano",
+     "mount": "stand"
+    },
+    {
+     "type": "pencil",
+     "attach": "M.handR",
+     "release": 0.86,
+     "at": [
+      -1.9,
+      1.1,
+      -0.62
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "fx": {},
+   "info": {
+    "fn": "detail",
+    "frame": "insert",
+    "why": "the hands are the action",
+    "location": "his_study",
+    "start_frame": "A handwritten song sheet with unreadable marks sits on the music stand of an old upright piano beneath a man's ringed hand and pencil, his silver watch and the black window edge visible within a pool of amber light",
+    "pressure": "lamp light pooling on the piano's dark wood; the dark window and the sea just past the piano edge",
+    "micro": "the pencil moves across a few marks and stops; his thumb turns the gold wedding band once; his hand drops to the keys; a silver watch on his wrist",
+    "motif": "the song (can't be sung to her); the ring (obstacle); the silver watch (returns in the fantasy, 05D)",
+    "light": "amber pool, black surroundings",
+    "sound": "vocal line ends, a single piano note",
+    "end_frame": "his ringed hand resting on the piano keys beneath the song sheet, ring and watch in the same pool of light",
+    "risk": "medium (hands); keep both hands simple, handwriting unreadable and soft"
+   },
+   "note": "the song sheet on the music stand; he pencils a line, his ring (left) hand reaches over and stops the pencil, then both hands rest on the keys"
+  },
+  {
+   "id": "02B1",
+   "scene": 2,
+   "section": "hook",
+   "title": "The polite smile",
+   "t0": 34,
+   "t1": 36.5,
+   "lens": 50,
+   "aspect": "2.39",
+   "move": "static handheld breath",
+   "action": "she stands in a warm doorway smiling at guests who have come about a marriage proposal; an older woman's hand (her mother's) enters frame and lightly takes her forearm",
+   "viral": false,
+   "set": "her_house",
+   "variant": null,
+   "time": "interior",
+   "light": {
+    "key": {
+     "type": "spot",
+     "pos": {
+      "cam": [
+       -0.9,
+       0.5,
+       -0.4
+      ]
+     },
+     "target": "F",
+     "color": "#a4b8ea",
+     "intensity": 14,
+     "angle": 46,
+     "penumbra": 0.9,
+     "distance": 8
+    },
+    "rim": {
+     "type": "spot",
+     "pos": [
+      0.3,
+      2.1,
+      2.6
+     ],
+     "target": [
+      0,
+      1.3,
+      0.2
+     ],
+     "color": "#ffbe78",
+     "intensity": 25,
+     "angle": 38,
+     "penumbra": 0.7,
+     "distance": 10
+    },
+    "fill": {
+     "type": "point",
+     "pos": [
+      0,
+      1.6,
+      1
+     ],
+     "color": "#ffc080",
+     "intensity": 3,
+     "distance": 5
+    },
+    "ambient": {
+     "hemi": 0.8
+    },
+    "exposure": 0.85,
+    "grade": {
+     "preset": "warm_amber",
+     "temp": 0.12,
+     "bloom": [
+      0.35,
+      0.65,
+      0.7
+     ]
+    }
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     0.06,
+     1.5,
+     -1.75
+    ],
+    "look": [
+     0,
+     1.4,
+     0.1
+    ],
+    "lens": 50,
+    "shake": 0.003,
+    "focus": "F",
+    "fstop": 2.8
+   },
+   "frame": {
+    "who": "F",
+    "size": "cu",
+    "eyes": 0.3
+   },
+   "crop": null,
+   "figs": [
+    {
+     "who": "F",
+     "at": [
+      0,
+      0,
+      0.1
+     ],
+     "yaw": 180,
+     "poses": [
+      [
+       0,
+       "hand-front-l"
+      ],
+      [
+       1,
+       "hand-front-l"
+      ]
+     ],
+     "face": [
+      [
+       0,
+       "polite"
+      ],
+      [
+       0.3,
+       "polite-smile"
+      ],
+      [
+       0.75,
+       "polite-smile"
+      ],
+      [
+       1,
+       "polite"
+      ]
+     ],
+     "lookAt": [
+      0.5,
+      1.5,
+      -2
+     ],
+     "model": "F_saree"
+    },
+    {
+     "who": "P",
+     "at": [
+      -0.5,
+      0,
+      -0.3
+     ],
+     "yaw": 70,
+     "poses": [
+      [
+       0,
+       "stand"
+      ],
+      [
+       0.2,
+       "stand"
+      ],
+      [
+       0.45,
+       "take-forearm-L-l"
+      ]
+     ],
+     "faceless": true,
+     "handOnly": "L:0.8",
+     "tone": 0.7,
+     "model": "P_saree"
+    }
+   ],
+   "props": [],
+   "fx": {},
+   "info": {
+    "fn": "power",
+    "frame": "close-up",
+    "why": "the hand entering is the event; the camera holds",
+    "location": "her_house",
+    "start_frame": "In a warm doorway, a young woman faces the guests with a composed smile while an unidentified older woman's sleeve and hand rest lightly around her forearm",
+    "pressure": "guests passing in warm bokeh behind her",
+    "micro": "the smile holds a beat too long; her forearm stiffens under her mother's hand",
+    "motif": "doorway frame (frames within frames)",
+    "light": "golden hallway backlight, cool fill on her face",
+    "sound": "female vocal begins",
+    "end_frame": "her smile and her mother's hand on her arm in one frame",
+    "risk": "medium (two hands); her mother stays out of frame except the hand"
+   },
+   "note": ""
+  },
+  {
+   "id": "02B2",
+   "scene": 2,
+   "section": "hook",
+   "title": "Smile fades",
+   "t0": 36.5,
+   "t1": 39,
+   "lens": 85,
+   "aspect": "2.39",
+   "move": "micro pan right as she looks down",
+   "action": "when her mother's hand leaves, her smile falls away and she lowers her eyes",
+   "viral": false,
+   "set": "her_house",
+   "variant": null,
+   "time": "interior",
+   "light": {
+    "key": {
+     "type": "spot",
+     "pos": {
+      "cam": [
+       -0.9,
+       0.5,
+       -0.4
+      ]
+     },
+     "target": "F",
+     "color": "#a4b8ea",
+     "intensity": 14,
+     "angle": 46,
+     "penumbra": 0.9,
+     "distance": 8
+    },
+    "rim": {
+     "type": "spot",
+     "pos": [
+      0.3,
+      2.1,
+      2.6
+     ],
+     "target": [
+      0,
+      1.3,
+      0.2
+     ],
+     "color": "#ffbe78",
+     "intensity": 25,
+     "angle": 38,
+     "penumbra": 0.7,
+     "distance": 10
+    },
+    "fill": {
+     "type": "point",
+     "pos": [
+      0,
+      1.6,
+      1
+     ],
+     "color": "#ffc080",
+     "intensity": 3,
+     "distance": 5
+    },
+    "ambient": {
+     "hemi": 0.8
+    },
+    "exposure": 0.85,
+    "grade": {
+     "preset": "warm_amber",
+     "temp": 0.12,
+     "bloom": [
+      0.35,
+      0.65,
+      0.7
+     ]
+    }
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     0,
+     1.47,
+     -0.95
+    ],
+    "look": [
+     0,
+     1.46,
+     0.1
+    ],
+    "lookTo": [
+     0.07,
+     1.42,
+     0.1
+    ],
+    "shake": 0.002,
+    "focus": "F",
+    "fstop": 2.8
+   },
+   "frame": {
+    "who": "F",
+    "size": "cu",
+    "eyes": 0.4,
+    "fill": 0.7
+   },
+   "crop": null,
+   "figs": [
+    {
+     "who": "F",
+     "at": [
+      0,
+      0,
+      0.1
+     ],
+     "yaw": 180,
+     "poses": [
+      [
+       0,
+       "stand"
+      ],
+      [
+       0.35,
+       "stand+head-down"
+      ]
+     ],
+     "face": [
+      [
+       0,
+       "polite"
+      ],
+      [
+       0.3,
+       "sad"
+      ],
+      [
+       1,
+       "tearful"
+      ]
+     ],
+     "lookAt": [
+      [
+       0,
+       [
+        0.5,
+        1.5,
+        -2
+       ]
+      ],
+      [
+       0.4,
+       [
+        0.1,
+        0.8,
+        -0.6
+       ]
+      ]
+     ],
+     "model": "F_saree"
+    }
+   ],
+   "props": [],
+   "fx": {},
+   "info": {
+    "fn": "reaction",
+    "frame": "tight close-up",
+    "why": "the camera follows her gaze dropping",
+    "location": "her_house",
+    "start_frame": "A tight doorway close-up holds the woman with chin lowered and gaze down, one gold stud earring catching warm backlight beside a dark frame edge",
+    "pressure": "warm light on her cheek, the doorway's dark edge cutting the frame",
+    "micro": "corners of the mouth drop, a slow swallow, gaze falls",
+    "motif": "gold stud earring catching light",
+    "light": "golden backlight, shadowed eyes",
+    "sound": "the last word රවටනා held; under it, faintly, the sea through the house (her house backs onto the beach, see 03B)",
+    "end_frame": "eyes down, mouth soft, half her face in shadow",
+    "risk": "low"
+   },
+   "note": ""
+  },
+  {
+   "id": "03A",
+   "scene": 3,
+   "section": "chorus1",
+   "title": "Ocean of thoughts",
+   "t0": 39,
+   "t1": 45,
+   "lens": 50,
+   "aspect": "2.39",
+   "move": "slow rack focus from his reflection to the sea beyond",
+   "action": "his reflection floats on the dark window over the sea; the shower passes, the last drops slide off the glass and the moon breaks through the clouds onto the water",
+   "viral": false,
+   "set": "his_room",
+   "variant": null,
+   "time": "night",
+   "light": {
+    "key": {
+     "type": "spot",
+     "pos": [
+      0.55,
+      1.12,
+      -1.7
+     ],
+     "target": "M",
+     "color": "#ffb070",
+     "intensity": 2.5,
+     "angle": 60,
+     "penumbra": 1,
+     "distance": 8
+    },
+    "fill": {
+     "type": "spot",
+     "pos": {
+      "cam": [
+       0.2,
+       0.2,
+       -0.3
+      ]
+     },
+     "target": "M",
+     "color": "#8aa0d0",
+     "intensity": 3,
+     "angle": 60,
+     "penumbra": 1
+    },
+    "exposure": 0.85,
+    "grade": "moon_blue"
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     0.42,
+     1.72,
+     0.45
+    ],
+    "to": [
+     0.36,
+     1.7,
+     0.2
+    ],
+    "look": [
+     0,
+     1.5,
+     -10
+    ],
+    "focus": "M",
+    "focusTo": 2.4,
+    "fstop": 2.8
+   },
+   "frame": null,
+   "crop": null,
+   "figs": [
+    {
+     "who": "M",
+     "at": [
+      0,
+      0,
+      -0.5
+     ],
+     "yaw": 180,
+     "pose": "stand",
+     "lookAt": [
+      0,
+      1.5,
+      -10
+     ],
+     "face": "sad",
+     "model": "M_home"
+    }
+   ],
+   "props": [],
+   "fx": {
+    "rain": [
+     [
+      0,
+      0.5
+     ],
+     [
+      0.7,
+      0
+     ]
+    ],
+    "glassRain": [
+     [
+      0,
+      1
+     ],
+     [
+      0.75,
+      0
+     ]
+    ]
+   },
+   "info": {
+    "fn": "shift",
+    "frame": "medium, through the glass",
+    "why": "his thoughts go out to the sea, so the focus does too",
+    "location": "his_house",
+    "start_frame": "A man's faint reflection stands close to the rain-marked window, suspended over a dark moonlit sea with amber lamp glow behind his shoulder",
+    "pressure": "the last rain streaks across his reflected face, then stop",
+    "micro": "a slow blink, he leans his forehead closer to the glass",
+    "motif": "reflection over water; rain on his glass ending; moonlight arriving (it carries us to her)",
+    "light": "dark sea turning moonlit as the clouds open, faint amber from the lamp behind him",
+    "sound": "chorus line 1 (male)",
+    "end_frame": "the sea sharp, his reflection a ghost over it",
+    "risk": "low"
+   },
+   "note": "the shower passes; the moon breaking through is a grade change for the AI pass"
+  },
+  {
+   "id": "03B",
+   "scene": 3,
+   "section": "chorus1",
+   "title": "She at her window",
+   "t0": 45,
+   "t1": 50,
+   "lens": 35,
+   "aspect": "2.39",
+   "move": "slow push-in from the room toward her back and the open shutters",
+   "action": "at night in her room she opens the timber shutters of the sea-facing window and looks out at the dark sea under the moon, one hand on the shutter",
+   "viral": false,
+   "set": "her_house",
+   "variant": null,
+   "time": "night",
+   "light": {
+    "key": {
+     "type": "spot",
+     "pos": [
+      20.3,
+      2.6,
+      -7.5
+     ],
+     "target": [
+      20,
+      1.3,
+      -1.9
+     ],
+     "color": "#a9bff0",
+     "intensity": 22,
+     "angle": 24,
+     "penumbra": 0.8,
+     "distance": 25
+    },
+    "fill": {
+     "type": "spot",
+     "pos": {
+      "cam": [
+       0.4,
+       0.5,
+       -0.5
+      ]
+     },
+     "target": [
+      20,
+      1.3,
+      -1.9
+     ],
+     "color": "#7f97c8",
+     "intensity": 1.2,
+     "angle": 50,
+     "penumbra": 1,
+     "distance": 10
+    },
+    "ambient": {
+     "key": 0.3,
+     "hemi": 0.3
+    },
+    "exposure": 0.9,
+    "grade": "moon_blue"
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     20,
+     1.5,
+     0.5
+    ],
+    "to": [
+     20.05,
+     1.5,
+     -0.55
+    ],
+    "look": [
+     20,
+     1.5,
+     -2.5
+    ],
+    "lens": 35,
+    "focus": "F",
+    "fstop": 2.8
+   },
+   "frame": null,
+   "crop": null,
+   "figs": [
+    {
+     "who": "F",
+     "at": [
+      20,
+      0,
+      -1.85
+     ],
+     "yaw": 180,
+     "poses": [
+      [
+       0,
+       "stand"
+      ],
+      [
+       0.15,
+       "stand+reach"
+      ],
+      [
+       0.7,
+       "stand+reach"
+      ],
+      [
+       0.9,
+       "stand+hand-chest"
+      ]
+     ],
+     "face": [
+      [
+       0,
+       "sad"
+      ],
+      [
+       0.8,
+       "tearful"
+      ]
+     ],
+     "lookAt": [
+      [
+       0,
+       [
+        20,
+        1.4,
+        -2.4
+       ]
+      ],
+      [
+       0.5,
+       [
+        20,
+        1.2,
+        -12
+       ]
+      ]
+     ],
+     "model": "F_day"
+    }
+   ],
+   "props": [],
+   "fx": {
+    "shutters": [
+     [
+      0,
+      0
+     ],
+     [
+      0.2,
+      0
+     ],
+     [
+      0.7,
+      1
+     ]
+    ],
+    "wind": true,
+    "fill": 0.6
+   },
+   "info": {
+    "fn": "establish",
+    "frame": "medium, from inside the room toward the window",
+    "why": "the sea is the same one he looks at from his glass; she is up at night too",
+    "location": "her_window",
+    "start_frame": "At night a young woman in a simple cotton skirt and blouse stands at an open timber shutter window of her room, seen from behind, the dark moonlit sea beyond",
+    "pressure": "cool sea air coming in, the shutter edge trembling, moonlight on the floorboards",
+    "micro": "her fingers rest on the open shutter and tighten; her hair stirs in the draught",
+    "motif": "sea beyond the glass; frames within frames (the window)",
+    "light": "silver moonlight through the window, warm lamp-dark room behind her",
+    "sound": "chorus line 1 repeat (male)",
+    "end_frame": "her back and profile framed in the open window, the moonlit sea beyond",
+    "risk": "low (single figure, simple action)"
+   },
+   "note": "her room at night; she opens the timber shutters of the sea-facing window to the dark sea under the moon"
+  },
+  {
+   "id": "03C",
+   "scene": 3,
+   "section": "chorus1",
+   "title": "The waves sob",
+   "t0": 50,
+   "t1": 54.5,
+   "lens": 40,
+   "aspect": "2.39",
+   "move": "static; cut to the moonlit waves below in the second half",
+   "action": "waves break on the rocks below in moonlight, seen from her window; her eyes follow them and a tear runs down her cheek as she does not look away",
+   "viral": false,
+   "set": "her_house",
+   "variant": null,
+   "time": "night",
+   "light": {
+    "key": {
+     "type": "spot",
+     "pos": [
+      20.9,
+      2.4,
+      -8
+     ],
+     "target": [
+      20,
+      1.5,
+      -2
+     ],
+     "color": "#a9bff0",
+     "intensity": 24,
+     "angle": 18,
+     "penumbra": 0.9,
+     "distance": 25
+    },
+    "fill": {
+     "type": "spot",
+     "pos": {
+      "cam": [
+       0.3,
+       0.3,
+       -0.3
+      ]
+     },
+     "target": "F",
+     "color": "#8aa0d0",
+     "intensity": 5,
+     "angle": 50,
+     "penumbra": 1,
+     "distance": 8
+    },
+    "practicals": [
+     {
+      "type": "point",
+      "pos": [
+       21.8,
+       1.3,
+       -0.2
+      ],
+      "color": "#ffb870",
+      "intensity": 1.6,
+      "distance": 5
+     }
+    ],
+    "ambient": {
+     "key": 0.3,
+     "hemi": 0.3
+    },
+    "exposure": 0.9,
+    "grade": "moon_blue",
+    "bloom": {
+     "strength": 0.25,
+     "radius": 0.6,
+     "threshold": 1.6
+    }
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     21.5,
+     1.62,
+     -0.85
+    ],
+    "to": [
+     21.3,
+     1.6,
+     -1.05
+    ],
+    "look": [
+     20.3,
+     1.55,
+     -2
+    ],
+    "lens": 40,
+    "focus": "F",
+    "fstop": 5.6
+   },
+   "frame": {
+    "who": "F",
+    "size": "mcu",
+    "eyes": 0.34,
+    "fill": 0.5
+   },
+   "crop": null,
+   "figs": [
+    {
+     "who": "F",
+     "at": [
+      20.3,
+      0,
+      -2
+     ],
+     "yaw": 55,
+     "pose": "stand+hand-chest",
+     "face": [
+      [
+       0,
+       "sad"
+      ],
+      [
+       0.4,
+       "crying"
+      ]
+     ],
+     "lookAt": [
+      22,
+      0.2,
+      -6
+     ],
+     "model": "F_day"
+    }
+   ],
+   "props": [],
+   "fx": {
+    "wind": true,
+    "fill": 0.8
+   },
+   "info": {
+    "fn": "detail",
+    "frame": "medium close-up at the window, her face in profile",
+    "why": "the water does the moving; her tear is the only sound",
+    "location": "her_window",
+    "start_frame": "At a night window a young woman's profile is lit by silver moonlight, her eyes on the breaking waves far below, one tear on her cheek",
+    "pressure": "foam hissing far below, cold air at the glass",
+    "micro": "her lip trembles once; a single tear tracks down her cheek",
+    "motif": "water reaching her from a distance",
+    "light": "moonlight glinting on the foam and on her wet cheek",
+    "sound": "female vocal \"රළ පෙළ ඉකි ගසනා\", wave hiss",
+    "end_frame": "her profile in the window, the moonlit surf below, the tear on her cheek",
+    "risk": "low"
+   },
+   "note": "profile medium close-up at her window, the moonlit breakers below her through the open window behind her head; a tear"
+  },
+  {
+   "id": "03D",
+   "scene": 3,
+   "section": "chorus1",
+   "title": "Sleepless night",
+   "t0": 54.5,
+   "t1": 59.5,
+   "lens": 85,
+   "aspect": "2.39",
+   "move": "slow push-in toward her eyes",
+   "action": "sleepless, she leans her head against the window frame, wind from the open shutter lifting strands of her hair across her face; she doesn't brush them away",
+   "viral": false,
+   "set": "her_house",
+   "variant": null,
+   "time": "night",
+   "light": {
+    "key": {
+     "type": "spot",
+     "pos": [
+      19.5,
+      2,
+      -7
+     ],
+     "target": [
+      20.45,
+      1.5,
+      -2.15
+     ],
+     "color": "#a9bff0",
+     "intensity": 16.8,
+     "angle": 16,
+     "penumbra": 0.8,
+     "distance": 25
+    },
+    "fill": {
+     "type": "spot",
+     "pos": {
+      "cam": [
+       -0.3,
+       0.3,
+       -0.2
+      ]
+     },
+     "target": [
+      20.45,
+      1.5,
+      -2.15
+     ],
+     "color": "#7f97c8",
+     "intensity": 5,
+     "angle": 40,
+     "penumbra": 1,
+     "distance": 8
+    },
+    "ambient": {
+     "key": 0.3,
+     "hemi": 0.3
+    },
+    "exposure": 0.9,
+    "grade": "moon_blue"
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     20.3,
+     1.55,
+     -0.55
+    ],
+    "to": [
+     20.25,
+     1.55,
+     -0.95
+    ],
+    "look": [
+     20.45,
+     1.55,
+     -2.15
+    ],
+    "lens": 85,
+    "focus": "F",
+    "fstop": 1.8
+   },
+   "frame": {
+    "who": "F",
+    "size": "cu",
+    "eyes": 0.4,
+    "fill": [
+     [
+      0,
+      0.5
+     ],
+     [
+      1,
+      0.68
+     ]
+    ]
+   },
+   "crop": null,
+   "figs": [
+    {
+     "who": "F",
+     "at": [
+      20.45,
+      0,
+      -2.15
+     ],
+     "yaw": 20,
+     "pose": "stand+window-lean",
+     "face": [
+      [
+       0,
+       "sad"
+      ],
+      [
+       1,
+       "tearful"
+      ]
+     ],
+     "lookAt": [
+      19.5,
+      1.3,
+      -10
+     ],
+     "model": "F_day"
+    }
+   ],
+   "props": [],
+   "fx": {
+    "wind": true,
+    "fill": 1.5
+   },
+   "info": {
+    "fn": "reaction",
+    "frame": "close-up, three-quarter front",
+    "why": "the chorus builds instead of resting; the push keeps closing in",
+    "location": "her_window",
+    "start_frame": "A close three-quarter view holds a young woman with her head against a timber window frame at night, loose hair across her cheek, lips barely parted, moonlight on her face",
+    "pressure": "night wind through the open shutters, moonlight on her cheek",
+    "micro": "lips part, she breathes in once and holds it",
+    "motif": "horizon behind her, same sea as his window",
+    "light": "moon rim on her cheek, navy shadow side",
+    "sound": "female vocal \"රැය නොනිදා ගෙවුනා\"",
+    "end_frame": "her eyes on the dark horizon, hair across her cheek, her head resting on the frame",
+    "risk": "low"
+   },
+   "note": "sleepless, her head against the east jamb of the window, sea wind from the open shutters in her hair"
+  },
+  {
+   "id": "04A",
+   "scene": 4,
+   "section": "interlude1",
+   "title": "He walks into the fog",
+   "t0": 59.5,
+   "t1": 65,
+   "lens": 85,
+   "aspect": "2.39",
+   "move": "static",
+   "action": "in thick morning fog he walks screen left to right along a narrow estate footpath between waist-high tea bushes",
+   "viral": false,
+   "set": "tea_path",
+   "variant": null,
+   "time": "fog_morning",
+   "light": {
+    "ambient": {
+     "key": 1,
+     "hemi": 0.9
+    },
+    "fill": {
+     "type": "spot",
+     "pos": {
+      "behind": "M",
+      "d": -3.5,
+      "side": 0.6,
+      "up": 1.6
+     },
+     "target": "M",
+     "color": "#e8eee0",
+     "intensity": 16,
+     "angle": 50,
+     "penumbra": 1,
+     "distance": 25
+    },
+    "rim": {
+     "type": "spot",
+     "pos": {
+      "behind": "M",
+      "d": 3,
+      "side": 0.4,
+      "up": 1
+     },
+     "target": "M@1.4",
+     "color": "#fff0d0",
+     "intensity": 28,
+     "angle": 36,
+     "penumbra": 1,
+     "distance": 25
+    },
+    "rays": {
+     "strength": 0.55,
+     "haze": 0.4
+    },
+    "grade": {
+     "preset": "overcast_grey",
+     "sat": 1.1,
+     "temp": 0.03,
+     "contrast": 1
+    }
+   },
+   "sky": {
+    "sun": [
+     -1,
+     0.2,
+     0.12
+    ],
+    "envI": 0.25
+   },
+   "cam": {
+    "pos": [
+     3,
+     1.3,
+     0.9
+    ],
+    "to": [
+     2.5,
+     1.3,
+     1.9
+    ],
+    "look": [
+     -12,
+     1.15,
+     0.1
+    ],
+    "lookTo": [
+     -11,
+     1.2,
+     0.1
+    ],
+    "lens": 85,
+    "ease": "linear",
+    "focus": "M",
+    "fstop": 4
+   },
+   "frame": null,
+   "crop": null,
+   "figs": [
+    {
+     "who": "M",
+     "at": [
+      -15,
+      0,
+      0.18
+     ],
+     "to": [
+      -9.5,
+      0,
+      0.18
+     ],
+     "move": [
+      0,
+      1
+     ],
+     "yaw": 90,
+     "pose": "stand+head-down",
+     "face": "neutral",
+     "model": "M"
+    }
+   ],
+   "props": [],
+   "fx": {},
+   "info": {
+    "fn": "establish",
+    "frame": "wide",
+    "why": "he walks into a still frame",
+    "location": "tea_path",
+    "start_frame": "A wide foggy estate path contains a man mid-step with hands in his pockets and head lowered, waist-high wet tea bushes dissolving into grey-green mist",
+    "pressure": "fog so thick the far bushes dissolve",
+    "micro": "hands in pockets, eyes on the muddy path",
+    "motif": "mist (water)",
+    "light": "height fog, dense in the valley and thinner at eye level, soft shafts of sun through the mist, cool green; he is backlit with a rim light, tea bushes in the foreground for depth",
+    "sound": "flute melody",
+    "end_frame": "he is half the frame height, path curving behind him",
+    "risk": "low"
+   },
+   "note": ""
+  },
+  {
+   "id": "04B",
+   "scene": 4,
+   "section": "interlude1",
+   "title": "She walks the other way",
+   "t0": 65,
+   "t1": 70,
+   "lens": 85,
+   "aspect": "2.39",
+   "move": "static",
+   "action": "she walks the same footpath screen right to left, the other way, saree end over her head against the damp",
+   "viral": false,
+   "set": "tea_path",
+   "variant": null,
+   "time": "fog_morning",
+   "light": {
+    "ambient": {
+     "key": 1,
+     "hemi": 0.9
+    },
+    "fill": {
+     "type": "spot",
+     "pos": {
+      "behind": "F",
+      "d": -3.5,
+      "side": 0.6,
+      "up": 1.6
+     },
+     "target": "F",
+     "color": "#e8eee0",
+     "intensity": 16,
+     "angle": 50,
+     "penumbra": 1,
+     "distance": 25
+    },
+    "rim": {
+     "type": "spot",
+     "pos": {
+      "behind": "F",
+      "d": 3,
+      "side": 0.4,
+      "up": 1
+     },
+     "target": "F@1.4",
+     "color": "#fff0d0",
+     "intensity": 28,
+     "angle": 36,
+     "penumbra": 1,
+     "distance": 25
+    },
+    "rays": {
+     "strength": 0.55,
+     "haze": 0.4
+    },
+    "grade": {
+     "preset": "overcast_grey",
+     "sat": 1.1,
+     "temp": 0.03,
+     "contrast": 1
+    }
+   },
+   "sky": {
+    "sun": [
+     -1,
+     0.2,
+     0.12
+    ],
+    "envI": 0.25
+   },
+   "cam": {
+    "pos": [
+     -3,
+     1.3,
+     -0.9
+    ],
+    "to": [
+     -2.5,
+     1.3,
+     -1.9
+    ],
+    "look": [
+     12,
+     1.15,
+     -0.1
+    ],
+    "lookTo": [
+     11,
+     1.2,
+     -0.1
+    ],
+    "lens": 85,
+    "ease": "linear",
+    "focus": "F",
+    "fstop": 4
+   },
+   "frame": null,
+   "crop": null,
+   "figs": [
+    {
+     "who": "F",
+     "at": [
+      15,
+      0,
+      -0.18
+     ],
+     "to": [
+      9.5,
+      0,
+      -0.18
+     ],
+     "move": [
+      0,
+      1
+     ],
+     "yaw": -90,
+     "pose": "stand",
+     "face": "sad",
+     "model": "F_day"
+    }
+   ],
+   "props": [],
+   "fx": {},
+   "info": {
+    "fn": "establish",
+    "frame": "wide",
+    "why": "mirror of 04A; same frame, opposite direction",
+    "location": "tea_path",
+    "start_frame": "A wide mirrored path view shows a woman mid-step beneath a saree end over her head, one hand lifting the hem clear of muddy ground",
+    "pressure": "wet tea leaves brushing her saree",
+    "micro": "she lifts the saree hem off the mud",
+    "motif": "mist",
+    "light": "height fog thinner at eye level so she is clearly visible, muted gold backlight breaking through with a rim light on her hair and saree; foreground tea bushes frame her, longer lens",
+    "sound": "flute melody continues",
+    "end_frame": "she is half the frame height, fog behind",
+    "risk": "low"
+   },
+   "note": ""
+  },
+  {
+   "id": "04C",
+   "scene": 4,
+   "section": "interlude1",
+   "title": "The pass",
+   "t0": 70,
+   "t1": 75,
+   "lens": 55,
+   "aspect": "2.39",
+   "move": "lateral dolly left to right, alongside him",
+   "action": "she sees him first, a few steps away; she draws her saree end across her cheek and steps off the path into the wet tea bushes to let him pass; he keeps his eyes fixed ahead much too hard; at the moment they draw level both slow by the same half-step, then force themselves on; they pass without speaking — strangers would not avoid each other this carefully, or hesitate together",
+   "viral": false,
+   "set": "tea_path",
+   "variant": null,
+   "time": "fog_morning",
+   "light": {
+    "ambient": {
+     "key": 1,
+     "hemi": 0.9
+    },
+    "fill": {
+     "type": "spot",
+     "pos": {
+      "behind": "M",
+      "d": -4,
+      "side": 0.5,
+      "up": 1
+     },
+     "target": "M",
+     "color": "#e8eee0",
+     "intensity": 24,
+     "angle": 50,
+     "penumbra": 1,
+     "distance": 30
+    },
+    "rim": {
+     "type": "spot",
+     "pos": {
+      "behind": "F",
+      "d": 3,
+      "side": 0.3,
+      "up": 1
+     },
+     "target": "F@1.4",
+     "color": "#fff0d0",
+     "intensity": 30,
+     "angle": 40,
+     "penumbra": 1,
+     "distance": 25
+    },
+    "rays": {
+     "strength": 0.6,
+     "haze": 0.4
+    },
+    "grade": {
+     "preset": "overcast_grey",
+     "sat": 1.1,
+     "temp": 0.03,
+     "contrast": 1
+    }
+   },
+   "sky": {
+    "sun": [
+     -1,
+     0.2,
+     0.12
+    ],
+    "envI": 0.25
+   },
+   "cam": {
+    "pos": [
+     -10,
+     0.55,
+     -0.5
+    ],
+    "to": [
+     -8.9,
+     0.62,
+     -0.85
+    ],
+    "look": [
+     0,
+     1.15,
+     0
+    ],
+    "lookTo": [
+     1.4,
+     1.2,
+     -0.1
+    ],
+    "lens": 55,
+    "ease": "linear",
+    "focus": "M",
+    "focusTo": "F",
+    "fstop": 3.5
+   },
+   "frame": null,
+   "crop": null,
+   "figs": [
+    {
+     "who": "M",
+     "at": [
+      -2.8,
+      0,
+      0.2
+     ],
+     "path": [
+      [
+       0,
+       [
+        -2.8,
+        0,
+        0.2
+       ]
+      ],
+      [
+       0.5,
+       [
+        0.75,
+        0,
+        0.2
+       ]
+      ],
+      [
+       0.68,
+       [
+        1.4,
+        0,
+        0.2
+       ]
+      ],
+      [
+       1,
+       [
+        3,
+        0,
+        0.2
+       ]
+      ]
+     ],
+     "yaw": 90,
+     "pose": "stand",
+     "lookAt": [
+      9,
+      1.6,
+      0.2
+     ],
+     "face": "stern",
+     "model": "M"
+    },
+    {
+     "who": "F",
+     "lookAt": "M",
+     "face": [
+      [
+       0,
+       "worried"
+      ],
+      [
+       0.7,
+       "sad"
+      ]
+     ],
+     "at": [
+      2.8,
+      0,
+      -0.2
+     ],
+     "path": [
+      [
+       0,
+       [
+        2.8,
+        0,
+        -0.2
+       ]
+      ],
+      [
+       0.3,
+       [
+        1.35,
+        0,
+        -0.2
+       ]
+      ],
+      [
+       0.42,
+       [
+        1.15,
+        0,
+        -0.75
+       ]
+      ],
+      [
+       0.74,
+       [
+        1.15,
+        0,
+        -0.75
+       ]
+      ],
+      [
+       1,
+       [
+        0,
+        0,
+        -0.25
+       ]
+      ]
+     ],
+     "yaws": [
+      [
+       0,
+       -90
+      ],
+      [
+       0.3,
+       -90
+      ],
+      [
+       0.42,
+       -165
+      ],
+      [
+       0.52,
+       -165
+      ],
+      [
+       0.6,
+       -125
+      ],
+      [
+       0.7,
+       -165
+      ],
+      [
+       0.78,
+       -165
+      ],
+      [
+       0.88,
+       -90
+      ]
+     ],
+     "poses": [
+      [
+       0,
+       "stand"
+      ],
+      [
+       0.3,
+       "stand+hand-mouth"
+      ],
+      [
+       0.78,
+       "stand+hand-mouth"
+      ],
+      [
+       0.95,
+       "stand"
+      ]
+     ],
+     "model": "F_day"
+    }
+   ],
+   "props": [],
+   "fx": {},
+   "info": {
+    "fn": "power",
+    "frame": "medium two-shot",
+    "why": "the camera travels with him through the moment they pass",
+    "location": "tea_path",
+    "start_frame": "On the narrow muddy tea path the man walks in from the left, eyes fixed ahead, while the woman approaches from the right a few steps away, saree end over her head, both in grey-green fog",
+    "pressure": "the path is too narrow; she has to step into the wet bushes to make room",
+    "micro": "his hand flexes open then closes at his side; her fingers pull the saree end tighter across her face",
+    "motif": "near-miss (they never touch in reality); avoidance that only people with a past would do",
+    "light": "low angle on the pass, backlit by sun shafts through height fog, rim light on both; foreground tea bushes in soft focus, both clearly visible",
+    "sound": "flute holds a long note",
+    "end_frame": "their backs to each other, a gap of fog between them",
+    "risk": "medium (two people interacting); keep a 30 cm gap, no contact"
+   },
+   "note": ""
+  },
+  {
+   "id": "04D",
+   "scene": 4,
+   "section": "interlude1",
+   "title": "He looks back",
+   "t0": 75,
+   "t1": 79,
+   "lens": 85,
+   "aspect": "2.39",
+   "move": "static, 48fps slow motion",
+   "action": "he stops and slowly looks back over his right shoulder, toward frame left where she went",
+   "viral": false,
+   "set": "tea_path",
+   "variant": null,
+   "time": "fog_morning",
+   "light": {
+    "ambient": {
+     "key": 1,
+     "hemi": 0.9
+    },
+    "fill": {
+     "type": "spot",
+     "pos": {
+      "behind": "M",
+      "d": -2.5,
+      "side": 0.6,
+      "up": 1
+     },
+     "target": "M",
+     "color": "#e8eee0",
+     "intensity": 12,
+     "angle": 50,
+     "penumbra": 1,
+     "distance": 25
+    },
+    "rim": {
+     "type": "spot",
+     "pos": {
+      "behind": "M",
+      "d": 2.5,
+      "side": 0.2,
+      "up": 0.9
+     },
+     "target": "M@1.45",
+     "color": "#fff0d0",
+     "intensity": 22,
+     "angle": 36,
+     "penumbra": 1,
+     "distance": 25
+    },
+    "rays": {
+     "strength": 0.6,
+     "haze": 0.4
+    },
+    "grade": {
+     "preset": "overcast_grey",
+     "sat": 1.1,
+     "temp": 0.03,
+     "contrast": 1
+    }
+   },
+   "sky": {
+    "sun": [
+     -1,
+     0.2,
+     0.12
+    ],
+    "envI": 0.25
+   },
+   "cam": {
+    "pos": [
+     5.5,
+     1.55,
+     1.7
+    ],
+    "to": [
+     5,
+     1.55,
+     2.3
+    ],
+    "look": [
+     3.6,
+     1.55,
+     0.2
+    ],
+    "focus": "M",
+    "fstop": 3
+   },
+   "frame": {
+    "who": "M",
+    "size": "mcu",
+    "eyes": 0.36
+   },
+   "crop": null,
+   "figs": [
+    {
+     "who": "M",
+     "at": [
+      3,
+      0,
+      0.2
+     ],
+     "to": [
+      3.6,
+      0,
+      0.2
+     ],
+     "move": [
+      0,
+      0.25
+     ],
+     "yaw": 90,
+     "poses": [
+      [
+       0,
+       "stand"
+      ],
+      [
+       0.3,
+       "stand"
+      ],
+      [
+       0.7,
+       "look-back"
+      ]
+     ],
+     "lookAt": [
+      -4,
+      1.5,
+      1.6
+     ],
+     "face": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       0.6,
+       "sad"
+      ]
+     ],
+     "model": "M"
+    },
+    {
+     "who": "F",
+     "at": [
+      -3.5,
+      0,
+      -0.2
+     ],
+     "yaw": -90,
+     "pose": "stand",
+     "face": "worried",
+     "model": "F_saree"
+    }
+   ],
+   "props": [],
+   "fx": {},
+   "info": {
+    "fn": "shift",
+    "frame": "medium close-up",
+    "why": "the turn is the event",
+    "location": "tea_path",
+    "start_frame": "A medium close-up catches the man paused mid-step on the foggy path, body facing away and head already angled over his right shoulder into mist",
+    "pressure": "fog drifting between him and the path behind",
+    "micro": "stops mid-step, head turns, eyes search",
+    "motif": "mist between them",
+    "light": "backlit by sun through thin height fog, soft grey-green; rim light on his profile, long lens, foreground tea bushes out of focus",
+    "sound": "piano enters under the flute",
+    "end_frame": "his face in profile looking back into the fog",
+    "risk": "low (single)"
+   },
+   "note": ""
+  },
+  {
+   "id": "04E",
+   "scene": 4,
+   "section": "interlude1",
+   "title": "She looks back too late",
+   "t0": 79,
+   "t1": 84,
+   "lens": 85,
+   "aspect": "2.39",
+   "move": "static, 48fps slow motion",
+   "action": "further along she slows and half turns over her left shoulder toward frame right; behind her the fog has already swallowed him",
+   "viral": false,
+   "set": "tea_path",
+   "variant": null,
+   "time": "fog_morning",
+   "light": {
+    "ambient": {
+     "key": 1,
+     "hemi": 0.9
+    },
+    "fill": {
+     "type": "spot",
+     "pos": {
+      "behind": "F",
+      "d": -2.5,
+      "side": 0.6,
+      "up": 1
+     },
+     "target": "F",
+     "color": "#e8eee0",
+     "intensity": 12,
+     "angle": 50,
+     "penumbra": 1,
+     "distance": 25
+    },
+    "rim": {
+     "type": "spot",
+     "pos": {
+      "behind": "F",
+      "d": 2.5,
+      "side": 0.2,
+      "up": 0.9
+     },
+     "target": "F@1.45",
+     "color": "#fff0d0",
+     "intensity": 22,
+     "angle": 36,
+     "penumbra": 1,
+     "distance": 25
+    },
+    "rays": {
+     "strength": 0.6,
+     "haze": 0.4
+    },
+    "grade": {
+     "preset": "overcast_grey",
+     "sat": 1.1,
+     "temp": 0.03,
+     "contrast": 1
+    }
+   },
+   "sky": {
+    "sun": [
+     -1,
+     0.2,
+     0.12
+    ],
+    "envI": 0.25
+   },
+   "cam": {
+    "pos": [
+     -6.4,
+     1.5,
+     1.5
+    ],
+    "to": [
+     -5.9,
+     1.5,
+     2.1
+    ],
+    "look": [
+     -4.6,
+     1.45,
+     -0.2
+    ],
+    "focus": "F",
+    "fstop": 3
+   },
+   "frame": {
+    "who": "F",
+    "size": "mcu",
+    "eyes": 0.36
+   },
+   "crop": null,
+   "figs": [
+    {
+     "who": "F",
+     "at": [
+      -3.8,
+      0,
+      -0.2
+     ],
+     "to": [
+      -4.6,
+      0,
+      -0.2
+     ],
+     "move": [
+      0,
+      0.35
+     ],
+     "yaw": -90,
+     "poses": [
+      [
+       0,
+       "stand"
+      ],
+      [
+       0.4,
+       "stand"
+      ],
+      [
+       0.7,
+       "look-back-r"
+      ],
+      [
+       0.85,
+       "look-back-r+head-down"
+      ]
+     ],
+     "lookAt": [
+      3,
+      1.4,
+      1.2
+     ],
+     "face": [
+      [
+       0,
+       "sad"
+      ],
+      [
+       1,
+       "tearful"
+      ]
+     ],
+     "model": "F_day"
+    }
+   ],
+   "props": [],
+   "fx": {
+    "whiteout": [
+     0.72,
+     1
+    ]
+   },
+   "info": {
+    "fn": "aftermath",
+    "frame": "medium, then the path",
+    "why": "her turn comes after his; the fog has already closed",
+    "location": "tea_path",
+    "start_frame": "A woman walks away along the foggy path mid-step, seen in three-quarter back view with her saree end over her head, soft gold breaking through the fog over the empty path behind her",
+    "pressure": "the empty fog where he was",
+    "micro": "a half turn, shoulders rise, she stops herself; her eyes close for one breath as the fog whites out (the daydream starts behind her eyes)",
+    "motif": "mist erasing him; the fog thickens to white (match cut into the steam of 05A)",
+    "light": "she stays clearly visible in thin height fog, backlit rim light on her hair and saree, foreground tea; soft gold breaking through, then the fog swells to white",
+    "sound": "phrase resolves into verse 1",
+    "end_frame": "her profile turned back, the fog swallowing the frame to white",
+    "risk": "low (single)"
+   },
+   "note": "fog swells to white = match cut into the steam of 05A"
+  },
+  {
+   "id": "05A",
+   "scene": 5,
+   "section": "fantasy",
+   "title": "The life they never had",
+   "t0": 84,
+   "t1": 89,
+   "lens": 40,
+   "aspect": "16:9",
+   "move": "gentle handheld sway",
+   "action": "out of the white, the fog resolves into steam rising from a ceramic cup of tea her hand sets down on a wooden table",
+   "viral": false,
+   "set": "veranda",
+   "variant": null,
+   "time": "golden",
+   "light": {
+    "key": {
+     "type": "dir",
+     "pos": [
+      10,
+      3,
+      -9
+     ],
+     "target": [
+      0,
+      0.9,
+      -0.8
+     ],
+     "color": "#ffc27a",
+     "intensity": 2.2,
+     "castShadow": true,
+     "span": 4
+    },
+    "fill": {
+     "type": "spot",
+     "pos": {
+      "cam": [
+       0.4,
+       0.4,
+       -0.5
+      ]
+     },
+     "target": [
+      0,
+      0.9,
+      -0.8
+     ],
+     "color": "#ffe0b0",
+     "intensity": 3,
+     "angle": 60,
+     "penumbra": 1
+    },
+    "ambient": {
+     "key": 0,
+     "hemi": 0.6
+    },
+    "exposure": 0.55,
+    "grade": "golden_dream",
+    "bloom": {
+     "strength": 0.5,
+     "radius": 0.7,
+     "threshold": 6
+    }
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     0.55,
+     1,
+     0
+    ],
+    "look": [
+     0.1,
+     0.78,
+     -0.8
+    ],
+    "shake": 0.004,
+    "focus": 0.95,
+    "fstop": 4
+   },
+   "frame": null,
+   "crop": null,
+   "figs": [
+    {
+     "who": "F",
+     "at": [
+      0.53,
+      0,
+      -0.8
+     ],
+     "yaw": -90,
+     "pose": "sit+reach-table+touch-her",
+     "face": "smile",
+     "lookAt": "M",
+     "model": "F_saree_gold"
+    },
+    {
+     "who": "M",
+     "at": [
+      -0.65,
+      0,
+      -0.8
+     ],
+     "yaw": 90,
+     "pose": "sit+desk",
+     "face": "polite",
+     "lookAt": "F",
+     "model": "M"
+    }
+   ],
+   "props": [],
+   "fx": {
+    "whitein": [
+     0,
+     0.35
+    ]
+   },
+   "info": {
+    "fn": "shift",
+    "frame": "insert",
+    "why": "the handheld warmth is new; it tells us this world is different",
+    "location": "veranda",
+    "start_frame": "A ceramic tea cup sits centered on a sunlit wooden table, steam rising around a woman's hand resting beside the cup in warm golden flare",
+    "pressure": "golden morning sun and rising steam",
+    "micro": "her fingers slide the cup across the wood toward someone",
+    "motif": "steam (water, warm this time)",
+    "light": "warm golden hour, halation, soft flare",
+    "sound": "female vocal \"මා හමුවූවා නම් බිරිඳක් වී...\"",
+    "end_frame": "cup centred, steam lit gold",
+    "risk": "low (no pouring)"
+   },
+   "note": ""
+  },
+  {
+   "id": "05B",
+   "scene": 5,
+   "section": "fantasy",
+   "title": "She laughs",
+   "t0": 89,
+   "t1": 94,
+   "lens": 40,
+   "aspect": "16:9",
+   "move": "slow push-in",
+   "action": "seated together on the veranda, she laughs at something he said, pushing the cup closer to him; misty valley behind",
+   "viral": false,
+   "set": "veranda",
+   "variant": null,
+   "time": "golden",
+   "light": {
+    "key": {
+     "type": "dir",
+     "pos": [
+      10,
+      3,
+      -9
+     ],
+     "target": [
+      0,
+      0.9,
+      -0.8
+     ],
+     "color": "#ffc27a",
+     "intensity": 2.2,
+     "castShadow": true,
+     "span": 4
+    },
+    "fill": {
+     "type": "spot",
+     "pos": {
+      "cam": [
+       0.4,
+       0.4,
+       -0.5
+      ]
+     },
+     "target": [
+      0,
+      0.9,
+      -0.8
+     ],
+     "color": "#ffe0b0",
+     "intensity": 3,
+     "angle": 60,
+     "penumbra": 1
+    },
+    "ambient": {
+     "key": 0,
+     "hemi": 0.6
+    },
+    "exposure": 0.55,
+    "grade": "golden_dream",
+    "bloom": {
+     "strength": 0.5,
+     "radius": 0.7,
+     "threshold": 6
+    }
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     -1.35,
+     1.15,
+     -0.25
+    ],
+    "to": [
+     -1.15,
+     1.13,
+     -0.4
+    ],
+    "look": [
+     0.65,
+     1.02,
+     -0.85
+    ],
+    "shake": 0.004,
+    "focus": "F",
+    "fstop": 2
+   },
+   "frame": {
+    "who": "F",
+    "size": "mcu",
+    "eyes": 0.4
+   },
+   "crop": null,
+   "figs": [
+    {
+     "who": "F",
+     "at": [
+      0.65,
+      0,
+      -0.8
+     ],
+     "yaw": -90,
+     "poses": [
+      [
+       0,
+       "sit+reach-table"
+      ],
+      [
+       0.4,
+       "sit+laugh"
+      ],
+      [
+       0.85,
+       "sit+reach-table"
+      ]
+     ],
+     "face": [
+      [
+       0,
+       "smile"
+      ],
+      [
+       0.4,
+       "laugh"
+      ],
+      [
+       0.85,
+       "smile"
+      ]
+     ],
+     "lookAt": "M",
+     "model": "F_saree_gold"
+    },
+    {
+     "who": "M",
+     "at": [
+      -0.65,
+      0,
+      -0.8
+     ],
+     "yaw": 90,
+     "pose": "sit+desk",
+     "face": "polite",
+     "lookAt": "F",
+     "model": "M"
+    }
+   ],
+   "props": [],
+   "fx": {},
+   "info": {
+    "fn": "shift",
+    "frame": "medium two-shot",
+    "why": "we lean into the happiness",
+    "location": "veranda",
+    "start_frame": "Across a veranda table, a woman sits with fingers near her mouth and an open laughing expression, while a man remains softly blurred opposite her against a misty valley",
+    "pressure": "sunlit mist in the valley, dust motes in the sun",
+    "micro": "she covers her laugh with her fingers, eyes creased",
+    "motif": "the ivory saree (only in the fantasy)",
+    "light": "warm gold, lens flare at the frame edge",
+    "sound": "female line continues",
+    "end_frame": "her laughing, him blurred in the foreground",
+    "risk": "medium (two people at a table)"
+   },
+   "note": ""
+  },
+  {
+   "id": "05C",
+   "scene": 5,
+   "section": "fantasy",
+   "title": "His unguarded smile",
+   "t0": 94,
+   "t1": 96,
+   "lens": 28,
+   "aspect": "16:9",
+   "move": "gentle handheld",
+   "action": "he watches her and smiles, all the tension gone from his face",
+   "viral": false,
+   "set": "veranda",
+   "variant": null,
+   "time": "golden",
+   "light": {
+    "key": {
+     "type": "dir",
+     "pos": [
+      10,
+      3,
+      -9
+     ],
+     "target": [
+      0,
+      0.9,
+      -0.8
+     ],
+     "color": "#ffc27a",
+     "intensity": 2.2,
+     "castShadow": true,
+     "span": 4
+    },
+    "fill": {
+     "type": "spot",
+     "pos": {
+      "cam": [
+       0.4,
+       0.4,
+       -0.5
+      ]
+     },
+     "target": [
+      0,
+      0.9,
+      -0.8
+     ],
+     "color": "#ffe0b0",
+     "intensity": 3,
+     "angle": 60,
+     "penumbra": 1
+    },
+    "ambient": {
+     "key": 0,
+     "hemi": 0.6
+    },
+    "exposure": 0.55,
+    "grade": "golden_dream",
+    "bloom": {
+     "strength": 0.5,
+     "radius": 0.7,
+     "threshold": 6
+    }
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     0.3,
+     1.14,
+     -0.45
+    ],
+    "look": [
+     -0.65,
+     1.08,
+     -0.8
+    ],
+    "lens": 28,
+    "shake": 0.004,
+    "focus": "M",
+    "fstop": 2
+   },
+   "frame": {
+    "who": "M",
+    "size": "cu",
+    "eyes": 0.4
+   },
+   "crop": null,
+   "figs": [
+    {
+     "who": "M",
+     "at": [
+      -0.65,
+      0,
+      -0.8
+     ],
+     "yaw": 90,
+     "poses": [
+      [
+       0,
+       "sit+desk"
+      ],
+      [
+       0.5,
+       "sit+desk+head-up"
+      ]
+     ],
+     "face": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       0.5,
+       "smile"
+      ]
+     ],
+     "lookAt": "F",
+     "model": "M"
+    },
+    {
+     "who": "F",
+     "at": [
+      0.53,
+      0,
+      -0.8
+     ],
+     "yaw": -90,
+     "pose": "sit+reach-table+touch-her",
+     "face": "smile",
+     "lookAt": "M",
+     "model": "F_saree_gold"
+    }
+   ],
+   "props": [],
+   "fx": {},
+   "info": {
+    "fn": "reaction",
+    "frame": "close-up",
+    "why": "the camera rests on him as he relaxes",
+    "location": "veranda",
+    "start_frame": "A seated man in golden close-up faces the woman across the table, his silver watch resting beside the steaming cup and his shoulders held easy",
+    "pressure": "warm sun on his face, steam between them",
+    "micro": "shoulders drop, eyes soften, a slow smile",
+    "motif": "the silver watch on his wrist, resting on the table",
+    "light": "warm gold, soft flare",
+    "sound": "male vocal \"මිහිරි මෙවන් මතක පෙළක්...\"",
+    "end_frame": "his smile in golden light",
+    "risk": "low"
+   },
+   "note": ""
+  },
+  {
+   "id": "05C2",
+   "scene": 5,
+   "section": "fantasy",
+   "title": "Between the tea rows",
+   "t0": 96,
+   "t1": 98.5,
+   "lens": 35,
+   "aspect": "16:9",
+   "move": "slow tracking shot backward in front of them",
+   "action": "in warm golden light they walk hand in hand between rows of tea bushes; she pulls him along by the hand, laughing, and he follows with a smile",
+   "viral": false,
+   "set": "tea_path",
+   "variant": null,
+   "time": "golden",
+   "light": {
+    "rim": {
+     "type": "spot",
+     "pos": {
+      "behind": "F",
+      "d": 3,
+      "up": 1.2
+     },
+     "target": "F@1.4",
+     "color": "#ffd9a0",
+     "intensity": 30,
+     "angle": 40,
+     "penumbra": 1,
+     "distance": 25
+    },
+    "fill": {
+     "type": "spot",
+     "pos": {
+      "behind": "F",
+      "d": -2.5,
+      "up": 1.8
+     },
+     "target": "F",
+     "color": "#ffe8c0",
+     "intensity": 7,
+     "angle": 60,
+     "penumbra": 1,
+     "distance": 25
+    },
+    "ambient": {
+     "hemi": 1
+    },
+    "exposure": 0.8,
+    "grade": "golden_dream",
+    "bloom": {
+     "strength": 0.5,
+     "radius": 0.7,
+     "threshold": 4
+    }
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     1.3,
+     1.25,
+     0.2
+    ],
+    "to": [
+     2.4,
+     1.25,
+     0.2
+    ],
+    "look": [
+     -0.5,
+     1.15,
+     0.2
+    ],
+    "lens": 35,
+    "ease": "linear",
+    "focus": "F",
+    "fstop": 3.5,
+    "shake": 0.004
+   },
+   "frame": null,
+   "crop": null,
+   "figs": [
+    {
+     "who": "F",
+     "at": [
+      -1.9,
+      0,
+      0
+     ],
+     "to": [
+      -0.8,
+      0,
+      0
+     ],
+     "move": [
+      0,
+      1
+     ],
+     "yaw": 90,
+     "pose": "stand+hands-r",
+     "face": "giggle",
+     "lookAt": "M",
+     "model": "F_saree_gold"
+    },
+    {
+     "who": "M",
+     "at": [
+      -2.2,
+      0,
+      0.45
+     ],
+     "to": [
+      -1.1,
+      0,
+      0.45
+     ],
+     "move": [
+      0,
+      1
+     ],
+     "yaw": 90,
+     "pose": "stand+hands-l",
+     "face": "smile",
+     "lookAt": "F",
+     "model": "M"
+    }
+   ],
+   "props": [],
+   "fx": {},
+   "info": {
+    "fn": "reaction",
+    "frame": "medium-wide, tracking backwards",
+    "why": "more of the life they never had: simple joy, hand in hand",
+    "location": "tea_path",
+    "start_frame": "In golden backlight a man and a woman in a soft gold saree walk hand in hand between trimmed tea rows, she half turned toward him laughing, no ring on his hand",
+    "pressure": "low gold sun through thinning mist, tea leaves brushing their sleeves",
+    "micro": "she looks back over her shoulder laughing and tugs his hand; he lengthens his stride to match",
+    "motif": "water and mist become warmth; the touch that never happens in reality",
+    "light": "honey gold, backlit rim light, soft flare",
+    "sound": "male vocal \"මිහිරි මෙවන් මතක පෙළක්...\"",
+    "end_frame": "the two of them walking away along the golden tea rows, hands joined",
+    "risk": "medium (two people, hands joined); keep the pace slow, one clean hand-hold"
+   },
+   "note": "golden light between the tea rows; they walk hand in hand toward camera, she pulls him along laughing, he follows with a smile"
+  },
+  {
+   "id": "05C3",
+   "scene": 5,
+   "section": "fantasy",
+   "title": "Playing for her",
+   "t0": 98.5,
+   "t1": 101,
+   "lens": 35,
+   "aspect": "16:9",
+   "move": "slow push-in, gentle handheld",
+   "action": "on the veranda an old upright piano; she sits beside him on the bench as he plays, then rests her head on his shoulder and closes her eyes",
+   "viral": false,
+   "set": "veranda",
+   "variant": null,
+   "time": "golden",
+   "light": {
+    "key": {
+     "type": "dir",
+     "pos": [
+      -10,
+      2.2,
+      -5
+     ],
+     "target": [
+      1.4,
+      1.1,
+      -0.8
+     ],
+     "color": "#ffb457",
+     "intensity": 4.5,
+     "castShadow": true,
+     "span": 4
+    },
+    "fill": {
+     "type": "spot",
+     "pos": {
+      "cam": [
+       0.45,
+       0.5,
+       0
+      ]
+     },
+     "target": [
+      1.4,
+      1.2,
+      -0.8
+     ],
+     "color": "#ffdcae",
+     "intensity": 8,
+     "angle": 50,
+     "penumbra": 1,
+     "distance": 12
+    },
+    "ambient": {
+     "key": 0,
+     "hemi": 0.6
+    },
+    "exposure": 0.55,
+    "grade": "golden_dream",
+    "bloom": {
+     "strength": 0.5,
+     "radius": 0.7,
+     "threshold": 6
+    }
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     -0.9,
+     1.45,
+     2.4
+    ],
+    "to": [
+     -0.5,
+     1.45,
+     2
+    ],
+    "look": [
+     1.7,
+     1.05,
+     -0.75
+    ],
+    "lens": 35,
+    "shake": 0.003,
+    "focus": 3.9,
+    "fstop": 5
+   },
+   "frame": null,
+   "crop": null,
+   "figs": [
+    {
+     "who": "M",
+     "at": [
+      1.35,
+      0,
+      -0.62
+     ],
+     "yaw": 90,
+     "poses": [
+      [
+       0,
+       "sit+piano-play"
+      ],
+      [
+       0.7,
+       "sit+piano-play"
+      ],
+      [
+       0.9,
+       "sit+piano-sit"
+      ]
+     ],
+     "face": [
+      [
+       0,
+       "smile"
+      ],
+      [
+       0.7,
+       "tender"
+      ]
+     ],
+     "lookAt": [
+      [
+       0,
+       [
+        1.9,
+        0.9,
+        -0.6
+       ]
+      ],
+      [
+       0.4,
+       [
+        1.9,
+        0.9,
+        -0.6
+       ]
+      ],
+      [
+       0.6,
+       "F"
+      ]
+     ],
+     "model": "M"
+    },
+    {
+     "who": "F",
+     "at": [
+      1.35,
+      0,
+      -0.98
+     ],
+     "yaw": 90,
+     "poses": [
+      [
+       0,
+       "sit+lap"
+      ],
+      [
+       0.4,
+       "sit+lap"
+      ],
+      [
+       0.7,
+       "sit+lap+bench-share"
+      ]
+     ],
+     "tone": 0.8,
+     "face": [
+      [
+       0,
+       "smile"
+      ],
+      [
+       0.7,
+       "tender"
+      ],
+      [
+       0.85,
+       "eyes-closed"
+      ]
+     ],
+     "lookAt": [
+      [
+       0,
+       "M"
+      ],
+      [
+       0.4,
+       "M"
+      ]
+     ],
+     "model": "F_saree_gold"
+    }
+   ],
+   "props": [
+    {
+     "type": "piano",
+     "at": [
+      2.3,
+      0,
+      -0.8
+     ],
+     "rot": [
+      0,
+      -90,
+      0
+     ]
+    },
+    {
+     "type": "song_sheet",
+     "on": "piano",
+     "mount": "stand"
+    },
+    {
+     "type": "piano_bench",
+     "at": [
+      1.35,
+      0,
+      -0.8
+     ],
+     "rot": [
+      0,
+      -90,
+      0
+     ]
+    }
+   ],
+   "fx": {},
+   "info": {
+    "fn": "reaction",
+    "frame": "medium two-shot, slightly low",
+    "why": "he finally plays the song to her, in the only world where he can",
+    "location": "veranda",
+    "start_frame": "On a sunlit veranda over a misty valley a man and a woman in a soft gold saree sit side by side at an old upright piano, his hands on the keys, her head against his shoulder, no ring on his hand",
+    "pressure": "warm sun across the keys, mist in the valley behind the railing",
+    "micro": "his fingers keep playing as her head settles on his shoulder; he smiles without looking away from the keys",
+    "motif": "the song finally played to her; the piano (his object) in the dream",
+    "light": "warm gold, soft flare, creamy highlights on the keys",
+    "sound": "male vocal \"මිහිරි මෙවන් මතක පෙළක්...\", the piano plays the melody",
+    "end_frame": "her head on his shoulder, his hands still playing, golden light",
+    "risk": "medium (two people, piano hands); keep fingers simple, sheet unreadable"
+   },
+   "note": "on the veranda an old upright piano; she sits beside him on the bench as he plays, then rests her head on his shoulder and closes her eyes"
+  },
+  {
+   "id": "05D",
+   "scene": 5,
+   "section": "fantasy",
+   "title": "The only touch",
+   "t0": 101,
+   "t1": 103,
+   "lens": 60,
+   "aspect": "16:9",
+   "move": "static; the light flares to white at the end",
+   "action": "her hand rests on his bare wrist over the silver watch (no ring on his hand in this world); they stay like that; sunlight floods the lens",
+   "viral": false,
+   "set": "veranda",
+   "variant": null,
+   "time": "golden",
+   "light": {
+    "key": {
+     "type": "dir",
+     "pos": [
+      10,
+      3,
+      -9
+     ],
+     "target": [
+      0,
+      0.9,
+      -0.8
+     ],
+     "color": "#ffc27a",
+     "intensity": 2.2,
+     "castShadow": true,
+     "span": 4
+    },
+    "fill": {
+     "type": "spot",
+     "pos": {
+      "cam": [
+       0.4,
+       0.4,
+       -0.5
+      ]
+     },
+     "target": [
+      0,
+      0.9,
+      -0.8
+     ],
+     "color": "#ffe0b0",
+     "intensity": 3,
+     "angle": 60,
+     "penumbra": 1
+    },
+    "ambient": {
+     "key": 0,
+     "hemi": 0.6
+    },
+    "exposure": 0.55,
+    "grade": "golden_dream",
+    "bloom": {
+     "strength": 0.5,
+     "radius": 0.7,
+     "threshold": 6
+    }
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     0,
+     1.45,
+     0.8
+    ],
+    "look": [
+     0,
+     0.74,
+     -0.8
+    ],
+    "lens": 60,
+    "focus": 1.8,
+    "fstop": 4
+   },
+   "frame": null,
+   "crop": null,
+   "figs": [
+    {
+     "who": "F",
+     "at": [
+      0.53,
+      0,
+      -0.8
+     ],
+     "yaw": -90,
+     "pose": "sit+reach-table+touch-her",
+     "face": "smile",
+     "lookAt": "M",
+     "model": "F_saree_gold"
+    },
+    {
+     "who": "M",
+     "at": [
+      -0.53,
+      0,
+      -0.8
+     ],
+     "yaw": 90,
+     "pose": "sit+desk+touch-his",
+     "face": [
+      [
+       0,
+       "polite"
+      ],
+      [
+       1,
+       "smile"
+      ]
+     ],
+     "lookAt": "F",
+     "model": "M"
+    }
+   ],
+   "props": [],
+   "fx": {
+    "whiteout": [
+     0.55,
+     1
+    ]
+   },
+   "info": {
+    "fn": "impact",
+    "frame": "insert",
+    "why": "the flare ends the dream",
+    "location": "veranda",
+    "start_frame": "In a sunlit insert, a woman's hand rests across a man's bare wrist and silver watch on the wooden table, their fingers still beneath golden flare",
+    "pressure": "sunlight swelling until it washes out the frame",
+    "micro": "her thumb moves once across the back of his bare hand",
+    "motif": "the watch (time they don't have)",
+    "light": "gold blowing out to white",
+    "sound": "line ends; under the swell a clock starts ticking and night curtains breathe (pre-lap of 06A), then a breath of silence",
+    "end_frame": "white flare",
+    "risk": "medium (two hands); keep it simple, one hand on one wrist"
+   },
+   "note": ""
+  },
+  {
+   "id": "06A",
+   "scene": 6,
+   "section": "verse1_end",
+   "title": "Narrow bed",
+   "t0": 103,
+   "t1": 108,
+   "lens": 40,
+   "aspect": "2.39",
+   "move": "slow backward dolly-out",
+   "action": "she sits on the edge of her narrow girlhood bed, hands in her lap, humming softly under her breath, her thumb resting on her gold stud earring",
+   "viral": false,
+   "set": "bedroom",
+   "variant": "her",
+   "time": "night",
+   "light": {
+    "key": {
+     "type": "spot",
+     "pos": [
+      -5.8,
+      2.6,
+      -1.4
+     ],
+     "target": [
+      0.45,
+      0.55,
+      -1.5
+     ],
+     "color": "#a9bff0",
+     "intensity": 38,
+     "angle": 30,
+     "penumbra": 0.5,
+     "castShadow": true,
+     "shadowRes": 2048,
+     "distance": 20
+    },
+    "fill": {
+     "type": "spot",
+     "pos": {
+      "cam": [
+       0.3,
+       0.5,
+       -0.5
+      ]
+     },
+     "target": [
+      0.75,
+      1,
+      -1.2
+     ],
+     "color": "#9bb0e0",
+     "intensity": 3,
+     "angle": 50,
+     "penumbra": 1
+    },
+    "rim": {
+     "type": "point",
+     "pos": [
+      0.8,
+      1.6,
+      -2.2
+     ],
+     "color": "#c8d4ff",
+     "intensity": 1,
+     "distance": 6
+    },
+    "exposure": 1,
+    "grade": "moon_blue"
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     2,
+     1.2,
+     -0.15
+    ],
+    "to": [
+     2.75,
+     1.38,
+     0.45
+    ],
+    "look": [
+     0.75,
+     0.95,
+     -1.2
+    ],
+    "lens": 40,
+    "focus": "F",
+    "fstop": 4
+   },
+   "frame": null,
+   "crop": null,
+   "figs": [
+    {
+     "who": "F",
+     "model": "F_night",
+     "at": [
+      0.72,
+      0.03,
+      -1.2
+     ],
+     "yaw": 90,
+     "poses": [
+      [
+       0,
+       "sit+lap"
+      ],
+      [
+       0.25,
+       "sit+lap"
+      ],
+      [
+       0.45,
+       "sit+lap+hand-ear"
+      ],
+      [
+       0.85,
+       "sit+lap+hand-ear"
+      ],
+      [
+       1,
+       "sit+lap"
+      ]
+     ],
+     "face": [
+      [
+       0,
+       "hum"
+      ],
+      [
+       0.5,
+       "hum"
+      ],
+      [
+       0.8,
+       "hum-soft"
+      ]
+     ],
+     "tone": 0.2
+    }
+   ],
+   "props": [],
+   "fx": {
+    "fill": 0.9
+   },
+   "info": {
+    "fn": "aftermath",
+    "frame": "wide-medium",
+    "why": "the room grows around her; she grows smaller in it",
+    "location": "bedroom_f",
+    "start_frame": "A wide moonlit bedroom frames a young woman seated on the edge of a narrow girlhood bed, hands in her lap and one thumb at her gold stud earring, lips softly parted",
+    "pressure": "sheer curtains breathing in the night breeze; the quiet, moonlit room around her",
+    "micro": "thumb touching her gold stud earring; her lips barely moving with a hummed melody",
+    "motif": "bed posts and window slats framing her (frames within frames)",
+    "light": "cold desaturated moonlight through tall slatted windows",
+    "sound": "female vocal \"මා අද තනි යහනේ\"; under it, her barely audible hum",
+    "end_frame": "a small figure on the edge of a narrow bed, the moonlit room around her",
+    "risk": "low"
+   },
+   "note": "she sits on the edge of her narrow girlhood bed, hands in her lap, humming, facing the camera in soft moonlight (thumb-at-stud not posed); the dolly-out reveals the room around her"
+  },
+  {
+   "id": "06B",
+   "scene": 6,
+   "section": "verse1_end",
+   "title": "Another's embrace",
+   "t0": 108,
+   "t1": 112,
+   "lens": 55,
+   "aspect": "2.39",
+   "move": "slow backward dolly-out, matching 06A",
+   "action": "she sleeps curled into his chest, his arm around her; he kisses her forehead and lies awake, content and troubled at once, his eyes drifting to the moonlit window; no one turns away",
+   "viral": false,
+   "set": "bedroom",
+   "variant": "his",
+   "time": "night",
+   "light": {
+    "key": {
+     "type": "spot",
+     "pos": [
+      -5.8,
+      2.6,
+      -0.9
+     ],
+     "target": [
+      0,
+      0.6,
+      -0.3
+     ],
+     "color": "#a9bff0",
+     "intensity": 70,
+     "angle": 34,
+     "penumbra": 0.12,
+     "castShadow": true,
+     "shadowRes": 2048,
+     "distance": 20
+    },
+    "fill": {
+     "type": "spot",
+     "pos": {
+      "cam": [
+       0.3,
+       0.3,
+       -0.5
+      ]
+     },
+     "target": [
+      0,
+      0.6,
+      -0.3
+     ],
+     "color": "#7f97c8",
+     "intensity": 4,
+     "angle": 60,
+     "penumbra": 1
+    },
+    "rim": {
+     "type": "point",
+     "pos": [
+      0.8,
+      1.6,
+      -1.9
+     ],
+     "color": "#c8d4ff",
+     "intensity": 2,
+     "distance": 6
+    },
+    "exposure": 0.9,
+    "grade": "moon_blue"
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     0,
+     2.2,
+     0.55
+    ],
+    "to": [
+     0,
+     2.4,
+     0.95
+    ],
+    "look": [
+     -0.15,
+     0.8,
+     -0.75
+    ],
+    "lens": 55,
+    "focus": 1.6,
+    "fstop": 2.8
+   },
+   "frame": null,
+   "crop": null,
+   "figs": [
+    {
+     "who": "M",
+     "at": [
+      -0.45,
+      0.74,
+      -0.25
+     ],
+     "yaw": 0,
+     "poses": [
+      [
+       0,
+       "lie+arm-around"
+      ],
+      [
+       0.3,
+       "lie+arm-around"
+      ],
+      [
+       0.45,
+       "lie+arm-around+kiss-turn"
+      ],
+      [
+       0.62,
+       "lie+arm-around+kiss-turn"
+      ],
+      [
+       0.8,
+       "lie+arm-around+look-left-lie"
+      ]
+     ],
+     "face": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       0.3,
+       "neutral"
+      ],
+      [
+       0.45,
+       "tender"
+      ],
+      [
+       0.62,
+       "tender"
+      ],
+      [
+       0.8,
+       "worried"
+      ]
+     ],
+     "model": "M_home"
+    },
+    {
+     "who": "W",
+     "at": [
+      0.1,
+      0.78,
+      -0.3
+     ],
+     "yaw": 0,
+     "pose": "lie-curl",
+     "face": "asleep",
+     "model": "W_home"
+    }
+   ],
+   "props": [],
+   "fx": {},
+   "info": {
+    "fn": "pressure",
+    "frame": "medium, from above",
+    "why": "mirror of 06A; same move, same light",
+    "location": "bedroom_m",
+    "start_frame": "From high above, a woman sleeps curled into a man's chest under moonlit sheet stripes, his arm around her, her peaceful face visible against his shirt",
+    "pressure": "same cold moonlight; her slow breathing against his chest",
+    "micro": "his lips press to her forehead, then his eyes open and drift to the moonlit window; a warm face with a troubled brow",
+    "motif": "the mirror of her empty bed; his bed is full, and still he lies awake",
+    "light": "cool moonlight through slats striping the sheets, warmed by the tenderness between them",
+    "sound": "male vocal \"මා හද අන් තුරුලේ\"",
+    "end_frame": "him awake with his wife asleep in his arm, his eyes on the moonlit window, a stripe of moonlight across the sheet",
+    "risk": "medium (two faces, intimate pose; her face is shown, same face as in 02A1 and 08B); high three-quarter angle, no reflections"
+   },
+   "note": "she sleeps curled into his chest, his arm around her; he kisses her forehead, then lies awake, his eyes drifting to the moonlit window (-X wall)"
+  },
+  {
+   "id": "07A",
+   "scene": 7,
+   "section": "interlude2",
+   "title": "His light on the headland",
+   "t0": 112,
+   "t1": 117,
+   "lens": 35,
+   "aspect": "2.39",
+   "move": "static",
+   "action": "the same night, the power is out along the coast; she stands in the open back door of her house above the beach and looks up at the headland, where the only light is one small flickering amber point — his oil lamp",
+   "viral": false,
+   "set": "coast",
+   "variant": null,
+   "time": "night",
+   "light": {
+    "key": {
+     "type": "spot",
+     "pos": {
+      "at": "F",
+      "off": [
+       4,
+       5,
+       -5
+      ]
+     },
+     "target": "F@1.4",
+     "color": "#a9bff0",
+     "intensity": 170,
+     "angle": 13,
+     "penumbra": 0.8,
+     "distance": 40
+    },
+    "rim": {
+     "type": "spot",
+     "pos": [
+      -14.3,
+      1.4,
+      8.3
+     ],
+     "target": "F@1.2",
+     "color": "#ffb867",
+     "intensity": 14,
+     "angle": 12,
+     "penumbra": 0.8,
+     "distance": 40
+    },
+    "fill": {
+     "type": "spot",
+     "pos": {
+      "behind": "F",
+      "d": -2.5,
+      "side": -1,
+      "up": 0.5
+     },
+     "target": "F",
+     "color": "#7f97c8",
+     "intensity": 3,
+     "angle": 60,
+     "penumbra": 1,
+     "distance": 12
+    },
+    "practicals": [
+     {
+      "type": "point",
+      "pos": [
+       -14.3,
+       1.3,
+       8.4
+      ],
+      "color": "#ffb867",
+      "intensity": 12,
+      "distance": 30,
+      "flicker": 0.03
+     },
+     {
+      "type": "point",
+      "pos": [
+       26.8,
+       25.9,
+       6
+      ],
+      "color": "#ffaa50",
+      "intensity": 40,
+      "distance": 20,
+      "flicker": 0.25
+     }
+    ],
+    "grade": "moon_blue",
+    "bloom": {
+     "strength": 0.3,
+     "threshold": 1.5
+    },
+    "exposure": 0.7
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     -14.4,
+     1,
+     8.6
+    ],
+    "look": [
+     -5.55,
+     5.07,
+     6.4
+    ],
+    "lens": 35,
+    "focus": "F",
+    "fstop": 2.8
+   },
+   "frame": null,
+   "crop": null,
+   "figs": [
+    {
+     "who": "F",
+     "at": [
+      -12.8,
+      0.39,
+      7.75
+     ],
+     "yaw": 92,
+     "pose": "stand+head-up",
+     "face": "sad",
+     "lookAt": [
+      -5.5,
+      5,
+      6.4
+     ],
+     "model": "F_day"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "at": [
+      -15,
+      0.4,
+      9
+     ],
+     "rot": [
+      0,
+      120,
+      0
+     ]
+    },
+    {
+     "type": "glow",
+     "at": [
+      27.2,
+      25.9,
+      6
+     ]
+    }
+   ],
+   "fx": {
+    "fill": 1
+   },
+   "info": {
+    "fn": "shift",
+    "frame": "medium-wide, from behind her",
+    "why": "we cross to her side of the night and look where she looks",
+    "location": "coast",
+    "start_frame": "From behind, a woman stands within her open back doorway, one hand on the frame, facing a dark coast and a lone tiny amber light above her shoulder",
+    "pressure": "the dark coast, every other window black; sea wind pulling at the door curtain",
+    "micro": "her hand rests on the door frame; she doesn't step out",
+    "motif": "amber = longing; frames within frames (the doorway); the power cut makes his light the only one",
+    "light": "near darkness, faint moon; one tiny amber point far away on the headland",
+    "sound": "strings enter over the sea",
+    "end_frame": "her dark silhouette in the doorway, the amber point above her shoulder",
+    "risk": "low (silhouette; tiny practical light)"
+   },
+   "note": "power cut; his oil-lamp window is the only light on the headland. Previz cheat - the set's house sits behind the cliff edge, so a glow at the edge stands in for it"
+  },
+  {
+   "id": "07B",
+   "scene": 7,
+   "section": "interlude2",
+   "title": "The last verse",
+   "t0": 117,
+   "t1": 124,
+   "lens": 38,
+   "aspect": "2.39",
+   "move": "rack focus from the pencil tip to the flame, then hold on him",
+   "action": "by the oil lamp (the electric desk lamp beside it dark) he writes the last verse on the song sheet on the old upright piano's music stand; then he sets the pencil down and presses his palm against his mouth",
+   "viral": false,
+   "set": "his_room",
+   "variant": null,
+   "time": "interior",
+   "light": {
+    "key": {
+     "type": "point",
+     "pos": [
+      -2.05,
+      1.66,
+      -1.18
+     ],
+     "color": "#ff9a3c",
+     "intensity": 1.6,
+     "distance": 4,
+     "flicker": 0.28
+    },
+    "fill": {
+     "type": "spot",
+     "pos": [
+      0,
+      2.2,
+      -1.9
+     ],
+     "target": "M@1.3",
+     "color": "#6d84b0",
+     "intensity": 1.2,
+     "angle": 60,
+     "penumbra": 1
+    },
+    "rim": {
+     "type": "spot",
+     "pos": [
+      -0.9,
+      1.9,
+      -1.6
+     ],
+     "target": "M@1.3",
+     "color": "#ffa860",
+     "intensity": 0.8,
+     "angle": 50,
+     "penumbra": 1,
+     "flicker": 0.28
+    },
+    "ambient": {
+     "hemi": 0.3
+    },
+    "grade": "warm_amber",
+    "bloom": {
+     "strength": 0.3,
+     "radius": 0.5,
+     "threshold": 1.6
+    }
+   },
+   "sky": null,
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       -0.6,
+       1.5,
+       -1.6
+      ],
+      [
+       -1.85,
+       1.4,
+       -0.9
+      ]
+     ],
+     [
+      0.5,
+      [
+       -0.7,
+       1.48,
+       -1.5
+      ],
+      [
+       -1.85,
+       1.38,
+       -0.88
+      ]
+     ],
+     [
+      0.72,
+      [
+       -0.95,
+       1.33,
+       -1.4
+      ],
+      [
+       -1.62,
+       1.22,
+       -0.72
+      ]
+     ],
+     [
+      1,
+      [
+       -1,
+       1.33,
+       -1.35
+      ],
+      [
+       -1.62,
+       1.22,
+       -0.72
+      ]
+     ]
+    ],
+    "lens": 38,
+    "focus": 1.55,
+    "focusTo": 1.1,
+    "fstop": 2.4
+   },
+   "frame": null,
+   "crop": "ok",
+   "figs": [
+    {
+     "who": "M",
+     "at": [
+      -1.45,
+      0,
+      -0.7
+     ],
+     "yaw": -90,
+     "poses": [
+      [
+       0,
+       "sit+piano-write"
+      ],
+      [
+       0.5,
+       "sit+piano-write"
+      ],
+      [
+       0.62,
+       "sit+piano-sit"
+      ],
+      [
+       0.72,
+       "sit+hand-mouth+head-down"
+      ]
+     ],
+     "face": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       0.6,
+       "neutral"
+      ],
+      [
+       0.78,
+       "eyes-closed"
+      ]
+     ],
+     "lookAt": [
+      -1.95,
+      1.3,
+      -0.7
+     ],
+     "tone": 0.4,
+     "model": "M_home"
+    }
+   ],
+   "props": [
+    {
+     "type": "piano",
+     "at": [
+      -2.18,
+      0,
+      -0.7
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    },
+    {
+     "type": "piano_bench",
+     "at": [
+      -1.45,
+      0,
+      -0.7
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    },
+    {
+     "type": "song_sheet",
+     "on": "piano",
+     "mount": "stand"
+    },
+    {
+     "type": "pencil",
+     "attach": "M.handR",
+     "release": 0.62,
+     "at": [
+      -1.9,
+      1.1,
+      -0.62
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "fx": {
+    "power": false
+   },
+   "info": {
+    "fn": "shift",
+    "frame": "macro insert, then medium close-up",
+    "why": "the words go out of focus; we never read them; the stop is in his body",
+    "location": "his_study",
+    "start_frame": "A macro view shows an oil-lit pencil tip poised over a handwritten song sheet with illegible, out-of-focus marks on a piano music stand, beside a dark electric desk lamp and amber flame",
+    "pressure": "flame light shivering on the sheet; the dead desk lamp at the edge of the light",
+    "micro": "the pencil hesitates over the sheet, then writes; palm over mouth, eyes closed, a slow breath out through the fingers",
+    "motif": "the song being finished; amber flame on one side of his face",
+    "light": "single flame, chiaroscuro",
+    "sound": "piano phrase, faint scratch of the pencil, strings swell",
+    "end_frame": "eyes closed, hand over his mouth, the song sheet and piano keys blurred below",
+    "risk": "medium (handwriting); keep it out of focus and unreadable (generate as two clips — pencil tip, then face)"
+   },
+   "note": "by the oil lamp on the piano top (electric lamp dark) he writes the last verse on the sheet on the stand; sets the pencil down and presses his palm to his mouth"
+  },
+  {
+   "id": "07C",
+   "scene": 7,
+   "section": "interlude2",
+   "title": "She closes the door",
+   "t0": 124,
+   "t1": 128,
+   "lens": 50,
+   "aspect": "2.39",
+   "move": "static",
+   "action": "she slowly closes the back door; reflected in the glass panel / visible past the edge of the closing door, the amber point on the headland stays until the gap shuts",
+   "viral": false,
+   "set": "coast",
+   "variant": null,
+   "time": "night",
+   "light": {
+    "key": {
+     "type": "spot",
+     "pos": {
+      "at": "F",
+      "off": [
+       -3,
+       4,
+       -7
+      ]
+     },
+     "target": "F@1.4",
+     "color": "#a9bff0",
+     "intensity": 0.8,
+     "angle": 13,
+     "penumbra": 0.8,
+     "distance": 40
+    },
+    "rim": {
+     "type": "spot",
+     "pos": [
+      -14.3,
+      1.4,
+      8.3
+     ],
+     "target": "F@1.2",
+     "color": "#ff9a40",
+     "intensity": [
+      [
+       0,
+       14
+      ],
+      [
+       0.5,
+       14
+      ],
+      [
+       0.95,
+       1
+      ]
+     ],
+     "angle": 16,
+     "penumbra": 0.9,
+     "distance": 40
+    },
+    "fill": {
+     "type": "spot",
+     "pos": {
+      "behind": "F",
+      "d": -2.5,
+      "side": -1,
+      "up": 0.5
+     },
+     "target": "F",
+     "color": "#8aa4d8",
+     "intensity": 30,
+     "angle": 60,
+     "penumbra": 1,
+     "distance": 14
+    },
+    "practicals": [
+     {
+      "type": "point",
+      "pos": [
+       -14.3,
+       1.3,
+       8.4
+      ],
+      "color": "#ffb867",
+      "intensity": [
+       [
+        0,
+        1.2
+       ],
+       [
+        0.5,
+        1.2
+       ],
+       [
+        0.95,
+        0.1
+       ]
+      ],
+      "distance": 30,
+      "flicker": 0.03
+     }
+    ],
+    "ambient": {
+     "key": 0.05,
+     "hemi": 0.25
+    },
+    "exposure": 0.8,
+    "grade": "moon_blue",
+    "bloom": {
+     "strength": 0.35,
+     "radius": 0.8,
+     "threshold": 1
+    }
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     -9.6,
+     1.35,
+     6.1
+    ],
+    "look": [
+     -14.9,
+     1.25,
+     8.9
+    ],
+    "focus": "F",
+    "fstop": 2.8
+   },
+   "frame": null,
+   "crop": null,
+   "figs": [
+    {
+     "who": "F",
+     "at": [
+      -14.4,
+      0.43,
+      8.7
+     ],
+     "to": [
+      -14.72,
+      0.43,
+      8.86
+     ],
+     "move": [
+      0.1,
+      0.45
+     ],
+     "yaws": [
+      [
+       0,
+       100
+      ],
+      [
+       0.3,
+       300
+      ]
+     ],
+     "pose": "stand+head-down",
+     "face": "tearful",
+     "tone": 0.08,
+     "model": "F_day"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "at": [
+      -15,
+      0.4,
+      9
+     ],
+     "rot": [
+      0,
+      120,
+      0
+     ],
+     "open": [
+      [
+       0,
+       1
+      ],
+      [
+       0.5,
+       1
+      ],
+      [
+       0.95,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "glow",
+     "at": [
+      -36.7,
+      1,
+      8.3
+     ],
+     "scale": 0.25,
+     "light": 0,
+     "halo": 1.4,
+     "open": [
+      [
+       0,
+       1
+      ],
+      [
+       0.5,
+       1
+      ],
+      [
+       0.93,
+       0
+      ]
+     ]
+    }
+   ],
+   "fx": {
+    "fill": 1
+   },
+   "info": {
+    "fn": "aftermath",
+    "frame": "medium, from outside on the sand",
+    "why": "the gap closing is the event",
+    "location": "her_house",
+    "start_frame": "From the sand, a woman stands inside the fully open back doorway with her head lowered, framed by curtain edges and the dark blue beach outside",
+    "pressure": "wind pushing against the door; the narrowing gap",
+    "micro": "she hesitates with the door half shut, then closes it",
+    "motif": "frames within frames; amber shut out",
+    "light": "dark blue night; the last sliver of his amber point",
+    "sound": "the latch clicks under the strings",
+    "end_frame": "the closed door, dark",
+    "risk": "low"
+   },
+   "note": "the light of the doorway narrowing = the door closing"
+  },
+  {
+   "id": "07D",
+   "scene": 7,
+   "section": "interlude2",
+   "title": "Put away",
+   "t0": 128,
+   "t1": 133,
+   "lens": 40,
+   "aspect": "2.39",
+   "move": "static",
+   "action": "he lays the finished song sheet on the piano's music stand and slowly closes the lid over the keys; his wedding band catches the flame",
+   "viral": false,
+   "set": "his_room",
+   "variant": null,
+   "time": "interior",
+   "light": {
+    "key": {
+     "type": "point",
+     "pos": [
+      -2.05,
+      1.66,
+      -1.18
+     ],
+     "color": "#ff9a3c",
+     "intensity": 1.8,
+     "distance": 4,
+     "flicker": 0.28
+    },
+    "fill": {
+     "type": "spot",
+     "pos": [
+      0,
+      2.2,
+      -1.9
+     ],
+     "target": "M@1.3",
+     "color": "#6d84b0",
+     "intensity": 1.2,
+     "angle": 60,
+     "penumbra": 1
+    },
+    "rim": {
+     "type": "spot",
+     "pos": [
+      -0.9,
+      1.9,
+      -1.6
+     ],
+     "target": "M@1.3",
+     "color": "#ffa860",
+     "intensity": 0.8,
+     "angle": 50,
+     "penumbra": 1,
+     "flicker": 0.28
+    },
+    "ambient": {
+     "hemi": 0.35
+    },
+    "grade": "warm_amber",
+    "bloom": {
+     "strength": 0.3,
+     "radius": 0.5,
+     "threshold": 1.5
+    }
+   },
+   "sky": null,
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       -1.68,
+       1.32,
+       -1.7
+      ],
+      [
+       -1.92,
+       1.26,
+       -0.75
+      ]
+     ],
+     [
+      0.33,
+      [
+       -1.68,
+       1.3,
+       -1.7
+      ],
+      [
+       -1.92,
+       1.24,
+       -0.75
+      ]
+     ],
+     [
+      0.5,
+      [
+       -1.72,
+       1.06,
+       -1.62
+      ],
+      [
+       -1.85,
+       0.95,
+       -0.7
+      ]
+     ],
+     [
+      1,
+      [
+       -1.72,
+       1.05,
+       -1.6
+      ],
+      [
+       -1.85,
+       0.94,
+       -0.7
+      ]
+     ]
+    ],
+    "lens": 40,
+    "focus": 1,
+    "fstop": 2.8
+   },
+   "frame": null,
+   "crop": "ok",
+   "figs": [
+    {
+     "who": "M",
+     "at": [
+      -1.45,
+      0,
+      -0.7
+     ],
+     "yaw": -90,
+     "poses": [
+      [
+       0,
+       "sit+hold"
+      ],
+      [
+       0.3,
+       "sit+hold"
+      ],
+      [
+       0.4,
+       "sit+piano-sit"
+      ],
+      [
+       0.5,
+       "sit+piano-lid"
+      ]
+     ],
+     "face": "sad",
+     "lookAt": [
+      -2,
+      0.9,
+      -0.7
+     ],
+     "tone": 0.4,
+     "model": "M_home"
+    }
+   ],
+   "props": [
+    {
+     "type": "piano",
+     "at": [
+      -2.18,
+      0,
+      -0.7
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "lid": [
+      [
+       0,
+       0
+      ],
+      [
+       0.4,
+       0
+      ],
+      [
+       0.95,
+       1
+      ]
+     ]
+    },
+    {
+     "type": "piano_bench",
+     "at": [
+      -1.45,
+      0,
+      -0.7
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    },
+    {
+     "type": "song_sheet",
+     "on": "piano",
+     "mount": "stand",
+     "attach": "M.handR",
+     "release": 0.3
+    },
+    {
+     "type": "ring",
+     "attach": "M.handR"
+    }
+   ],
+   "fx": {
+    "power": false
+   },
+   "info": {
+    "fn": "detail",
+    "frame": "insert",
+    "why": "hands do the action",
+    "location": "his_study",
+    "start_frame": "Amber lamplight isolates a man's ringed right hand on the closed lid of an old upright piano, the handwritten song sheet on the music stand above, the varnished wood sharply visible against surrounding darkness",
+    "pressure": "flame light glinting on the ring and the piano's varnish",
+    "micro": "a careful lowering of the lid, a press of the palm over it before he lets go",
+    "motif": "song + ring together again",
+    "light": "amber flame",
+    "sound": "piano phrase",
+    "end_frame": "palm resting flat on the closed piano lid beneath the song sheet",
+    "risk": "medium (hands, lid, sheet); keep simple, close and slow, handwriting unreadable"
+   },
+   "note": "he lays the finished song sheet on the piano's music stand and slowly closes the key cover over the keys"
+  },
+  {
+   "id": "07E",
+   "scene": 7,
+   "section": "interlude2",
+   "title": "Flame to lanterns",
+   "t0": 133,
+   "t1": 137,
+   "lens": 60,
+   "aspect": "2.39",
+   "move": "static, focus slowly softens",
+   "action": "the flame bends in a draft and gutters; the blur becomes a circle of light",
+   "viral": false,
+   "set": "his_room",
+   "variant": null,
+   "time": "interior",
+   "light": {
+    "key": {
+     "type": "point",
+     "pos": [
+      -2.1,
+      1.62,
+      -1
+     ],
+     "color": "#ff9a3c",
+     "intensity": 0.7,
+     "distance": 5,
+     "flicker": 0.28
+    },
+    "fill": {
+     "type": "spot",
+     "pos": [
+      0,
+      2.2,
+      -1.9
+     ],
+     "target": "M@1.3",
+     "color": "#6d84b0",
+     "intensity": 4,
+     "angle": 60,
+     "penumbra": 1
+    },
+    "rim": {
+     "type": "spot",
+     "pos": [
+      -0.3,
+      1.9,
+      -0.7
+     ],
+     "target": "M@1.3",
+     "color": "#ffa860",
+     "intensity": 2,
+     "angle": 50,
+     "penumbra": 1,
+     "flicker": 0.28
+    },
+    "ambient": {
+     "hemi": 1
+    },
+    "grade": "warm_amber",
+    "bloom": {
+     "strength": 0.2,
+     "threshold": 1.1
+    }
+   },
+   "sky": null,
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       -1.5,
+       1.6,
+       -0.45
+      ],
+      [
+       -2.05,
+       1.6,
+       -1.2
+      ]
+     ],
+     [
+      0.5,
+      [
+       -1.7,
+       1.62,
+       -0.75
+      ],
+      [
+       -2.05,
+       1.62,
+       -1.2
+      ]
+     ],
+     [
+      1,
+      [
+       -1.85,
+       1.64,
+       -0.95
+      ],
+      [
+       -2.05,
+       1.64,
+       -1.2
+      ]
+     ]
+    ],
+    "lens": 60,
+    "focus": 0.9,
+    "fstop": 1.8
+   },
+   "frame": null,
+   "crop": null,
+   "figs": [
+    {
+     "who": "M",
+     "at": [
+      -1.45,
+      0,
+      -0.7
+     ],
+     "yaw": -90,
+     "pose": "sit+piano-lid",
+     "face": "sad",
+     "lookAt": [
+      -2.2,
+      1.6,
+      -1.05
+     ],
+     "tone": 0.4,
+     "model": "M_home"
+    }
+   ],
+   "props": [
+    {
+     "type": "piano",
+     "at": [
+      -2.18,
+      0,
+      -0.7
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "lid": 1
+    },
+    {
+     "type": "piano_bench",
+     "at": [
+      -1.45,
+      0,
+      -0.7
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    }
+   ],
+   "fx": {
+    "blur": [
+     0,
+     14
+    ],
+    "power": false,
+    "draft": [
+     [
+      0,
+      0
+     ],
+     [
+      0.4,
+      0.5
+     ],
+     [
+      0.75,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   },
+   "info": {
+    "fn": "transition",
+    "frame": "macro",
+    "why": "the defocus turns the flame into a bokeh circle, then matches to lanterns",
+    "location": "his_study",
+    "start_frame": "A narrow oil-lamp flame fills the macro frame against black, its soft amber halo contained within a small circle of darkness",
+    "pressure": "the draft, the oil running low",
+    "micro": "the flame narrows, leans, steadies for a moment, then softens",
+    "motif": "amber circle → courtyard lantern bokeh (match cut)",
+    "light": "amber circle on black",
+    "sound": "strings resolve into verse 2",
+    "end_frame": "one soft amber bokeh circle on black",
+    "risk": "low"
+   },
+   "note": ""
+  },
+  {
+   "id": "08A",
+   "scene": 8,
+   "section": "verse2",
+   "title": "Her social role",
+   "t0": 137,
+   "t1": 144,
+   "lens": 85,
+   "aspect": "2.39",
+   "move": "static; opens on lantern bokeh that resolves into focus on her",
+   "action": "an evening family gathering under hanging lanterns; she stands beside her parents (her mother's shoulder only), the prospective groom's family soft, faceless and out of focus around them, greeting guests, smiling on autopilot",
+   "viral": false,
+   "set": "courtyard",
+   "variant": null,
+   "time": "evening",
+   "light": {
+    "key": {
+     "type": "spot",
+     "pos": {
+      "behind": "F",
+      "d": -2.5,
+      "side": -1.2,
+      "up": 1
+     },
+     "target": "F@1.45",
+     "color": "#ffb766",
+     "intensity": 12,
+     "angle": 40,
+     "penumbra": 0.9,
+     "distance": 14,
+     "flicker": 0.04
+    },
+    "rim": {
+     "type": "spot",
+     "pos": {
+      "behind": "F",
+      "d": 2.5,
+      "side": 1,
+      "up": 1.4
+     },
+     "target": "F@1.4",
+     "color": "#ffc880",
+     "intensity": 25,
+     "angle": 36,
+     "penumbra": 0.8,
+     "distance": 14,
+     "flicker": 0.05
+    },
+    "fill": {
+     "type": "spot",
+     "pos": {
+      "behind": "F",
+      "d": -3,
+      "side": 1.5,
+      "up": 0.4
+     },
+     "target": "F",
+     "color": "#7d90b8",
+     "intensity": 2,
+     "angle": 60,
+     "penumbra": 1
+    },
+    "ambient": {
+     "key": 0.6
+    },
+    "grade": "warm_amber",
+    "bloom": {
+     "strength": 0.7,
+     "radius": 0.9,
+     "threshold": 0.5
+    }
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     2.7,
+     1.52,
+     -1.9
+    ],
+    "look": [
+     5,
+     1.45,
+     -3.5
+    ],
+    "focus": "F",
+    "fstop": 1.8
+   },
+   "frame": {
+    "who": "F",
+    "size": "mcu",
+    "eyes": 0.36
+   },
+   "crop": null,
+   "figs": [
+    {
+     "who": "F",
+     "at": [
+      5,
+      0,
+      -3.5
+     ],
+     "yaw": -20,
+     "pose": "stand+hold",
+     "face": "polite",
+     "lookAt": [
+      2.2,
+      1.5,
+      -2.4
+     ],
+     "model": "F_saree"
+    },
+    {
+     "who": "P",
+     "at": [
+      5.65,
+      0,
+      -3.75
+     ],
+     "yaw": 135,
+     "pose": "stand",
+     "faceless": true,
+     "model": "P_saree"
+    }
+   ],
+   "props": [],
+   "fx": {
+    "fill": 3,
+    "blur": [
+     8,
+     0
+    ]
+   },
+   "info": {
+    "fn": "power",
+    "frame": "medium",
+    "why": "matches the 07E bokeh, then she is stuck in place and the camera stays fixed too",
+    "location": "courtyard",
+    "start_frame": "At a lantern-lit courtyard gathering, a young woman stands beside her mother's cropped shoulder, twisting her saree end while soft, faceless guest silhouettes bracket the frame",
+    "pressure": "guests crossing in front of her, briefly blocking her",
+    "micro": "nodding, a smile that doesn't reach her eyes, fingers twisting her saree end",
+    "motif": "lantern bokeh (amber); frames within frames (pillars, guests)",
+    "light": "lantern amber, cool fill",
+    "sound": "female vocal \"රහසින් බැඳුනා නම්...\"",
+    "end_frame": "her face between two passing guests",
+    "risk": "medium (guests); keep them soft foreground passes, 4-6 guests only, the groom's family faceless and out of focus, no readable faces"
+   },
+   "note": ""
+  },
+  {
+   "id": "08B",
+   "scene": 8,
+   "section": "verse2",
+   "title": "His wife",
+   "t0": 144,
+   "t1": 148,
+   "lens": 50,
+   "aspect": "2.39",
+   "move": "slow drift right",
+   "action": "she links her arm through his and whispers a joke; they both laugh; she leads him toward the guests and he goes happily, and over her shoulder he sees her (F) across the crowd",
+   "viral": false,
+   "set": "courtyard",
+   "variant": null,
+   "time": "evening",
+   "light": {
+    "key": {
+     "type": "spot",
+     "pos": {
+      "behind": "M",
+      "d": -2.5,
+      "side": -1.2,
+      "up": 1
+     },
+     "target": "M@1.45",
+     "color": "#ffb766",
+     "intensity": 18,
+     "angle": 40,
+     "penumbra": 0.9,
+     "distance": 14,
+     "flicker": 0.04
+    },
+    "rim": {
+     "type": "spot",
+     "pos": {
+      "behind": "M",
+      "d": 2.5,
+      "side": 1,
+      "up": 1.4
+     },
+     "target": "M@1.4",
+     "color": "#ffc880",
+     "intensity": 25,
+     "angle": 36,
+     "penumbra": 0.8,
+     "distance": 14,
+     "flicker": 0.05
+    },
+    "fill": {
+     "type": "spot",
+     "pos": {
+      "behind": "M",
+      "d": -3,
+      "side": 1.5,
+      "up": 0.4
+     },
+     "target": "M",
+     "color": "#7d90b8",
+     "intensity": 2,
+     "angle": 60,
+     "penumbra": 1
+    },
+    "ambient": {
+     "key": 0.6
+    },
+    "grade": "warm_amber",
+    "bloom": {
+     "strength": 0.7,
+     "radius": 0.9,
+     "threshold": 0.5
+    }
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     -8.4,
+     1.5,
+     6.5
+    ],
+    "to": [
+     -7.7,
+     1.5,
+     6.1
+    ],
+    "look": [
+     -5.8,
+     1.2,
+     4
+    ],
+    "lookTo": [
+     -5.3,
+     1.25,
+     3.4
+    ],
+    "lens": 50,
+    "focus": "M",
+    "fstop": 2
+   },
+   "frame": null,
+   "crop": null,
+   "figs": [
+    {
+     "who": "M",
+     "at": [
+      -6,
+      0,
+      4
+     ],
+     "path": [
+      [
+       0,
+       [
+        -6,
+        0,
+        4
+       ]
+      ],
+      [
+       0.45,
+       [
+        -6,
+        0,
+        4
+       ]
+      ],
+      [
+       1,
+       [
+        -5.2,
+        0,
+        3.4
+       ]
+      ]
+     ],
+     "yaws": [
+      [
+       0,
+       -40
+      ],
+      [
+       0.45,
+       -40
+      ],
+      [
+       0.8,
+       124
+      ]
+     ],
+     "poses": [
+      [
+       0,
+       "stand+link-l"
+      ],
+      [
+       1,
+       "stand+link-l"
+      ]
+     ],
+     "face": [
+      [
+       0,
+       "laugh"
+      ],
+      [
+       0.5,
+       "laugh"
+      ],
+      [
+       0.8,
+       "smile"
+      ],
+      [
+       1,
+       "polite"
+      ]
+     ],
+     "lookAt": [
+      [
+       0,
+       "W"
+      ],
+      [
+       0.5,
+       "W"
+      ],
+      [
+       0.8,
+       [
+        5,
+        1.55,
+        -3.5
+       ]
+      ]
+     ],
+     "model": "M"
+    },
+    {
+     "who": "W",
+     "path": [
+      [
+       0,
+       [
+        -5.65,
+        0,
+        4.3
+       ]
+      ],
+      [
+       0.45,
+       [
+        -5.65,
+        0,
+        4.3
+       ]
+      ],
+      [
+       0.55,
+       [
+        -5.4,
+        0,
+        3.84
+       ]
+      ],
+      [
+       0.65,
+       [
+        -5.44,
+        0,
+        3.41
+       ]
+      ],
+      [
+       0.75,
+       [
+        -5.65,
+        0,
+        3.22
+       ]
+      ],
+      [
+       0.85,
+       [
+        -5.68,
+        0,
+        3.18
+       ]
+      ],
+      [
+       1,
+       [
+        -5.46,
+        0,
+        3.02
+       ]
+      ]
+     ],
+     "yaws": [
+      [
+       0,
+       -25
+      ],
+      [
+       0.45,
+       -25
+      ],
+      [
+       0.8,
+       124
+      ]
+     ],
+     "poses": [
+      [
+       0,
+       "stand+link-r+lean-in"
+      ],
+      [
+       0.5,
+       "stand+link-r+lean-in"
+      ],
+      [
+       0.8,
+       "stand+link-r"
+      ]
+     ],
+     "face": [
+      [
+       0,
+       "giggle"
+      ],
+      [
+       0.5,
+       "giggle"
+      ],
+      [
+       0.8,
+       "warm"
+      ]
+     ],
+     "lookAt": [
+      [
+       0,
+       "M"
+      ],
+      [
+       0.5,
+       "M"
+      ],
+      [
+       0.8,
+       [
+        5,
+        1.55,
+        -3.5
+       ]
+      ]
+     ],
+     "model": "W_saree"
+    }
+   ],
+   "props": [],
+   "fx": {
+    "fill": 2
+   },
+   "info": {
+    "fn": "power",
+    "frame": "wide",
+    "why": "the drift finds him at the edge of the party, then his wife arrives, laughing, and leads him in",
+    "location": "courtyard",
+    "start_frame": "At the party's edge, a laughing woman in a lavender dress with her hair in a bun links her arm through a man's and whispers to him while both laugh",
+    "pressure": "warm lanterns, clay-tile roofs, guests moving between; his wife's arm through his",
+    "micro": "his glass set aside, he laughs at her whisper; as she turns he glances over her shoulder and his laugh fades by a fraction",
+    "motif": "the spouse's warm arm in his (his side of the obstacle, mirroring her mother's hand in 02B1 and 08D)",
+    "light": "warm lanterns, cool evening sky",
+    "sound": "female line continues",
+    "end_frame": "his wife leading him by the arm toward soft guests, his gaze lifting over her shoulder toward the far crowd",
+    "risk": "medium (crowd + two faces); wife's face shown, same face as 02A1 and 06B; guests as dark silhouettes"
+   },
+   "note": "his wife (face shown) links her arm through his and whispers, they laugh; she leads him toward the guests and over her shoulder he sees F (his eyeline ends at F's spot in 08C)"
+  },
+  {
+   "id": "08C",
+   "scene": 8,
+   "section": "verse2",
+   "title": "Eyes lock",
+   "t0": 148,
+   "t1": 153,
+   "lens": 200,
+   "aspect": "2.39",
+   "move": "slow push-in past his shoulder, rack focus onto her eyes",
+   "action": "past his blurred shoulder, across the crowd, she looks up and their eyes lock; his fingers, tapping the rhythm of the song on the glass at his side, go still",
+   "viral": true,
+   "set": "courtyard",
+   "variant": null,
+   "time": "evening",
+   "light": {
+    "key": {
+     "type": "spot",
+     "pos": {
+      "behind": "F",
+      "d": -2.5,
+      "side": -1.2,
+      "up": 1
+     },
+     "target": "F@1.45",
+     "color": "#ffb766",
+     "intensity": 30,
+     "angle": 40,
+     "penumbra": 0.9,
+     "distance": 14,
+     "flicker": 0.04
+    },
+    "rim": {
+     "type": "spot",
+     "pos": {
+      "behind": "F",
+      "d": 2.5,
+      "side": 1,
+      "up": 1.4
+     },
+     "target": "F@1.4",
+     "color": "#ffc880",
+     "intensity": 25,
+     "angle": 36,
+     "penumbra": 0.8,
+     "distance": 14,
+     "flicker": 0.05
+    },
+    "fill": {
+     "type": "spot",
+     "pos": {
+      "behind": "F",
+      "d": -3,
+      "side": 1.5,
+      "up": 0.4
+     },
+     "target": "F",
+     "color": "#7d90b8",
+     "intensity": 2,
+     "angle": 60,
+     "penumbra": 1
+    },
+    "ambient": {
+     "key": 0.6
+    },
+    "grade": "warm_amber",
+    "bloom": {
+     "strength": 0.7,
+     "radius": 0.9,
+     "threshold": 0.5
+    }
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     -9.04,
+     1.52,
+     5.58
+    ],
+    "to": [
+     -8.79,
+     1.52,
+     5.41
+    ],
+    "look": [
+     5,
+     1.5,
+     -3.5
+    ],
+    "lens": 200,
+    "focus": "F",
+    "fstop": 1.8
+   },
+   "frame": {
+    "who": "F",
+    "size": "cu",
+    "eyes": 0.42
+   },
+   "crop": "ok",
+   "figs": [
+    {
+     "who": "M",
+     "at": [
+      -6,
+      0,
+      4
+     ],
+     "yaw": 124,
+     "poses": [
+      [
+       0,
+       "stand+glass"
+      ],
+      [
+       0.45,
+       "stand+glass"
+      ],
+      [
+       0.75,
+       "stand+glass+hand-chest"
+      ]
+     ],
+     "lookAt": "F",
+     "face": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       0.5,
+       "sad"
+      ]
+     ],
+     "model": "M"
+    },
+    {
+     "who": "F",
+     "at": [
+      5,
+      0,
+      -3.5
+     ],
+     "yaws": [
+      [
+       0,
+       -20
+      ],
+      [
+       0.4,
+       -56
+      ]
+     ],
+     "poses": [
+      [
+       0,
+       "stand+head-down"
+      ],
+      [
+       0.45,
+       "stand+head-up"
+      ]
+     ],
+     "face": [
+      [
+       0,
+       "polite"
+      ],
+      [
+       0.45,
+       "neutral"
+      ]
+     ],
+     "lookAt": [
+      [
+       0,
+       [
+        5.2,
+        0.7,
+        -2.6
+       ]
+      ],
+      [
+       0.4,
+       "M"
+      ]
+     ],
+     "model": "F_saree"
+    }
+   ],
+   "props": [
+    {
+     "type": "glass",
+     "attach": "M.handR"
+    }
+   ],
+   "fx": {
+    "fill": 2
+   },
+   "info": {
+    "fn": "shift",
+    "frame": "over-the-shoulder",
+    "why": "his look reaches her, and the focus follows it",
+    "location": "courtyard",
+    "start_frame": "Over a blurred man's shoulder and a dark hand on a glass, a young woman stands across lantern bokeh with her gaze raised and head slightly lowered",
+    "pressure": "lantern bokeh and passing guests between them",
+    "micro": "her breath catches; her lips part; his fingertips beat a slow rhythm on the glass, then stop",
+    "motif": "amber bokeh between them; the song under his fingers (the one thing he can never sing to her)",
+    "light": "warm circular bokeh, her face lit by a lantern",
+    "sound": "male vocal \"නුහුරු හැඟුම් සලිත සිතුම්...\"",
+    "end_frame": "her eyes sharp, his shoulder and the still hand on the glass a dark blur at frame right",
+    "risk": "low (she is a single in focus)"
+   },
+   "note": ""
+  },
+  {
+   "id": "08D",
+   "scene": 8,
+   "section": "verse2",
+   "title": "The hand",
+   "t0": 153,
+   "t1": 157,
+   "lens": 85,
+   "aspect": "2.39",
+   "move": "static; a pause, then the hand",
+   "action": "her mother's hand settles on her shoulder; she breaks the look and turns her face away; a guest crosses the frame and blocks the lantern between them; she keeps her eyes on the ground",
+   "viral": true,
+   "set": "courtyard",
+   "variant": null,
+   "time": "evening",
+   "light": {
+    "key": {
+     "type": "spot",
+     "pos": {
+      "behind": "F",
+      "d": -2.5,
+      "side": -1.2,
+      "up": 1
+     },
+     "target": "F@1.45",
+     "color": "#ffb766",
+     "intensity": 10,
+     "angle": 40,
+     "penumbra": 0.9,
+     "distance": 14,
+     "flicker": 0.04
+    },
+    "rim": {
+     "type": "spot",
+     "pos": {
+      "behind": "F",
+      "d": 2.5,
+      "side": 1,
+      "up": 1.4
+     },
+     "target": "F@1.4",
+     "color": "#ffc880",
+     "intensity": 25,
+     "angle": 36,
+     "penumbra": 0.8,
+     "distance": 14,
+     "flicker": 0.05
+    },
+    "fill": {
+     "type": "spot",
+     "pos": {
+      "behind": "F",
+      "d": -3,
+      "side": 1.5,
+      "up": 0.4
+     },
+     "target": "F",
+     "color": "#7d90b8",
+     "intensity": 2,
+     "angle": 60,
+     "penumbra": 1
+    },
+    "ambient": {
+     "key": 0.6
+    },
+    "grade": "warm_amber",
+    "bloom": {
+     "strength": 0.7,
+     "radius": 0.9,
+     "threshold": 0.5
+    }
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     3.55,
+     1.5,
+     -2.55
+    ],
+    "look": [
+     5,
+     1.45,
+     -3.5
+    ],
+    "focus": "F",
+    "fstop": 1.8
+   },
+   "frame": {
+    "who": "F",
+    "size": "mcu",
+    "eyes": 0.38,
+    "fill": 0.4
+   },
+   "crop": null,
+   "figs": [
+    {
+     "who": "F",
+     "at": [
+      5,
+      0,
+      -3.5
+     ],
+     "yaws": [
+      [
+       0,
+       -56
+      ],
+      [
+       0.45,
+       -56
+      ],
+      [
+       0.85,
+       33
+      ]
+     ],
+     "poses": [
+      [
+       0,
+       "stand"
+      ],
+      [
+       0.55,
+       "stand+head-down"
+      ]
+     ],
+     "face": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       0.5,
+       "sad"
+      ],
+      [
+       1,
+       "tearful"
+      ]
+     ],
+     "lookAt": [
+      [
+       0,
+       "M"
+      ],
+      [
+       0.35,
+       "M"
+      ],
+      [
+       0.55,
+       [
+        4.7,
+        0.5,
+        -3.1
+       ]
+      ],
+      [
+       0.85,
+       [
+        5.45,
+        0.4,
+        -3.05
+       ]
+      ]
+     ],
+     "model": "F_saree"
+    },
+    {
+     "who": "P",
+     "at": [
+      4.65,
+      0,
+      -3.95
+     ],
+     "yaw": 33,
+     "poses": [
+      [
+       0,
+       "stand"
+      ],
+      [
+       0.08,
+       "stand"
+      ],
+      [
+       0.28,
+       "on-shoulder-R-r"
+      ]
+     ],
+     "faceless": true,
+     "handOnly": "R:0.34",
+     "model": "P_saree"
+    }
+   ],
+   "props": [],
+   "fx": {
+    "fill": 3
+   },
+   "info": {
+    "fn": "impact",
+    "frame": "medium close-up",
+    "why": "stillness before the break",
+    "location": "courtyard",
+    "start_frame": "A young woman stands in shadowed profile with eyes lowered while an unidentified older woman's hand rests on her shoulder, warm lantern rim light outlining her hair",
+    "pressure": "the weight of the hand; a guest wiping across the frame; the warm bokeh between them goes out",
+    "micro": "shoulder stiffens under the hand, eyes close for a beat, she turns, swallows",
+    "motif": "her mother's hand (obstacle made visible); amber left behind on her hair, not her face",
+    "light": "lantern amber going cold as she turns into shadow; warm rim on her hair",
+    "sound": "line ends; strings thin out",
+    "end_frame": "her profile turned away, eyes down, her mother's hand still on her shoulder",
+    "risk": "medium (hand on shoulder); her mother faceless"
+   },
+   "note": ""
+  },
+  {
+   "id": "08E",
+   "scene": 8,
+   "section": "verse2",
+   "title": "The hand comes down",
+   "t0": 157,
+   "t1": 160,
+   "lens": 85,
+   "aspect": "2.39",
+   "move": "static",
+   "action": "his fingers, which had been tapping the song's rhythm on the glass, stop and hang at his side, empty; he sets the untouched glass down and turns toward the gate",
+   "viral": false,
+   "set": "courtyard",
+   "variant": null,
+   "time": "evening",
+   "light": {
+    "key": {
+     "type": "spot",
+     "pos": {
+      "behind": "M",
+      "d": -2.5,
+      "side": -1.2,
+      "up": 1
+     },
+     "target": "M@1.45",
+     "color": "#ffb766",
+     "intensity": 7,
+     "angle": 40,
+     "penumbra": 0.9,
+     "distance": 14,
+     "flicker": 0.04
+    },
+    "rim": {
+     "type": "spot",
+     "pos": {
+      "behind": "M",
+      "d": 2.5,
+      "side": 1,
+      "up": 1.4
+     },
+     "target": "M@1.4",
+     "color": "#ffc880",
+     "intensity": 25,
+     "angle": 36,
+     "penumbra": 0.8,
+     "distance": 14,
+     "flicker": 0.05
+    },
+    "fill": {
+     "type": "spot",
+     "pos": {
+      "behind": "M",
+      "d": -3,
+      "side": 1.5,
+      "up": 0.4
+     },
+     "target": "M",
+     "color": "#7d90b8",
+     "intensity": 2,
+     "angle": 60,
+     "penumbra": 1
+    },
+    "ambient": {
+     "key": 0.6
+    },
+    "grade": "warm_amber",
+    "bloom": {
+     "strength": 0.7,
+     "radius": 0.9,
+     "threshold": 0.5
+    }
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     -3.95,
+     1.5,
+     2.35
+    ],
+    "look": [
+     -6,
+     1.38,
+     4
+    ],
+    "focus": "M",
+    "fstop": 1.8
+   },
+   "frame": {
+    "who": "M",
+    "size": "mcu",
+    "eyes": 0.22,
+    "fill": 0.2
+   },
+   "crop": null,
+   "figs": [
+    {
+     "who": "M",
+     "at": [
+      -6,
+      0,
+      4
+     ],
+     "yaw": 124,
+     "poses": [
+      [
+       0,
+       "stand+glass"
+      ],
+      [
+       0.3,
+       "stand+glass"
+      ],
+      [
+       0.7,
+       "stand+reach-low"
+      ],
+      [
+       1,
+       "stand"
+      ]
+     ],
+     "face": "sad",
+     "lookAt": [
+      -5,
+      0.9,
+      3.2
+     ],
+     "model": "M"
+    }
+   ],
+   "props": [
+    {
+     "type": "glass",
+     "attach": "M.handR",
+     "release": 0.72,
+     "at": [
+      -5.42,
+      0.94,
+      3.97
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "fx": {
+    "fill": [
+     [
+      0,
+      1.6
+     ],
+     [
+      1,
+      0.5
+     ]
+    ]
+   },
+   "info": {
+    "fn": "impact",
+    "frame": "medium close-up",
+    "why": "the moment passes in his body, not his face",
+    "location": "courtyard",
+    "start_frame": "A man stands in cool evening shadow at the edge of the gathering, one hand resting still on an untouched glass, his other hand open at his side",
+    "pressure": "the lantern beside him swings away in the breeze; the warmth leaves his face too",
+    "micro": "fingers stop mid-rhythm, open, then close on nothing",
+    "motif": "the song not sung (the one chance gone)",
+    "light": "lantern amber sliding off him into cool evening blue",
+    "sound": "female vocal \"නුහුරට හුරු හුළඟේ\" begins over him (deliberate cross-cut; she sings the wind he walks into)",
+    "end_frame": "his hand at his side, the glass set down, his face in cool shadow",
+    "risk": "low (single, simple hand move)"
+   },
+   "note": "the lantern swinging away from him is for the AI pass; here the fill dims"
+  },
+  {
+   "id": "09A",
+   "scene": 9,
+   "section": "rain",
+   "title": "Hearts wept",
+   "t0": 160,
+   "t1": 165,
+   "lens": 50,
+   "aspect": "2.39",
+   "move": "she walks toward camera out of the gate; when she stops, a slow push-in with faint handheld tremor",
+   "action": "after the party she walks out of the courtyard gate in her maroon saree into the dark wet lane, toward us, the lanterns behind her, crying; she stops in the drizzle and tilts her head up; rain and tears run down her face",
+   "viral": false,
+   "set": "street",
+   "variant": null,
+   "time": "drizzle",
+   "light": {
+    "key": {
+     "type": "spot",
+     "pos": [
+      2.6,
+      4.2,
+      -14
+     ],
+     "target": "F@1.4",
+     "color": "#ffa850",
+     "intensity": 260,
+     "angle": 14,
+     "penumbra": 0.7,
+     "distance": 40
+    },
+    "rim": {
+     "type": "spot",
+     "pos": [
+      0,
+      2.2,
+      1.6
+     ],
+     "target": "F@1.4",
+     "color": "#ffb766",
+     "intensity": 28,
+     "angle": 30,
+     "penumbra": 0.7,
+     "distance": 20,
+     "flicker": 0.05
+    },
+    "fill": {
+     "type": "spot",
+     "pos": {
+      "behind": "F",
+      "d": -2.5,
+      "side": 0.3,
+      "up": 0.2
+     },
+     "target": "F",
+     "color": "#7f93b8",
+     "intensity": 5,
+     "angle": 60,
+     "penumbra": 1,
+     "distance": 12
+    },
+    "ambient": {
+     "key": 0.5,
+     "hemi": 0.55
+    },
+    "exposure": 0.8,
+    "grade": {
+     "preset": "moon_blue",
+     "temp": 0.05,
+     "high": [
+      1.14,
+      0.98,
+      0.78
+     ],
+     "highAmt": 0.55
+    },
+    "bloom": {
+     "strength": 0.45,
+     "radius": 0.8,
+     "threshold": 0.85
+    }
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     -1.2,
+     1.5,
+     -8.5
+    ],
+    "to": [
+     0.17,
+     1.7,
+     -6.15
+    ],
+    "look": [
+     0,
+     1.3,
+     0
+    ],
+    "lookTo": [
+     0,
+     1.66,
+     -4
+    ],
+    "focus": "F",
+    "fstop": 2.8,
+    "shake": 0.003
+   },
+   "frame": {
+    "who": "F",
+    "size": "mcu",
+    "eyes": [
+     [
+      0,
+      0.3
+     ],
+     [
+      1,
+      0.36
+     ]
+    ],
+    "fill": [
+     [
+      0,
+      0.2
+     ],
+     [
+      0.5,
+      0.3
+     ],
+     [
+      1,
+      0.62
+     ]
+    ]
+   },
+   "crop": null,
+   "figs": [
+    {
+     "who": "F",
+     "at": [
+      0,
+      0,
+      1.8
+     ],
+     "path": [
+      [
+       0,
+       [
+        0,
+        0,
+        1.8
+       ]
+      ],
+      [
+       0.6,
+       [
+        0,
+        0,
+        -3.2
+       ]
+      ]
+     ],
+     "yaw": 180,
+     "poses": [
+      [
+       0,
+       "stand+head-down"
+      ],
+      [
+       0.6,
+       "stand+head-down"
+      ],
+      [
+       0.8,
+       "stand+head-up+hand-chest"
+      ]
+     ],
+     "face": "crying",
+     "lookAt": [
+      [
+       0,
+       [
+        0,
+        0.3,
+        -8
+       ]
+      ],
+      [
+       0.6,
+       [
+        0,
+        0.3,
+        -8
+       ]
+      ],
+      [
+       0.8,
+       [
+        0,
+        8,
+        -8
+       ]
+      ]
+     ],
+     "model": "F_saree"
+    }
+   ],
+   "props": [],
+   "fx": {
+    "rain": 0.9,
+    "fill": [
+     [
+      0,
+      0
+     ],
+     [
+      0.6,
+      2
+     ]
+    ]
+   },
+   "info": {
+    "fn": "reaction",
+    "frame": "wide, pushing in to a tight close-up",
+    "why": "she leaves the light behind, then the push matches her breath tightening",
+    "location": "street",
+    "start_frame": "In a wet lane beneath distant courtyard lanterns, a young woman in a deep maroon silk saree stands head lowered in fine diagonal drizzle, her eyes wet and lips trembling",
+    "pressure": "fine diagonal drizzle sparkling against the streetlamp, wet road shining",
+    "micro": "her lips tremble and she swallows; wet lashes, a held breath, her saree end clutched in one hand",
+    "motif": "water (rain carries the tears); amber left behind; the song still unsung",
+    "light": "slate blue drizzle, amber lanterns behind, streetlamp orbs",
+    "sound": "male vocal \"එහෙමයි හිත් හැඬුවේ\" (2:41)",
+    "end_frame": "her face upturned into the rain, eyes closed, tears and rain on her cheeks",
+    "risk": "medium (walk + stop + push in one clip; fallback two clips — walk-out, then face)"
+   },
+   "note": "after the party SHE walks out of the courtyard gate in the maroon saree into the dark wet lane, crying, lanterns of the gathering glowing behind her; she stops in the drizzle and tilts her head up; rain and tears"
+  },
+  {
+   "id": "10A",
+   "scene": 10,
+   "section": "final",
+   "title": "The cliff at dawn",
+   "t0": 165,
+   "t1": 173,
+   "lens": 35,
+   "aspect": "2.39",
+   "move": "slow crane rise from behind him",
+   "action": "an old upright piano stands on the cliff edge before dawn; he sits at it and plays the song once through, the song sheet fluttering on the stand, wind pulling at his shirt",
+   "viral": false,
+   "set": "coast",
+   "variant": null,
+   "time": "predawn",
+   "light": {
+    "key": {
+     "type": "spot",
+     "pos": {
+      "behind": "M",
+      "d": -3,
+      "side": -0.8,
+      "up": 0.8
+     },
+     "target": "M",
+     "color": "#a9a0e0",
+     "intensity": 6,
+     "angle": 55,
+     "penumbra": 1,
+     "distance": 15
+    },
+    "rim": {
+     "type": "spot",
+     "pos": {
+      "at": "M",
+      "off": [
+       -1,
+       1.5,
+       -6
+      ]
+     },
+     "target": "M@1.4",
+     "color": "#ffa890",
+     "intensity": 40,
+     "angle": 24,
+     "penumbra": 0.7,
+     "distance": 40
+    },
+    "ambient": {
+     "key": 1,
+     "hemi": 2
+    },
+    "exposure": 2.4,
+    "grade": "dawn_violet",
+    "bloom": {
+     "strength": 0.5,
+     "radius": 0.8,
+     "threshold": 1.2
+    }
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     30,
+     25.45,
+     3
+    ],
+    "to": [
+     29.5,
+     27.1,
+     3.2
+    ],
+    "look": [
+     26.6,
+     25.8,
+     2
+    ],
+    "lookTo": [
+     26.4,
+     26.2,
+     2
+    ],
+    "lens": 35,
+    "focus": "M",
+    "fstop": 2.4
+   },
+   "frame": null,
+   "crop": null,
+   "figs": [
+    {
+     "who": "M",
+     "at": [
+      27.35,
+      25,
+      2
+     ],
+     "yaw": -90,
+     "pose": "sit+piano-play",
+     "face": [
+      [
+       0,
+       "sad"
+      ],
+      [
+       0.6,
+       "eyes-closed"
+      ]
+     ],
+     "lookAt": [
+      26.6,
+      25.9,
+      2
+     ],
+     "model": "M"
+    }
+   ],
+   "props": [
+    {
+     "type": "piano",
+     "at": [
+      26.45,
+      25,
+      2
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    },
+    {
+     "type": "piano_bench",
+     "at": [
+      27.35,
+      25,
+      2
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    },
+    {
+     "type": "song_sheet",
+     "on": "piano",
+     "mount": "stand",
+     "flutter": 1
+    }
+   ],
+   "fx": {
+    "fill": 2
+   },
+   "info": {
+    "fn": "establish",
+    "frame": "medium-wide, low angle",
+    "why": "rising reveals where he is, high above the sea; the piano is the flash-forward from 01A",
+    "location": "cliff_piano",
+    "start_frame": "At the violet cliff edge, a man sits in back-profile at an old upright piano with a handwritten song sheet on the stand, the dark cove opening far below",
+    "pressure": "strong wind off the sea, violet sky",
+    "micro": "his fingers move on the keys and ease into the last chord; the sheet corner lifts in the wind; his eyes drift down to the beach below",
+    "motif": "the song leaves him; the sea below",
+    "light": "pre-dawn violet-blue, the first rose at the horizon",
+    "sound": "male vocal hook \"තහනම් පෙමකට බැඳුණු...\"; the piano plays the song bare, once",
+    "end_frame": "him at the piano at the right third, his hands on the last chord, the cove opening below",
+    "risk": "medium (piano hands, sheet); keep a simple chord shape, handwriting unreadable"
+   },
+   "note": "dawn before sunrise on the cliff; he plays the song once through at the old upright, the sheet fluttering on the stand"
+  },
+  {
+   "id": "10B",
+   "scene": 10,
+   "section": "final",
+   "title": "She walks the tide line",
+   "t0": 173,
+   "t1": 178,
+   "lens": 50,
+   "aspect": "2.39",
+   "move": "lateral tracking with her",
+   "action": "far below on the cove she walks slowly along the tide line at dawn, saree end in the wind",
+   "viral": false,
+   "set": "coast",
+   "variant": null,
+   "time": "predawn",
+   "light": {
+    "key": {
+     "type": "spot",
+     "pos": {
+      "behind": "F",
+      "d": -3,
+      "side": -0.8,
+      "up": 0.8
+     },
+     "target": "F",
+     "color": "#a9a0e0",
+     "intensity": 5,
+     "angle": 55,
+     "penumbra": 1,
+     "distance": 15
+    },
+    "rim": {
+     "type": "spot",
+     "pos": {
+      "at": "F",
+      "off": [
+       -1,
+       1.5,
+       -6
+      ]
+     },
+     "target": "F@1.4",
+     "color": "#ffa890",
+     "intensity": 40,
+     "angle": 24,
+     "penumbra": 0.7,
+     "distance": 40
+    },
+    "grade": "dawn_violet"
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     -8.5,
+     1.3,
+     8
+    ],
+    "to": [
+     -4.5,
+     1.3,
+     8
+    ],
+    "look": [
+     -6.2,
+     1,
+     1.5
+    ],
+    "lookTo": [
+     -2.6,
+     1,
+     1.5
+    ],
+    "ease": "linear",
+    "focus": "F",
+    "fstop": 2.8
+   },
+   "frame": null,
+   "crop": null,
+   "figs": [
+    {
+     "who": "F",
+     "at": [
+      -6.5,
+      0,
+      1.5
+     ],
+     "to": [
+      -2.5,
+      0,
+      1.5
+     ],
+     "move": [
+      0,
+      1
+     ],
+     "yaw": 90,
+     "pose": "arms-folded",
+     "model": "F_day"
+    }
+   ],
+   "props": [],
+   "fx": {},
+   "info": {
+    "fn": "establish",
+    "frame": "wide",
+    "why": "we travel with her along the water at dawn; this is the last sea shot before 2:58",
+    "location": "coast",
+    "start_frame": "A wide dawn shoreline frame holds a woman mid-step along the tide line, arms folded tight across her chest and her long skirt lifted by wind",
+    "pressure": "dawn surf sliding up the sand around her feet",
+    "micro": "arms folded tight across her chest",
+    "motif": "sea at her feet",
+    "light": "violet turning rose-gold on the wet sand",
+    "sound": "female vocal \"අප අපම රවටනා...\"",
+    "end_frame": "her walking left to right, waves behind",
+    "risk": "low"
+   },
+   "note": ""
+  },
+  {
+   "id": "10C",
+   "scene": 10,
+   "section": "final",
+   "title": "The landline",
+   "t0": 178,
+   "t1": 184,
+   "lens": 50,
+   "aspect": "2.39",
+   "move": "slow push-in toward her, static handheld breath",
+   "action": "night in her room: she sits by a small table with an old landline telephone, her hand hovering over the receiver; she hesitates, then lifts it and begins to dial, crying",
+   "viral": false,
+   "set": "her_house",
+   "variant": null,
+   "time": "night",
+   "light": {
+    "key": {
+     "type": "spot",
+     "pos": [
+      20,
+      2.3,
+      -7
+     ],
+     "target": [
+      19.4,
+      1,
+      -0.9
+     ],
+     "color": "#a9bff0",
+     "intensity": 19.2,
+     "angle": 20,
+     "penumbra": 0.9,
+     "distance": 20
+    },
+    "fill": {
+     "type": "spot",
+     "pos": {
+      "cam": [
+       0.3,
+       0.3,
+       -0.3
+      ]
+     },
+     "target": "F",
+     "color": "#8aa0d0",
+     "intensity": 4,
+     "angle": 55,
+     "penumbra": 1,
+     "distance": 10
+    },
+    "practicals": [
+     {
+      "type": "point",
+      "pos": [
+       19,
+       0.95,
+       -0.5
+      ],
+      "color": "#ffb870",
+      "intensity": 0.3,
+      "distance": 3
+     },
+     {
+      "type": "point",
+      "pos": [
+       19.7,
+       1.5,
+       0.6
+      ],
+      "color": "#ffb070",
+      "intensity": 1,
+      "distance": 3.5
+     }
+    ],
+    "ambient": {
+     "key": 0.3,
+     "hemi": 0.3
+    },
+    "exposure": 0.9,
+    "grade": "moon_blue",
+    "bloom": {
+     "strength": 0.25,
+     "radius": 0.5,
+     "threshold": 1.4
+    }
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     19.3,
+     1.3,
+     2
+    ],
+    "to": [
+     19.2,
+     1.22,
+     1.5
+    ],
+    "look": [
+     19.1,
+     0.85,
+     -0.9
+    ],
+    "lens": 50,
+    "focus": "F",
+    "fstop": 3.5,
+    "shake": 0.002
+   },
+   "frame": null,
+   "crop": null,
+   "figs": [
+    {
+     "who": "F",
+     "at": [
+      19.45,
+      0,
+      -0.9
+     ],
+     "yaw": -90,
+     "poses": [
+      [
+       0,
+       "sit+desk+phone-hover-bent"
+      ],
+      [
+       0.4,
+       "sit+desk+phone-hover-bent"
+      ],
+      [
+       0.55,
+       "sit+phone-ear"
+      ],
+      [
+       0.62,
+       "sit+desk+phone-ear+phone-dial"
+      ]
+     ],
+     "face": [
+      [
+       0,
+       "sad"
+      ],
+      [
+       0.5,
+       "crying"
+      ]
+     ],
+     "lookAt": [
+      18.8,
+      0.8,
+      -0.9
+     ],
+     "model": "F_day"
+    }
+   ],
+   "props": [
+    {
+     "type": "handset",
+     "attach": "F.handL",
+     "grab": 0.5,
+     "at": [
+      18.787,
+      0.777,
+      -0.923
+     ],
+     "rot": [
+      -90,
+      0,
+      -34.4
+     ]
+    }
+   ],
+   "fx": {
+    "wind": true,
+    "fill": 0.8
+   },
+   "info": {
+    "fn": "power",
+    "frame": "medium, from across the room",
+    "why": "from here on there is no sea: the night closes in on her house",
+    "location": "her_window",
+    "start_frame": "At night a young woman in a simple cotton skirt and blouse sits at a small table beside an old landline telephone with a coiled cord, one lamp lighting her wet face, her hand on the receiver",
+    "pressure": "one lamp, dark window behind her, the coiled cord trembling in her hand",
+    "micro": "her finger stops over the dial, goes on; her breath catches",
+    "motif": "frames within frames; a call we never learn the end of",
+    "light": "a single warm lamp, cool dark behind",
+    "sound": "male chorus \"නිම් හිම් නැති දුර සිතුම් සාගරේ\"",
+    "end_frame": "the receiver lifted, her finger on the dial, tears on her cheeks",
+    "risk": "medium (hand on phone, crying); keep the dial simple, no readable numbers"
+   },
+   "note": "night in her room; she sits by the low table with the old landline, hesitates, lifts the receiver and dials, crying"
+  },
+  {
+   "id": "10D",
+   "scene": 10,
+   "section": "final",
+   "title": "No one answers",
+   "t0": 184,
+   "t1": 189,
+   "lens": 85,
+   "aspect": "2.39",
+   "move": "static; a beat of stillness first",
+   "action": "the receiver at her ear, tears falling; she waits and waits, and no one answers; her shoulders sink",
+   "viral": true,
+   "set": "her_house",
+   "variant": null,
+   "time": "night",
+   "light": {
+    "key": {
+     "type": "spot",
+     "pos": [
+      20,
+      2.2,
+      -7
+     ],
+     "target": [
+      19.5,
+      1.2,
+      -0.9
+     ],
+     "color": "#a9bff0",
+     "intensity": 18,
+     "angle": 16,
+     "penumbra": 0.9,
+     "distance": 20
+    },
+    "fill": {
+     "type": "spot",
+     "pos": {
+      "cam": [
+       0.3,
+       0.2,
+       -0.3
+      ]
+     },
+     "target": "F",
+     "color": "#8aa0d0",
+     "intensity": 3,
+     "angle": 55,
+     "penumbra": 1,
+     "distance": 10
+    },
+    "practicals": [
+     {
+      "type": "point",
+      "pos": [
+       19.7,
+       1.4,
+       0.2
+      ],
+      "color": "#ffb070",
+      "intensity": 2.5,
+      "distance": 4
+     }
+    ],
+    "ambient": {
+     "key": 0.3,
+     "hemi": 0.3
+    },
+    "exposure": 0.9,
+    "grade": "moon_blue"
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     19.75,
+     1.2,
+     0.95
+    ],
+    "look": [
+     19.5,
+     1.2,
+     -0.9
+    ],
+    "lens": 85,
+    "focus": "F",
+    "fstop": 2
+   },
+   "frame": {
+    "who": "F",
+    "size": "cu",
+    "eyes": 0.4,
+    "fill": 0.7
+   },
+   "crop": null,
+   "figs": [
+    {
+     "who": "F",
+     "at": [
+      19.45,
+      0,
+      -0.9
+     ],
+     "yaw": -90,
+     "poses": [
+      [
+       0,
+       "sit+phone-ear"
+      ],
+      [
+       0.6,
+       "sit+phone-ear+head-down"
+      ]
+     ],
+     "face": [
+      [
+       0,
+       "crying"
+      ],
+      [
+       1,
+       "sobbing"
+      ]
+     ],
+     "lookAt": [
+      18.5,
+      0.9,
+      -0.9
+     ],
+     "model": "F_day"
+    }
+   ],
+   "props": [
+    {
+     "type": "handset",
+     "attach": "F.handL",
+     "at": [
+      18.78,
+      0.777,
+      -0.9
+     ],
+     "rot": [
+      -90,
+      0,
+      0
+     ]
+    }
+   ],
+   "fx": {
+    "wind": true,
+    "fill": 1.2
+   },
+   "info": {
+    "fn": "impact",
+    "frame": "close-up, her profile",
+    "why": "the wait is the drama: we never learn whom she called",
+    "location": "her_window",
+    "start_frame": "In close-up a young woman holds an old telephone receiver to her ear, her eyes closed and tears on her cheek in warm lamplight",
+    "pressure": "the faint ring tone in the silence, the lamp ticking",
+    "micro": "her eyes close, tears run, she presses the receiver tighter to her ear and then eases it away a little",
+    "motif": "the call that goes nowhere",
+    "light": "warm lamp on her wet cheek, dark room",
+    "sound": "male chorus repeat; the piano line from the cliff plays faintly, once",
+    "end_frame": "the receiver still at her ear, her face crumpled with tears",
+    "risk": "low-medium (receiver and hand); keep it simple"
+   },
+   "note": "the receiver at her ear, tears falling, nobody answers; the window and the moonlit sea behind her head"
+  },
+  {
+   "id": "10E",
+   "scene": 10,
+   "section": "final",
+   "title": "The dark sea again",
+   "t0": 189,
+   "t1": 192,
+   "lens": 38,
+   "aspect": "2.39",
+   "move": "slow tilt from the receiver at her ear to the window and the sea beyond",
+   "action": "still holding the receiver to her ear, she turns and looks out of her window at the dark sea",
+   "viral": false,
+   "set": "her_house",
+   "variant": null,
+   "time": "night",
+   "light": {
+    "key": {
+     "type": "spot",
+     "pos": [
+      20.5,
+      2.2,
+      -7
+     ],
+     "target": [
+      19.6,
+      1.3,
+      -1
+     ],
+     "color": "#a9bff0",
+     "intensity": 19.2,
+     "angle": 20,
+     "penumbra": 0.9,
+     "distance": 20
+    },
+    "fill": {
+     "type": "spot",
+     "pos": {
+      "cam": [
+       0.3,
+       0.2,
+       -0.3
+      ]
+     },
+     "target": "F",
+     "color": "#8aa0d0",
+     "intensity": 3,
+     "angle": 55,
+     "penumbra": 1,
+     "distance": 10
+    },
+    "practicals": [
+     {
+      "type": "point",
+      "pos": [
+       18.9,
+       1.4,
+       -0.3
+      ],
+      "color": "#ffb070",
+      "intensity": 2.5,
+      "distance": 4
+     }
+    ],
+    "ambient": {
+     "key": 0.3,
+     "hemi": 0.3
+    },
+    "exposure": 0.9,
+    "grade": "moon_blue"
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     17.75,
+     1.4,
+     -0.5
+    ],
+    "keys": [
+     [
+      0,
+      [
+       17.75,
+       1.4,
+       -0.5
+      ],
+      [
+       19.45,
+       1.2,
+       -1
+      ]
+     ],
+     [
+      0.55,
+      [
+       17.85,
+       1.4,
+       -0.85
+      ],
+      [
+       19.45,
+       1.25,
+       -1
+      ]
+     ],
+     [
+      1,
+      [
+       18.55,
+       1.3,
+       -1.7
+      ],
+      [
+       19.45,
+       1.1,
+       -0.95
+      ]
+     ]
+    ],
+    "lens": 38,
+    "focus": "F",
+    "fstop": 4
+   },
+   "frame": null,
+   "crop": null,
+   "figs": [
+    {
+     "who": "F",
+     "at": [
+      19.45,
+      0,
+      -0.9
+     ],
+     "yaw": -90,
+     "poses": [
+      [
+       0,
+       "sit+phone-ear"
+      ],
+      [
+       0.5,
+       "sit+phone-ear+head-up"
+      ]
+     ],
+     "yaws": [
+      [
+       0,
+       -90
+      ],
+      [
+       0.35,
+       -90
+      ],
+      [
+       0.85,
+       -185
+      ]
+     ],
+     "tone": 0.75,
+     "face": [
+      [
+       0,
+       "crying"
+      ],
+      [
+       0.6,
+       "sad"
+      ]
+     ],
+     "lookAt": [
+      [
+       0,
+       [
+        18.5,
+        0.9,
+        -0.9
+       ]
+      ],
+      [
+       0.4,
+       [
+        18.5,
+        0.9,
+        -0.9
+       ]
+      ],
+      [
+       0.7,
+       [
+        20.3,
+        1.2,
+        -9
+       ]
+      ]
+     ],
+     "model": "F_day"
+    }
+   ],
+   "props": [
+    {
+     "type": "handset",
+     "attach": "F.handL",
+     "at": [
+      18.78,
+      0.777,
+      -0.9
+     ],
+     "rot": [
+      -90,
+      0,
+      0
+     ]
+    }
+   ],
+   "fx": {
+    "wind": true,
+    "fill": 0.8
+   },
+   "info": {
+    "fn": "shift",
+    "frame": "medium, over her shoulder toward the window",
+    "why": "the camera rises with her gaze, from the phone to the dark sea",
+    "location": "her_window",
+    "start_frame": "A young woman at night holds an old receiver to her ear and looks out of her window at the dark moonlit sea, her face half lamplit, half silver",
+    "pressure": "far surf under the moon, the cord stretched across the table",
+    "micro": "her head turns slowly to the window, tears on her cheek, the receiver still at her ear",
+    "motif": "the sea she can see and he cannot",
+    "light": "moon silver through the window, lamp warmth on her face",
+    "sound": "female vocal \"රළ පෙළ ඉකි ගසනා\"",
+    "end_frame": "her face turned to the window, the dark sea beyond",
+    "risk": "low"
+   },
+   "note": "still holding the receiver to her ear she turns and looks out of her window at the dark sea"
+  },
+  {
+   "id": "10E2",
+   "scene": 10,
+   "section": "final",
+   "title": "The receiver down",
+   "t0": 192,
+   "t1": 194.5,
+   "lens": 70,
+   "aspect": "2.39",
+   "move": "static, slight handheld breath",
+   "action": "her hand slowly lowers the receiver onto the cradle of the old telephone",
+   "viral": true,
+   "set": "her_house",
+   "variant": null,
+   "time": "night",
+   "light": {
+    "key": {
+     "type": "spot",
+     "pos": [
+      20,
+      2.2,
+      -5
+     ],
+     "target": [
+      18.6,
+      0.75,
+      -0.9
+     ],
+     "color": "#a9bff0",
+     "intensity": 36,
+     "angle": 24,
+     "penumbra": 0.9,
+     "distance": 15
+    },
+    "fill": {
+     "type": "spot",
+     "pos": [
+      19.6,
+      1.4,
+      0.2
+     ],
+     "target": [
+      18.6,
+      0.75,
+      -0.9
+     ],
+     "color": "#8aa0d0",
+     "intensity": 3,
+     "angle": 40,
+     "penumbra": 1,
+     "distance": 6
+    },
+    "practicals": [
+     {
+      "type": "point",
+      "pos": [
+       18.9,
+       1,
+       -0.6
+      ],
+      "color": "#ffb870",
+      "intensity": 0.5,
+      "distance": 3
+     }
+    ],
+    "ambient": {
+     "key": 0.3,
+     "hemi": 0.3
+    },
+    "exposure": 0.9,
+    "grade": "moon_blue"
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     19.7,
+     1.2,
+     0.4
+    ],
+    "look": [
+     18.9,
+     0.85,
+     -0.9
+    ],
+    "lens": 70,
+    "shake": 0.002,
+    "focus": 1.6,
+    "fstop": 3.5
+   },
+   "frame": null,
+   "crop": "ok",
+   "figs": [
+    {
+     "who": "F",
+     "at": [
+      19.45,
+      0,
+      -0.9
+     ],
+     "yaw": -90,
+     "poses": [
+      [
+       0,
+       "sit+phone-ear"
+      ],
+      [
+       0.45,
+       "sit+phone-hang"
+      ],
+      [
+       1,
+       "sit+phone-hang"
+      ]
+     ],
+     "face": "sad",
+     "lookAt": [
+      18.6,
+      0.75,
+      -0.9
+     ],
+     "model": "F_day"
+    }
+   ],
+   "props": [
+    {
+     "type": "handset",
+     "attach": "F.handL",
+     "release": 0.9,
+     "at": [
+      18.787,
+      0.777,
+      -0.923
+     ],
+     "rot": [
+      -90,
+      0,
+      -34.4
+     ]
+    }
+   ],
+   "fx": {
+    "fill": 0.8
+   },
+   "info": {
+    "fn": "shift",
+    "frame": "insert",
+    "why": "nobody answered; the small gesture ends the call",
+    "location": "her_window",
+    "start_frame": "An insert of a woman's hand lowering an old landline receiver onto its cradle, the coiled cord hanging, warm lamplight on dark plastic",
+    "pressure": "the coiled cord swaying, the lamp's glow on the black plastic",
+    "micro": "her fingers stay on the receiver for a moment after it settles",
+    "motif": "the call ends without an answer",
+    "light": "warm lamp on her hand and the phone",
+    "sound": "female vocal \"රළ පෙළ ඉකි ගසනා\" continues",
+    "end_frame": "her hand resting on the cradled receiver",
+    "risk": "low-medium (one hand, one phone)"
+   },
+   "note": "insert, her hand slowly lowers the receiver onto the cradle of the old telephone"
+  },
+  {
+   "id": "10F",
+   "scene": 10,
+   "section": "final",
+   "title": "She sits in the dark",
+   "t0": 194.5,
+   "t1": 199.5,
+   "lens": 85,
+   "aspect": "2.39",
+   "move": "static",
+   "action": "she slides down to the floor against the wall in the dark, knees drawn up, arms around them, crying quietly",
+   "viral": true,
+   "set": "her_house",
+   "variant": null,
+   "time": "night",
+   "light": {
+    "key": {
+     "type": "spot",
+     "pos": [
+      20.2,
+      2.2,
+      -2.2
+     ],
+     "target": [
+      22.2,
+      0.7,
+      -0.3
+     ],
+     "color": "#a9bff0",
+     "intensity": 8.4,
+     "angle": 40,
+     "penumbra": 1,
+     "distance": 10
+    },
+    "fill": {
+     "type": "spot",
+     "pos": {
+      "cam": [
+       0.2,
+       0.3,
+       -0.3
+      ]
+     },
+     "target": "F",
+     "color": "#7f97c8",
+     "intensity": 2,
+     "angle": 55,
+     "penumbra": 1,
+     "distance": 8
+    },
+    "ambient": {
+     "key": 0.3,
+     "hemi": 0.3
+    },
+    "practicals": [
+     {
+      "type": "point",
+      "pos": [
+       21.4,
+       1.1,
+       0.4
+      ],
+      "color": "#ffb870",
+      "intensity": 1.6,
+      "distance": 5
+     }
+    ],
+    "exposure": 0.8,
+    "grade": "moon_blue"
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     19.9,
+     0.65,
+     0.3
+    ],
+    "look": [
+     22.2,
+     0.75,
+     -0.3
+    ],
+    "lens": 85,
+    "focus": "F",
+    "fstop": 2.4
+   },
+   "frame": {
+    "who": "F",
+    "size": "mcu",
+    "eyes": 0.38,
+    "fill": 0.45
+   },
+   "crop": null,
+   "figs": [
+    {
+     "who": "F",
+     "at": [
+      22.28,
+      0,
+      -0.3
+     ],
+     "yaw": -90,
+     "pose": "floor-sit-knees",
+     "face": [
+      [
+       0,
+       "crying"
+      ],
+      [
+       1,
+       "tearful"
+      ]
+     ],
+     "lookAt": [
+      20.5,
+      0.4,
+      -0.3
+     ],
+     "model": "F_day"
+    }
+   ],
+   "props": [
+    {
+     "type": "handset",
+     "at": [
+      18.787,
+      0.777,
+      -0.923
+     ],
+     "rot": [
+      -90,
+      0,
+      -34.4
+     ]
+    }
+   ],
+   "fx": {
+    "fill": 1.2
+   },
+   "info": {
+    "fn": "aftermath",
+    "frame": "medium close-up, low",
+    "why": "she stays with the silence until the end, so the camera stays with her",
+    "location": "her_window",
+    "start_frame": "A young woman sits on the floor against a wall in a dark room, knees drawn up and arms around them, a thin line of moonlight across her face and hair",
+    "pressure": "the dark room, a thin line of moonlight from the window across the floor",
+    "micro": "her shoulders shake once; she lowers her forehead to her knees",
+    "motif": "the night alone",
+    "light": "faint moonlight on her hair and shoulder, the rest dark",
+    "sound": "female vocal \"රැය නොනිදා ගෙවුනා\"",
+    "end_frame": "her forehead down on her knees, moonlight on her hair",
+    "risk": "low"
+   },
+   "note": "she slides down to the floor against the east wall in the dark, knees drawn up, arms around them, crying quietly"
+  },
+  {
+   "id": "11A",
+   "scene": 11,
+   "section": "outro",
+   "title": "He comes home",
+   "t0": 199.5,
+   "t1": 205,
+   "lens": 35,
+   "aspect": "2.39",
+   "move": "static",
+   "action": "night, in his house: he comes in through the door, and his little daughter runs to him with her arms up; he lifts her; his little son (about 3) toddles after her, one hand held by his wife, who smiles beside the table set for dinner",
+   "viral": false,
+   "set": "his_room",
+   "variant": null,
+   "time": "interior",
+   "light": {
+    "key": {
+     "type": "point",
+     "pos": [
+      12.6,
+      2.1,
+      1.7
+     ],
+     "color": "#ffb468",
+     "intensity": 7,
+     "distance": 6
+    },
+    "fill": {
+     "type": "spot",
+     "pos": [
+      16.2,
+      2.4,
+      -2.2
+     ],
+     "target": [
+      13.2,
+      0.9,
+      0.4
+     ],
+     "color": "#7f97c8",
+     "intensity": 5,
+     "angle": 60,
+     "penumbra": 1,
+     "distance": 10
+    },
+    "rim": {
+     "type": "spot",
+     "pos": [
+      14.2,
+      2.6,
+      -2.3
+     ],
+     "target": [
+      12.8,
+      1.2,
+      0.6
+     ],
+     "color": "#ffbf80",
+     "intensity": 4,
+     "angle": 45,
+     "penumbra": 1,
+     "distance": 10
+    },
+    "ambient": {
+     "hemi": 1.1
+    },
+    "exposure": 1,
+    "grade": "warm_amber"
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     16,
+     1.55,
+     -2.1
+    ],
+    "to": [
+     15.8,
+     1.55,
+     -1.9
+    ],
+    "look": [
+     13.3,
+     1,
+     0.5
+    ],
+    "lens": 35,
+    "focus": 4.2,
+    "fstop": 4
+   },
+   "frame": null,
+   "crop": null,
+   "figs": [
+    {
+     "who": "W",
+     "at": [
+      15,
+      0,
+      1.35
+     ],
+     "to": [
+      14.55,
+      0,
+      1.35
+     ],
+     "move": [
+      0,
+      1
+     ],
+     "yaw": -90,
+     "pose": "stand+hands-r",
+     "face": [
+      [
+       0,
+       "warm"
+      ],
+      [
+       0.6,
+       "smile"
+      ]
+     ],
+     "lookAt": [
+      [
+       0,
+       [
+        12.8,
+        1.4,
+        1
+       ]
+      ],
+      [
+       1,
+       "M"
+      ]
+     ],
+     "model": "W_home"
+    },
+    {
+     "who": "S",
+     "at": [
+      15,
+      0,
+      1
+     ],
+     "to": [
+      14.55,
+      0,
+      1
+     ],
+     "move": [
+      0,
+      1
+     ],
+     "yaw": -90,
+     "pose": "stand+hands-l",
+     "face": [
+      [
+       0,
+       "smile"
+      ],
+      [
+       1,
+       "laugh"
+      ]
+     ],
+     "lookAt": "D",
+     "model": "S"
+    },
+    {
+     "who": "D",
+     "path": [
+      [
+       0,
+       [
+        13.95,
+        0,
+        -0.1
+       ]
+      ],
+      [
+       0.15,
+       [
+        13.9,
+        0,
+        -0.1
+       ]
+      ],
+      [
+       0.5,
+       [
+        12.85,
+        0,
+        0.5
+       ]
+      ],
+      [
+       0.58,
+       [
+        12.85,
+        0,
+        0.52
+       ]
+      ],
+      [
+       0.78,
+       [
+        12.85,
+        0.45,
+        0.55
+       ]
+      ],
+      [
+       1,
+       [
+        12.85,
+        0.45,
+        0.55
+       ]
+      ]
+     ],
+     "yaws": [
+      [
+       0,
+       -70
+      ],
+      [
+       0.5,
+       -10
+      ],
+      [
+       0.6,
+       0
+      ]
+     ],
+     "poses": [
+      [
+       0,
+       "stand"
+      ],
+      [
+       0.15,
+       "reach-up"
+      ],
+      [
+       0.5,
+       "reach-up"
+      ],
+      [
+       0.62,
+       "dangle+hug-neck"
+      ]
+     ],
+     "face": [
+      [
+       0,
+       "polite"
+      ],
+      [
+       0.2,
+       "laugh"
+      ],
+      [
+       1,
+       "laugh"
+      ]
+     ],
+     "lookAt": "M",
+     "model": "D"
+    },
+    {
+     "who": "M",
+     "path": [
+      [
+       0,
+       [
+        12.4,
+        0,
+        2.3
+       ]
+      ],
+      [
+       0.45,
+       [
+        12.85,
+        0,
+        0.9
+       ]
+      ],
+      [
+       1,
+       [
+        12.85,
+        0,
+        0.9
+       ]
+      ]
+     ],
+     "yaw": 180,
+     "poses": [
+      [
+       0,
+       "stand"
+      ],
+      [
+       0.5,
+       "stand"
+      ],
+      [
+       0.62,
+       "stand+lift-child"
+      ]
+     ],
+     "face": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       0.35,
+       "smile"
+      ],
+      [
+       0.7,
+       "laugh"
+      ]
+     ],
+     "lookAt": [
+      [
+       0,
+       "D"
+      ],
+      [
+       1,
+       "D"
+      ]
+     ],
+     "tone": 0.7,
+     "model": "M_home"
+    }
+   ],
+   "props": [],
+   "fx": {
+    "lamp": 1
+   },
+   "info": {
+    "fn": "exit",
+    "frame": "wide, from the doorway",
+    "why": "his world is warm and busy, a different world from hers",
+    "location": "his_dining",
+    "start_frame": "A warm dining room at night, a man in a white shirt and sarong in the doorway scoops up a small girl in a cotton frock with two black plaits, his wife in a lavender dress smiling beside a table of dishes, holding the hand of a small boy of about 3 in a pale-blue shirt and shorts",
+    "pressure": "warm lamplight over the dining table, steam rising from the dishes",
+    "micro": "he scoops his daughter up and she laughs; the little boy toddles after her holding his mother's hand; his wife smiles",
+    "motif": "separate worlds; the marriage is warm",
+    "light": "warm tungsten over the dining room, a soft cool doorway behind him",
+    "sound": "piano outro, gentle household sounds",
+    "end_frame": "him holding his daughter, his wife holding the little boy's hand, all smiling",
+    "risk": "medium (four people, two children; keep it simple, one hug)"
+   },
+   "note": "night in his house; he comes in through the door, his little daughter runs to him with her arms up, he lifts her; his wife smiles from the table set for dinner"
+  },
+  {
+   "id": "11B",
+   "scene": 11,
+   "section": "outro",
+   "title": "Family dinner",
+   "t0": 205,
+   "t1": 210,
+   "lens": 35,
+   "aspect": "2.39",
+   "move": "slow dolly back from the table",
+   "action": "the family dinner: rice and curry on the table, his wife serves him, his daughter laughs, the little boy sits beside his mother, he smiles",
+   "viral": false,
+   "set": "his_room",
+   "variant": null,
+   "time": "interior",
+   "light": {
+    "key": {
+     "type": "spot",
+     "pos": [
+      14.2,
+      1.9,
+      -0.2
+     ],
+     "target": [
+      13.2,
+      0.9,
+      -0.2
+     ],
+     "color": "#ffb468",
+     "intensity": 14,
+     "angle": 80,
+     "penumbra": 1,
+     "distance": 8
+    },
+    "fill": {
+     "type": "spot",
+     "pos": [
+      16.2,
+      2.4,
+      -2.2
+     ],
+     "target": [
+      14,
+      0.9,
+      -0.2
+     ],
+     "color": "#7f97c8",
+     "intensity": 4,
+     "angle": 60,
+     "penumbra": 1,
+     "distance": 10
+    },
+    "ambient": {
+     "hemi": 1.1
+    },
+    "exposure": 1,
+    "grade": "warm_amber"
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     15.75,
+     1.4,
+     -0.2
+    ],
+    "to": [
+     16.3,
+     1.45,
+     -0.2
+    ],
+    "look": [
+     13.6,
+     1.1,
+     -0.2
+    ],
+    "lens": 35,
+    "focus": "M",
+    "fstop": 3.5
+   },
+   "frame": null,
+   "crop": null,
+   "figs": [
+    {
+     "who": "M",
+     "at": [
+      13,
+      0,
+      -0.2
+     ],
+     "yaw": 90,
+     "pose": "sit+lap",
+     "face": [
+      [
+       0,
+       "polite"
+      ],
+      [
+       0.5,
+       "smile"
+      ]
+     ],
+     "lookAt": [
+      [
+       0,
+       "W"
+      ],
+      [
+       0.6,
+       "D"
+      ]
+     ],
+     "tone": 0.7,
+     "model": "M_home"
+    },
+    {
+     "who": "W",
+     "at": [
+      13.95,
+      0,
+      -0.98
+     ],
+     "yaw": 0,
+     "pose": "sit+serve",
+     "face": "warm",
+     "lookAt": "M",
+     "model": "W_home"
+    },
+    {
+     "who": "S",
+     "at": [
+      14,
+      0.3,
+      -0.45
+     ],
+     "yaw": 60,
+     "pose": "sit+lap",
+     "face": [
+      [
+       0,
+       "smile"
+      ],
+      [
+       0.5,
+       "laugh"
+      ]
+     ],
+     "lookAt": "M",
+     "model": "S"
+    },
+    {
+     "who": "D",
+     "at": [
+      13.95,
+      0.16,
+      0.58
+     ],
+     "yaw": 180,
+     "poses": [
+      [
+       0,
+       "sit+lap"
+      ],
+      [
+       0.5,
+       "sit+lap+head-up"
+      ]
+     ],
+     "face": [
+      [
+       0,
+       "smile"
+      ],
+      [
+       0.4,
+       "laugh"
+      ]
+     ],
+     "lookAt": "M",
+     "model": "D"
+    }
+   ],
+   "props": [
+    {
+     "type": "spoon",
+     "attach": "W.handR"
+    }
+   ],
+   "fx": {
+    "lamp": 1
+   },
+   "info": {
+    "fn": "exit",
+    "frame": "medium",
+    "why": "the ordinary warmth stays, and she is somewhere else",
+    "location": "his_dining",
+    "start_frame": "At a dining table under a hanging lamp, a man in a white shirt smiles as his wife in a lavender dress serves rice and curry their small daughter with two black plaits laughs while their little boy of about 3 in a pale-blue shirt sits beside his mother",
+    "pressure": "lamplight on the dishes, steam rising",
+    "micro": "his wife spoons rice onto his plate, his daughter giggles, the little boy bangs his spoon beside his mother, he smiles at all of them",
+    "motif": "the song stays in the piano; his other life",
+    "light": "warm tungsten, amber and cream",
+    "sound": "piano outro",
+    "end_frame": "the four of them at the table, warm lamplight, him smiling",
+    "risk": "medium (four people at a table, serving); no liquid pours, keep the serving spoon simple"
+   },
+   "note": "the family dinner, rice and curry; his wife serves him, his daughter laughs, he smiles"
+  },
+  {
+   "id": "11C",
+   "scene": 11,
+   "section": "outro",
+   "title": "Footprints",
+   "t0": 210,
+   "t1": 220,
+   "lens": 35,
+   "aspect": "2.39",
+   "move": "locked off",
+   "action": "a single trail of her bare footprints leads to the water's edge; one gentle wave slides up and smooths them away; we hold on the smooth wet sand — this is the last image",
+   "viral": false,
+   "set": "coast",
+   "variant": null,
+   "time": "sunrise",
+   "light": {
+    "grade": {
+     "preset": "golden_dream",
+     "sat": 0.6,
+     "temp": -0.12,
+     "contrast": 1.05
+    },
+    "exposure": 0.6,
+    "bloom": {
+     "strength": 0.25,
+     "radius": 0.7,
+     "threshold": 2.5
+    }
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     -1.5,
+     1.5,
+     8.6
+    ],
+    "look": [
+     3.6,
+     0,
+     2.4
+    ]
+   },
+   "frame": null,
+   "crop": null,
+   "figs": [],
+   "props": [],
+   "fx": {
+    "footprints": [
+     0.3,
+     0.7
+    ],
+    "final": true
+   },
+   "info": {
+    "fn": "aftermath",
+    "frame": "high angle medium-wide",
+    "why": "nothing moves except the water",
+    "location": "coast",
+    "start_frame": "A high-angle view shows one clear trail of bare footprints ending at mirror-wet sand beside a thin translucent wave, under peach and pale-gold dawn",
+    "pressure": "translucent foam over mirror-wet sand",
+    "micro": "the raised sand edge of one footprint collapses just before the foam smooths it",
+    "motif": "water erases (final image)",
+    "light": "pastel dawn, peach and pale gold",
+    "sound": "last piano phrases",
+    "end_frame": "smooth wet sand, no footprints",
+    "risk": "medium (water physics); generate as a still with gentle wave motion"
+   },
+   "note": ""
+  },
+  {
+   "id": "11E",
+   "scene": 11,
+   "section": "outro",
+   "title": "Title",
+   "t0": 220,
+   "t1": 227.976,
+   "lens": 0,
+   "aspect": "2.39",
+   "move": "fade to black, title",
+   "action": "the smooth sand fades to black; the title තහනම් පෙමකට බැඳුණු appears and fades (credits TODO — names from the user)",
+   "viral": false,
+   "set": "none",
+   "variant": null,
+   "time": "black",
+   "light": {
+    "grade": "neutral"
+   },
+   "sky": null,
+   "cam": {
+    "pos": [
+     0,
+     1,
+     5
+    ],
+    "look": [
+     0,
+     1,
+     0
+    ]
+   },
+   "frame": null,
+   "crop": null,
+   "figs": [],
+   "props": [],
+   "fx": {
+    "title": true
+   },
+   "info": {
+    "fn": "exit",
+    "frame": "black",
+    "why": "end",
+    "location": "coast",
+    "start_frame": "A completely black frame holds no visible objects, lettering, or light, preserving the final chord's empty visual space",
+    "pressure": "-",
+    "micro": "-",
+    "motif": "-",
+    "light": "black",
+    "sound": "chord decays to silence",
+    "end_frame": "black",
+    "risk": "low"
+   },
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,382 @@
+{
+  "version": 1,
+  "historyId": "91577bfa-87a1-47ce-8881-f6dc751b3849",
+  "currentRevision": "8d1a60ef-55e8-4433-afa9-f34135a20e3f",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013",
+      "content": "/Users/manikya/.cache/hyperframes/history/91577bfa-87a1-47ce-8881-f6dc751b3849/blobs/97/97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013"
+    },
+    "CLAUDE.md": {
+      "hash": "97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013",
+      "content": "/Users/manikya/.cache/hyperframes/history/91577bfa-87a1-47ce-8881-f6dc751b3849/blobs/97/97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013"
+    },
+    "assets/fonts/SinhalaSangamMN.ttc": {
+      "hash": "ab965f76f05df703eb96dd93bc5a3708626cddd45cd037cacbfe3f47c3f51ba4",
+      "content": "/Users/manikya/.cache/hyperframes/history/91577bfa-87a1-47ce-8881-f6dc751b3849/blobs/ab/ab965f76f05df703eb96dd93bc5a3708626cddd45cd037cacbfe3f47c3f51ba4"
+    },
+    "assets/shots/01_01A_piano_cliff_dawn.jpg": {
+      "hash": "413e2c1d605ade29604638b00db20ffa5fad91f5b8d5d068f998ee665dad9c6a",
+      "content": "/Users/manikya/.cache/hyperframes/history/91577bfa-87a1-47ce-8881-f6dc751b3849/blobs/41/413e2c1d605ade29604638b00db20ffa5fad91f5b8d5d068f998ee665dad9c6a"
+    },
+    "assets/shots/02_02B1_polite_smile.jpg": {
+      "hash": "166368117c5445e23df827af2314b911e171b45b27eeba698c5410aa2dee6e53",
+      "content": "/Users/manikya/.cache/hyperframes/history/91577bfa-87a1-47ce-8881-f6dc751b3849/blobs/16/166368117c5445e23df827af2314b911e171b45b27eeba698c5410aa2dee6e53"
+    },
+    "assets/shots/03_03C_window_night_sea.jpg": {
+      "hash": "47fb0d5d9d7139ea57501b6ed54f6b314fcc2b2220c45eb3b2922b6c9bbe40f2",
+      "content": "/Users/manikya/.cache/hyperframes/history/91577bfa-87a1-47ce-8881-f6dc751b3849/blobs/47/47fb0d5d9d7139ea57501b6ed54f6b314fcc2b2220c45eb3b2922b6c9bbe40f2"
+    },
+    "assets/shots/04_04C_pass_in_fog.jpg": {
+      "hash": "e3ee567966132ae6b9346edf107a767ac2bf284f9ab29eee7b220ec451d69e9a",
+      "content": "/Users/manikya/.cache/hyperframes/history/91577bfa-87a1-47ce-8881-f6dc751b3849/blobs/e3/e3ee567966132ae6b9346edf107a767ac2bf284f9ab29eee7b220ec451d69e9a"
+    },
+    "assets/shots/05_05C2_hand_in_hand_tea.jpg": {
+      "hash": "4518d25b71d6508f9eda7b721a46e4445a72a131f9d46e15424d372e29f2f984",
+      "content": "/Users/manikya/.cache/hyperframes/history/91577bfa-87a1-47ce-8881-f6dc751b3849/blobs/45/4518d25b71d6508f9eda7b721a46e4445a72a131f9d46e15424d372e29f2f984"
+    },
+    "assets/shots/06_05C3_together_at_piano.jpg": {
+      "hash": "75181e0fa225f5aecfc5f656e162faf117450ed06272fee88e4f23cf5c178e1b",
+      "content": "/Users/manikya/.cache/hyperframes/history/91577bfa-87a1-47ce-8881-f6dc751b3849/blobs/75/75181e0fa225f5aecfc5f656e162faf117450ed06272fee88e4f23cf5c178e1b"
+    },
+    "assets/shots/07_06B_warm_marriage_bed.jpg": {
+      "hash": "80ed86cf5c1c3aed867068c61c457ece2d48d2b4438058bf4f3c3873f43fbe7c",
+      "content": "/Users/manikya/.cache/hyperframes/history/91577bfa-87a1-47ce-8881-f6dc751b3849/blobs/80/80ed86cf5c1c3aed867068c61c457ece2d48d2b4438058bf4f3c3873f43fbe7c"
+    },
+    "assets/shots/08_08C_eyes_lock.jpg": {
+      "hash": "95ddacaead9ef372b5a6358e190846b573b162c124783021b3aedff565767ac0",
+      "content": "/Users/manikya/.cache/hyperframes/history/91577bfa-87a1-47ce-8881-f6dc751b3849/blobs/95/95ddacaead9ef372b5a6358e190846b573b162c124783021b3aedff565767ac0"
+    },
+    "assets/shots/09_09A_rain_crying.jpg": {
+      "hash": "2d9946e12495a7b9209c33ae754ddf696c0f4f48d60d83ec1c13df4be8892734",
+      "content": "/Users/manikya/.cache/hyperframes/history/91577bfa-87a1-47ce-8881-f6dc751b3849/blobs/2d/2d9946e12495a7b9209c33ae754ddf696c0f4f48d60d83ec1c13df4be8892734"
+    },
+    "assets/shots/10_10D_landline_no_answer.jpg": {
+      "hash": "7c1390991784bd5accac8ae1d0e45257cc79f72f68f39f6b7055a2ca5d01c279",
+      "content": "/Users/manikya/.cache/hyperframes/history/91577bfa-87a1-47ce-8881-f6dc751b3849/blobs/7c/7c1390991784bd5accac8ae1d0e45257cc79f72f68f39f6b7055a2ca5d01c279"
+    },
+    "assets/shots/11_11B_family_dinner.jpg": {
+      "hash": "f6c98b3f0f54d3fb7e22b6080101b666126b54ab460fa94aa4b06799ec65a61c",
+      "content": "/Users/manikya/.cache/hyperframes/history/91577bfa-87a1-47ce-8881-f6dc751b3849/blobs/f6/f6c98b3f0f54d3fb7e22b6080101b666126b54ab460fa94aa4b06799ec65a61c"
+    },
+    "assets/shots/12_11C_footprints_washed.jpg": {
+      "hash": "1ba21fab3ac92725442ef48f2bfff3be578db06ce762f67274a5a3c9aebda2fc",
+      "content": "/Users/manikya/.cache/hyperframes/history/91577bfa-87a1-47ce-8881-f6dc751b3849/blobs/1b/1ba21fab3ac92725442ef48f2bfff3be578db06ce762f67274a5a3c9aebda2fc"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "/Users/manikya/.cache/hyperframes/history/91577bfa-87a1-47ce-8881-f6dc751b3849/blobs/53/53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "82731706493338eb2308cc7544d4d89520a04fdabd2bc103c73a59479963c9a4",
+      "content": "/Users/manikya/.cache/hyperframes/history/91577bfa-87a1-47ce-8881-f6dc751b3849/blobs/82/82731706493338eb2308cc7544d4d89520a04fdabd2bc103c73a59479963c9a4"
+    },
+    "meta.json": {
+      "hash": "36da178acff98c3b98dc0bb6f53ba52e790019f0b383101a4ba89693033418b1",
+      "content": "/Users/manikya/.cache/hyperframes/history/91577bfa-87a1-47ce-8881-f6dc751b3849/blobs/36/36da178acff98c3b98dc0bb6f53ba52e790019f0b383101a4ba89693033418b1"
+    },
+    "package.json": {
+      "hash": "c5f4d934985f6c5df097ca6e239d16a12a6b5d1bf642124611812ebb2bb42e65",
+      "content": "/Users/manikya/.cache/hyperframes/history/91577bfa-87a1-47ce-8881-f6dc751b3849/blobs/c5/c5f4d934985f6c5df097ca6e239d16a12a6b5d1bf642124611812ebb2bb42e65"
+    },
+    "assets/forbidden-love.mp3": {
+      "hash": "db542b5cf0e564e640bbcc46584fa75f976979f6e87d23b35c63f241d241e249",
+      "content": "/Users/manikya/.cache/hyperframes/history/91577bfa-87a1-47ce-8881-f6dc751b3849/blobs/db/db542b5cf0e564e640bbcc46584fa75f976979f6e87d23b35c63f241d241e249"
+    }
+  },
+  "revisions": {
+    "2c6b02cb-7a78-4307-883d-6590edd15acd": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796448561130,
+      "endedAt": 1796448561131,
+      "files": {
+        "index.html": {
+          "before": "/Users/manikya/.cache/hyperframes/history/91577bfa-87a1-47ce-8881-f6dc751b3849/blobs/c0/c0ea7b7f33b1770c13beb93767413caf245efae836e9010367f5e5a6aad679e9",
+          "after": "/Users/manikya/.cache/hyperframes/history/91577bfa-87a1-47ce-8881-f6dc751b3849/blobs/9e/9e1540ffc378c1173429d16aae82b98c157048df49c2a2c41fd4e67c4d56cb43"
+        }
+      }
+    },
+    "8d1a60ef-55e8-4433-afa9-f34135a20e3f": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796448880257,
+      "endedAt": 1796448880258,
+      "files": {
+        "index.html": {
+          "before": "/Users/manikya/.cache/hyperframes/history/91577bfa-87a1-47ce-8881-f6dc751b3849/blobs/9e/9e1540ffc378c1173429d16aae82b98c157048df49c2a2c41fd4e67c4d56cb43",
+          "after": "/Users/manikya/.cache/hyperframes/history/91577bfa-87a1-47ce-8881-f6dc751b3849/blobs/82/82731706493338eb2308cc7544d4d89520a04fdabd2bc103c73a59479963c9a4"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": "8d1a60ef-55e8-4433-afa9-f34135a20e3f",
+      "id": "223aa123-04f1-49f2-935f-82369a1681cd"
+    },
+    "revisions": {
+      "8d1a60ef-55e8-4433-afa9-f34135a20e3f": [
+        {
+          "id": "223aa123-04f1-49f2-935f-82369a1681cd",
+          "scope": "project",
+          "report": "/Users/manikya/Documents/Manikya/MusicVideo/08_hyperframes/forbidden-love/.hyperframes/artifacts/checks/223aa123-04f1-49f2-935f-82369a1681cd.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796448886343,
+          "contentHash": "f502160e23069de2822b44c0e1b2673541783774df17f929bcb5d40ade154dcd",
+          "revision": "8d1a60ef-55e8-4433-afa9-f34135a20e3f",
+          "inputFingerprint": "3f6084ad07450ae9ef3d15f5a60e2f06c0ef4ba37b92cd9183ddaaf5192fbc3f",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "c152059b-ba1b-4ac3-8f57-683c1ea4237c",
+        "scope": "project",
+        "report": "/Users/manikya/Documents/Manikya/MusicVideo/08_hyperframes/forbidden-love/.hyperframes/artifacts/checks/c152059b-ba1b-4ac3-8f57-683c1ea4237c.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1796448549377,
+        "contentHash": "0d4ffa29b0fc9eff18befe5f558de144d7adca5e389d8294de0cfe1b3c355fc8",
+        "revision": null,
+        "inputFingerprint": "a0da1e3fccc5fbd91c25f6ed2bd49d763a1c965f9fd1386f0576a41623cb0c4f",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "8d1a60ef-55e8-4433-afa9-f34135a20e3f",
+      "id": "123899a0-2b59-4aa2-a798-a5619454a6a0-6"
+    },
+    "revisions": {
+      "2c6b02cb-7a78-4307-883d-6590edd15acd": [],
+      "8d1a60ef-55e8-4433-afa9-f34135a20e3f": [
+        {
+          "scope": "full",
+          "id": "123899a0-2b59-4aa2-a798-a5619454a6a0-0",
+          "image": "/Users/manikya/Documents/Manikya/MusicVideo/08_hyperframes/review/frame-00-at-2s.png",
+          "time": 2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Fonts failed: Noto Sans Sinhala (400 normal)"
+            ],
+            "partial": true
+          },
+          "createdAt": 1796448894389,
+          "contentHash": "da9b7dfcedf51252f604667c1d785304771690838a2d8faf59eb6e017ab1d3fa",
+          "revision": "8d1a60ef-55e8-4433-afa9-f34135a20e3f",
+          "inputFingerprint": "3f6084ad07450ae9ef3d15f5a60e2f06c0ef4ba37b92cd9183ddaaf5192fbc3f",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "123899a0-2b59-4aa2-a798-a5619454a6a0-1",
+          "image": "/Users/manikya/Documents/Manikya/MusicVideo/08_hyperframes/review/frame-01-at-6s.png",
+          "time": 6,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Fonts failed: Noto Sans Sinhala (400 normal)"
+            ],
+            "partial": true
+          },
+          "createdAt": 1796448894389,
+          "contentHash": "f13432ca1278f2aba5520a92f55764937594c02cc9f671225b51a27f765f52df",
+          "revision": "8d1a60ef-55e8-4433-afa9-f34135a20e3f",
+          "inputFingerprint": "3f6084ad07450ae9ef3d15f5a60e2f06c0ef4ba37b92cd9183ddaaf5192fbc3f",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "123899a0-2b59-4aa2-a798-a5619454a6a0-2",
+          "image": "/Users/manikya/Documents/Manikya/MusicVideo/08_hyperframes/review/frame-02-at-36s.png",
+          "time": 36,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Fonts failed: Noto Sans Sinhala (400 normal)"
+            ],
+            "partial": true
+          },
+          "createdAt": 1796448894389,
+          "contentHash": "d1915782bd9b3db0636aea09f664cbc02fb3c646e42a7c416d2dcd6514c24439",
+          "revision": "8d1a60ef-55e8-4433-afa9-f34135a20e3f",
+          "inputFingerprint": "3f6084ad07450ae9ef3d15f5a60e2f06c0ef4ba37b92cd9183ddaaf5192fbc3f",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "123899a0-2b59-4aa2-a798-a5619454a6a0-3",
+          "image": "/Users/manikya/Documents/Manikya/MusicVideo/08_hyperframes/review/frame-03-at-99s.png",
+          "time": 99,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Fonts failed: Noto Sans Sinhala (400 normal)"
+            ],
+            "partial": true
+          },
+          "createdAt": 1796448894389,
+          "contentHash": "e21d148b453dc075e32be38f5fb54f6cb94f3aac8712a04153cdcef20c66c456",
+          "revision": "8d1a60ef-55e8-4433-afa9-f34135a20e3f",
+          "inputFingerprint": "3f6084ad07450ae9ef3d15f5a60e2f06c0ef4ba37b92cd9183ddaaf5192fbc3f",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "123899a0-2b59-4aa2-a798-a5619454a6a0-4",
+          "image": "/Users/manikya/Documents/Manikya/MusicVideo/08_hyperframes/review/frame-04-at-186s.png",
+          "time": 186,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Fonts failed: Noto Sans Sinhala (400 normal)"
+            ],
+            "partial": true
+          },
+          "createdAt": 1796448894389,
+          "contentHash": "c90f80ff91a45eee6c4bf808e965b703daa14273beb0772e75e9368e4950f7ef",
+          "revision": "8d1a60ef-55e8-4433-afa9-f34135a20e3f",
+          "inputFingerprint": "3f6084ad07450ae9ef3d15f5a60e2f06c0ef4ba37b92cd9183ddaaf5192fbc3f",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "123899a0-2b59-4aa2-a798-a5619454a6a0-5",
+          "image": "/Users/manikya/Documents/Manikya/MusicVideo/08_hyperframes/review/frame-05-at-215s.png",
+          "time": 215,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Fonts failed: Noto Sans Sinhala (400 normal)"
+            ],
+            "partial": true
+          },
+          "createdAt": 1796448894389,
+          "contentHash": "fa95d4dd5c0106100cfc4a6a853821c91d01646c30c74d405650c6143b0e74f6",
+          "revision": "8d1a60ef-55e8-4433-afa9-f34135a20e3f",
+          "inputFingerprint": "3f6084ad07450ae9ef3d15f5a60e2f06c0ef4ba37b92cd9183ddaaf5192fbc3f",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "123899a0-2b59-4aa2-a798-a5619454a6a0-6",
+          "image": "/Users/manikya/Documents/Manikya/MusicVideo/08_hyperframes/review/frame-06-at-226s.png",
+          "time": 226,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Fonts failed: Noto Sans Sinhala (400 normal)"
+            ],
+            "partial": true
+          },
+          "createdAt": 1796448894389,
+          "contentHash": "f202a57eacb30ed0caf382ab104c9b1553b5e690fbae52c231a5f598b3120ac3",
+          "revision": "8d1a60ef-55e8-4433-afa9-f34135a20e3f",
+          "inputFingerprint": "3f6084ad07450ae9ef3d15f5a60e2f06c0ef4ba37b92cd9183ddaaf5192fbc3f",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "a32fec3d-9a87-4ce7-a518-4ee0d00b5839",
+      "completedAt": 1796449052622,
+      "output": "/Users/manikya/Documents/Manikya/MusicVideo/05_edit/hyperframes_story_v01.mp4",
+      "status": "completed",
+      "revision": "8d1a60ef-55e8-4433-afa9-f34135a20e3f"
+    },
+    "retainedRevisions": [
+      "8d1a60ef-55e8-4433-afa9-f34135a20e3f",
+      "2c6b02cb-7a78-4307-883d-6590edd15acd"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

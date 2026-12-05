@@ -1,0 +1,65 @@
+{
+ "id": "04E",
+ "title": "She looks back too late",
+ "t": 83.95,
+ "u": 0.9900000000000005,
+ "set": "tea_path",
+ "time": "fog_morning",
+ "preset": {
+  "sky": [
+   "#9aa69e",
+   "#b8bfb2",
+   "#6c7a68"
+  ],
+  "glow": [
+   "#d9c48a",
+   0.25
+  ],
+  "key": [
+   "#efe6cc",
+   1,
+   [
+    0.4,
+    0.9,
+    0.3
+   ]
+  ],
+  "hemi": [
+   "#c4ccc0",
+   "#4a5a44",
+   1.3
+  ],
+  "fog": [
+   "#a8b2a6",
+   0.075
+  ],
+  "exposure": 0.9
+ },
+ "aspect": "2.39",
+ "width": 1920,
+ "height": 804,
+ "cam": {
+  "pos": [
+   -6.6,
+   1.5,
+   1.2
+  ],
+  "look": [
+   -4.6,
+   1.45,
+   -0.2
+  ],
+  "fov": 12.487991800276893,
+  "lens": 85
+ },
+ "fill": 0,
+ "rain": 0,
+ "fx": {
+  "whiteout": [
+   0.72,
+   1
+  ]
+ },
+ "tag": "last",
+ "glb": "04E_last.glb"
+}

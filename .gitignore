@@ -1,0 +1,32 @@
+# Local tools and dependencies
+.DS_Store
+.venv/
+.idea/
+.claude/
+node_modules/
+dist/
+__pycache__/
+.env*
+
+# Rendered and binary media
+*.mp4
+*.mov
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.glb
+*.gltf
+*.blend
+*.blend1
+*.hdr
+*.mp3
+*.wav
+*.pdf
+*.ttc
+*.ttf
+*.otf
+*.tgz
+*.zip
+*.log

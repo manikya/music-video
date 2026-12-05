@@ -1,0 +1,353 @@
+# 3D blocking for the three.js previz (Stage 2). One entry per shot id in shots.yaml.
+# Coordinates: metres, Y up, sets as in 02_previz_threejs/SETS_SPEC.md.
+#
+# set:    coast | his_room | her_house | tea_path | veranda | bedroom | courtyard | street | none
+# time:   lighting preset (bluehour, night, interior, fog_morning, golden, evening, drizzle, predawn, dawn, sunrise, black)
+# cam:    pos [x,y,z] -> to [x,y,z] (optional), look [x,y,z] -> lookTo (optional)
+#         or orbit: {center, radius, height, from (deg), to (deg), lookY}
+#         ease: inout (default) | linear | out ; shake: amplitude in metres (handheld)
+#         lens (mm) comes from shots.yaml unless overridden here
+# figs:   who M|F|H|W; at = feet position (for lie poses: hip position)
+#         to + move: [u0,u1] = walk from at to to during that part of the shot
+#         yaw: degrees, 0 faces +Z, 90 faces +X; yaws: [[u, deg], ...] keyframes
+#         pose: "a+b+c" (layered); poses: [[u, "pose"], ...] keyframes (blend 0.25 of shot)
+#         poses available: stand sit desk write hold glass reach reach-low reach-table hand-mouth
+#                          hand-chest arms-folded shade-eyes head-down head-up look-back look-back-r lie lie-side laugh
+#         path: [[u, [x,y,z]], ...] instead of at/to for stops and detours (walk cycle runs while moving)
+# props:  type letter|glass|cup|door; at [x,y,z] -> to (with move [u0,u1]) or path; attach: "M.handR" ; rot [x,y,z] deg
+# fx:     rain 0..1 or [[u, v], ...], glassRain (his window streaks, same forms), power: false (desk lamp off),
+#         blur [startPx, endPx], footprints [eraseStart, eraseEnd], whiteout [u0, u1] (fade to white),
+#         whitein [u0, u1] (fade from white), fill (cd), title
+# note:   free text shown in the app's description panel (previz cheats, todo)
+# ids like 10E2 must be quoted ("10E2"): unquoted it is the number 1000 in YAML
+
+01A:
+  set: coast
+  time: bluehour
+  cam: { pos: [-7.4, 0.6, 1.5], look: [-10.3, 0.55, -1.0], lens: 60 }
+  fx: { fill: 6 }
+01B:
+  set: coast
+  time: bluehour
+  cam: { pos: [-70, 46, 62], to: [-48, 36, 44], look: [8, 6, -6], lookTo: [14, 10, 0] }
+01C:
+  set: coast
+  time: bluehour
+  cam: { pos: [-9, 0.6, 7.5], look: [-2, 1.0, 0.6] }
+  figs: [{ who: F, at: [-2, 0, 1.2], yaw: 180, pose: stand }]
+01D:
+  set: coast
+  time: bluehour
+  cam: { pos: [21, 26.2, 17], look: [40, 26.6, 8] }
+  fx: { rain: 0.4 }
+01E:
+  set: his_room
+  time: night
+  cam: { pos: [0, 1.55, -4.4], to: [0, 1.55, -2.7], look: [0, 1.15, -0.85] }
+  figs: [{ who: M, at: [0, 0, -0.85], yaw: 180, pose: sit+desk }]
+  fx: { rain: 0.5 }
+
+02A1:
+  set: his_room
+  time: night
+  cam: { pos: [0.28, 1.3, -1.96], to: [0.22, 1.27, -1.75], look: [0, 1.1, -0.9], lens: 32 }
+  figs: [{ who: M, at: [0, 0, -0.85], yaw: 180, poses: [[0, sit+desk], [0.55, sit+desk+head-down]] }]
+  fx: { fill: 1 }
+02A2:
+  set: his_room
+  time: night
+  cam: { pos: [-0.5, 1.32, -1.0], look: [0.05, 0.76, -1.58], lens: 45 }
+  figs: [{ who: M, at: [0, 0, -0.85], yaw: 180, pose: sit+desk+head-down }]
+  props: [{ type: letter, path: [[0, [0.05, 0.765, -1.4]], [0.4, [0.05, 0.765, -1.74]], [0.55, [0.05, 0.765, -1.74]], [0.9, [0.05, 0.765, -1.42]]] }]
+  note: the letter slides toward the window edge and is pulled back
+02B1:
+  set: her_house
+  time: interior
+  cam: { pos: [0.06, 1.48, -1.45], look: [0, 1.45, 0.1], shake: 0.003 }
+  figs:
+    - { who: F, at: [0, 0, 0.1], yaw: 180, pose: stand }
+    - { who: H, at: [-0.75, 0, -0.55], yaw: 55, poses: [[0, stand], [0.35, reach-low]] }
+02B2:
+  set: her_house
+  time: interior
+  cam: { pos: [0, 1.47, -0.95], look: [0, 1.46, 0.1], lookTo: [0.07, 1.42, 0.1], shake: 0.002 }
+  figs: [{ who: F, at: [0, 0, 0.1], yaw: 180, poses: [[0, stand], [0.35, stand+head-down]] }]
+
+03A:
+  set: his_room
+  time: night
+  cam: { pos: [0.42, 1.72, 0.45], to: [0.36, 1.7, 0.2], look: [0, 1.5, -10] }
+  figs: [{ who: M, at: [0, 0, -0.5], yaw: 180, pose: stand }]
+  fx: { rain: [[0, 0.5], [0.7, 0]], glassRain: [[0, 1], [0.75, 0]] }
+  note: the shower passes; the moon breaking through is a grade change for the AI pass
+03B:
+  set: coast
+  time: night
+  cam: { orbit: { center: [-2, 0, 1.2], radius: 4.5, height: 0.55, from: 90, to: 118, lookY: 1.15 } }
+  figs: [{ who: F, at: [-2, 0, 1.2], yaw: 180, pose: stand+hold }]
+  props: [{ type: door, at: [-15, 0.4, 9], rot: [0, 120, 0] }]
+  note: lit back door of her house up the beach
+03C:
+  set: coast
+  time: night
+  cam: { pos: [-1.25, 0.28, 0.35], look: [-2, 0.08, 1.05] }
+  figs: [{ who: F, at: [-2, 0, 1.2], yaw: 180, pose: stand+hold }]
+03D:
+  set: coast
+  time: night
+  cam: { orbit: { center: [-2, 0, 1.2], radius: 1.9, radiusTo: 1.25, height: 1.5, from: 122, to: 150, lookY: 1.48 } }
+  figs: [{ who: F, at: [-2, 0, 1.2], yaw: 180, poses: [[0, stand+hold], [0.5, stand+hold+head-up]] }]
+  fx: { fill: 2 }
+
+04A:
+  set: tea_path
+  time: fog_morning
+  cam: { pos: [-9.5, 1.55, 9], look: [-11, 1.0, 0] }
+  figs: [{ who: M, at: [-15, 0, 0.18], to: [-9.5, 0, 0.18], move: [0, 1], yaw: 90, pose: stand+head-down }]
+04B:
+  set: tea_path
+  time: fog_morning
+  cam: { pos: [9.5, 1.55, 9], look: [11, 1.0, 0] }
+  figs: [{ who: F, at: [15, 0, -0.18], to: [9.5, 0, -0.18], move: [0, 1], yaw: -90, pose: stand }]
+04C:
+  set: tea_path
+  time: fog_morning
+  cam: { pos: [-2.6, 1.45, 4.2], to: [2.6, 1.45, 4.2], look: [-2.4, 1.25, 0], lookTo: [2.6, 1.25, 0], ease: linear }
+  figs:
+    - { who: M, at: [-2.8, 0, 0.2], to: [2.8, 0, 0.2], move: [0, 1], yaw: 90, pose: stand }
+    - who: F
+      at: [2.8, 0, -0.2]
+      path: [[0, [2.8, 0, -0.2]], [0.3, [1.35, 0, -0.2]], [0.42, [1.15, 0, -0.75]], [0.74, [1.15, 0, -0.75]], [1, [0, 0, -0.25]]]
+      yaws: [[0, -90], [0.3, -90], [0.42, -165], [0.72, -165], [0.85, -90]]
+      poses: [[0, stand], [0.3, stand+hand-mouth], [0.78, stand+hand-mouth], [0.95, stand]]
+04D:
+  set: tea_path
+  time: fog_morning
+  cam: { pos: [5.6, 1.6, 1.3], look: [3.6, 1.55, 0.2] }
+  figs: [{ who: M, at: [3.0, 0, 0.2], to: [3.6, 0, 0.2], move: [0, 0.25], yaw: 90, poses: [[0, stand], [0.3, stand], [0.7, look-back]] }]
+04E:
+  set: tea_path
+  time: fog_morning
+  cam: { pos: [-6.6, 1.5, 1.2], look: [-4.6, 1.45, -0.2] }
+  figs: [{ who: F, at: [-3.8, 0, -0.2], to: [-4.6, 0, -0.2], move: [0, 0.35], yaw: -90, poses: [[0, stand], [0.4, stand], [0.8, look-back-r]] }]
+  fx: { whiteout: [0.72, 1] }
+  note: fog swells to white = match cut into the steam of 05A
+
+05A:
+  set: veranda
+  time: golden
+  cam: { pos: [0.4, 1.0, -0.3], look: [0.12, 0.74, -0.8], shake: 0.004 }
+  figs:
+    - { who: F, at: [0.65, 0, -0.8], yaw: -90, pose: sit+reach-table }
+    - { who: M, at: [-0.65, 0, -0.8], yaw: 90, pose: sit+desk }
+  fx: { whitein: [0, 0.35] }
+05B:
+  set: veranda
+  time: golden
+  cam: { pos: [-1.35, 1.15, -0.25], to: [-1.15, 1.13, -0.4], look: [0.65, 1.02, -0.85], shake: 0.004 }
+  figs:
+    - { who: F, at: [0.65, 0, -0.8], yaw: -90, poses: [[0, sit+reach-table], [0.4, sit+laugh], [0.85, sit+reach-table]] }
+    - { who: M, at: [-0.65, 0, -0.8], yaw: 90, pose: sit+desk }
+05C:
+  set: veranda
+  time: golden
+  cam: { pos: [0.3, 1.14, -0.45], look: [-0.65, 1.08, -0.8], shake: 0.004 }
+  figs:
+    - { who: M, at: [-0.65, 0, -0.8], yaw: 90, poses: [[0, sit+desk], [0.5, sit+desk+head-up]] }
+    - { who: F, at: [0.65, 0, -0.8], yaw: -90, pose: sit+reach-table }
+05D:
+  set: veranda
+  time: golden
+  cam: { pos: [0.05, 1.25, -0.25], look: [0, 0.74, -0.8] }
+  figs:
+    - { who: F, at: [0.65, 0, -0.8], yaw: -90, pose: sit+reach-table }
+    - { who: M, at: [-0.65, 0, -0.8], yaw: 90, pose: sit+desk }
+  fx: { whiteout: [0.55, 1] }
+
+06A:
+  set: bedroom
+  variant: her
+  time: night
+  cam: { pos: [2.3, 1.2, 0.5], to: [2.85, 1.55, 2.75], look: [0.4, 0.75, -0.3] }
+  figs: [{ who: F, at: [0.95, 0, 0.05], yaw: 90, poses: [[0, sit+head-down], [0.5, sit+look-back]] }]
+  fx: { fill: 1.5 }
+06B:
+  set: bedroom
+  variant: his
+  time: night
+  cam: { pos: [0.1, 2.5, 1.7], to: [0.1, 2.85, 2.35], look: [0, 0.6, -0.35] }
+  figs:
+    - { who: M, at: [-0.4, 0.74, -0.25], yaw: 0, pose: lie }
+    - { who: W, at: [0.42, 0.78, -0.25], yaw: 0, pose: lie-side }
+
+07A:
+  set: his_room
+  time: interior
+  fx: { power: false }
+  note: power cut, the desk lamp is dark; only the pahana burns
+  cam: { pos: [-0.74, 0.97, -1.4], look: [-0.35, 0.96, -1.6], lookTo: [-0.35, 0.84, -1.6] }
+  figs: [{ who: M, at: [0, 0, -0.85], yaw: 180, pose: sit+write }]
+07B:
+  set: his_room
+  time: interior
+  fx: { power: false }
+  cam: { pos: [0.3, 1.0, -1.88], look: [0.05, 0.77, -1.45] }
+  figs: [{ who: M, at: [0, 0, -0.85], yaw: 180, pose: sit+write+head-down }]
+07C:
+  set: his_room
+  time: interior
+  fx: { power: false }
+  cam: { pos: [0.32, 1.24, -1.9], look: [0, 1.18, -0.85] }
+  figs: [{ who: M, at: [0, 0, -0.85], yaw: 180, poses: [[0, sit+write], [0.35, sit+hand-mouth+head-down]] }]
+07D:
+  set: his_room
+  time: interior
+  fx: { power: false }
+  cam: { pos: [-0.85, 1.15, -1.25], look: [0, 1.02, -0.95] }
+  figs: [{ who: M, at: [0, 0, -0.85], yaw: 180, poses: [[0, sit+hold], [0.55, sit+hand-chest]] }]
+  props: [{ type: letter, attach: M.handR }]
+07E:
+  set: his_room
+  time: interior
+  cam: { pos: [-0.74, 0.94, -1.4], look: [-0.35, 0.94, -1.6] }
+  figs: [{ who: M, at: [0, 0, -0.85], yaw: 180, pose: sit+desk }]
+  fx: { blur: [0, 14], power: false }
+
+08A:
+  set: courtyard
+  time: evening
+  cam: { pos: [2.7, 1.52, -1.9], look: [5, 1.45, -3.5] }
+  figs:
+    - { who: F, at: [5, 0, -3.5], yaw: -20, pose: stand+hold }
+    - { who: H, at: [5.65, 0, -3.75], yaw: -10, pose: stand }
+  fx: { fill: 3, blur: [8, 0] }
+08B:
+  set: courtyard
+  time: evening
+  cam: { pos: [-10.2, 2.0, 8.6], to: [-9.2, 2.0, 8.4], look: [-5.4, 1.35, 3.6] }
+  figs:
+    - { who: M, at: [-6, 0, 4], yaw: 124, pose: stand+glass }
+    - { who: W, at: [-6.75, 0, 3.55], yaw: 60, poses: [[0, stand], [0.3, reach-low], [0.75, reach-low], [0.95, stand]] }
+  props: [{ type: glass, attach: M.handR }]
+  fx: { fill: 2 }
+  note: wife stays out of frame in the AI pass except hand and shoulder
+08C:
+  set: courtyard
+  time: evening
+  cam: { pos: [-6.32, 1.72, 4.62], to: [-5.9, 1.7, 4.36], look: [5, 1.48, -3.5] }
+  figs:
+    - { who: M, at: [-6, 0, 4], yaw: 124, poses: [[0, stand+glass], [0.45, stand+glass], [0.75, stand+glass+pocket]] }
+    - { who: F, at: [5, 0, -3.5], yaws: [[0, -20], [0.4, -56]], poses: [[0, stand+head-down], [0.45, stand+head-up]] }
+    - { who: H, at: [5.65, 0, -3.75], yaw: -10, pose: stand }
+  props: [{ type: glass, attach: M.handR }]
+  fx: { fill: 2 }
+08D:
+  set: courtyard
+  time: evening
+  cam: { pos: [3.55, 1.5, -2.55], look: [5, 1.45, -3.5] }
+  figs:
+    - { who: F, at: [5, 0, -3.5], yaws: [[0, -56], [0.45, -56], [0.8, -140]], poses: [[0, stand], [0.55, stand+head-down]] }
+    - { who: H, at: [5.65, 0, -3.75], yaw: -72, poses: [[0, stand], [0.3, reach]] }
+  fx: { fill: 3 }
+08D2:
+  set: courtyard
+  time: evening
+  cam: { pos: [-3.95, 1.5, 2.35], look: [-6, 1.38, 4] }
+  figs: [{ who: M, at: [-6, 0, 4], yaw: 124, poses: [[0, stand+glass+pocket], [0.3, stand+glass+pocket], [0.75, stand+glass]] }]
+  props: [{ type: glass, attach: M.handR }]
+  fx: { fill: [[0, 1.6], [1, 0.5]] }
+  note: the lantern swinging away from him is for the AI pass; here the fill dims
+08E:
+  set: courtyard
+  time: evening
+  cam: { pos: [4.15, 1.5, -4.5], look: [5, 1.42, -3.5] }
+  figs:
+    - { who: F, at: [5, 0, -3.5], yaw: -140, pose: stand+head-down }
+    - { who: H, at: [5.65, 0, -3.75], yaw: -72, pose: stand }
+  fx: { fill: 3 }
+
+09A:
+  set: street
+  time: drizzle
+  cam: { pos: [-1.2, 1.5, -8.5], look: [0, 1.3, 0] }
+  figs: [{ who: M, at: [0, 0, 1.2], to: [0, 0, -3.5], move: [0, 1], yaw: 180, pose: stand+head-down+pocket }]
+  fx: { rain: 0.8 }
+09B:
+  set: street
+  time: drizzle
+  cam: { pos: [0.2, 1.7, -6.5], to: [0.17, 1.7, -6.15], look: [0, 1.66, -4], shake: 0.003 }
+  figs: [{ who: M, at: [0, 0, -4], yaw: 180, poses: [[0, stand+head-down], [0.45, stand+head-up]] }]
+  fx: { fill: 2, rain: 1 }
+
+10A:
+  set: coast
+  time: predawn
+  cam: { pos: [31, 25.6, 3.6], to: [31.6, 27.6, 4.6], look: [22, 23.5, 0] }
+  figs: [{ who: M, at: [27.5, 25, 2], yaw: -90, pose: stand+hold }]
+  props: [{ type: letter, attach: M.handR }]
+  fx: { fill: 2 }
+10B:
+  set: coast
+  time: predawn
+  cam: { pos: [-8.5, 1.3, 8], to: [-4.5, 1.3, 8], look: [-6.2, 1.0, 1.5], lookTo: [-2.6, 1.0, 1.5], ease: linear }
+  figs: [{ who: F, at: [-6.5, 0, 1.5], to: [-2.5, 0, 1.5], move: [0, 1], yaw: 90, pose: arms-folded }]
+10C:
+  set: coast
+  time: dawn
+  cam: { pos: [4, 12, 34], to: [2, 22, 42], look: [8, 4, 0], lookTo: [12, 9, -2] }
+  figs:
+    - { who: M, at: [27.5, 25, 2], yaw: -90, pose: stand+hold, scale: 3 }
+    - { who: F, at: [-2.5, 0, 1.5], to: [-1.8, 0, 1.5], move: [0, 1], yaw: 90, pose: arms-folded, scale: 3 }
+10D:
+  set: coast
+  time: dawn
+  cam: { pos: [28.4, 27.4, 1.6], look: [24.55, 24.2, 1.6], lens: 40 }
+  figs:
+    - { who: M, at: [27.5, 25, 2], yaw: -90, poses: [[0, stand+hold+head-down], [0.25, stand+hold+head-down], [0.45, stand+reach+head-down], [1, stand+reach+head-down]] }
+    - { who: F, at: [-2.5, 0, 1.5], yaw: 90, pose: arms-folded, scale: 2 }
+  props: [{ type: letter, at: [26.85, 26.22, 2.0], to: [22.5, 23.2, 1.2], move: [0.5, 1], rot: [20, 0, 0], spin: 3 }]
+  note: lens 40 (not 50) so his hand and her figure both fit; her figure drawn 2x so it reads
+10E:
+  set: coast
+  time: dawn
+  cam: { pos: [-6.5, 1.6, 6.2], look: [-1.25, 9.5, 0.45], lookTo: [-1.6, 0.5, 0.75], ease: linear }
+  figs: [{ who: F, at: [-2.5, 0, 1.5], yaw: 90, poses: [[0, arms-folded], [0.5, arms-folded], [0.75, shade-eyes+head-up]] }]
+  props: [{ type: letter, at: [-1.2, 10, 0.4], to: [-1.6, 0.12, 0.7], move: [0, 0.9], spin: 4, scale: 2.5 }]
+"10E2":
+  set: coast
+  time: dawn
+  cam: { pos: [-2.3, 1.5, 1.6], look: [25.5, 25.6, 2.0], lens: 50, shake: 0.004 }
+  note: her POV, the cliff edge is empty
+10F:
+  set: coast
+  time: dawn
+  cam: { pos: [-1.25, 1.55, 2.4], look: [-2.5, 1.5, 1.5] }
+  figs: [{ who: F, at: [-2.5, 0, 1.5], yaw: 90, poses: [[0, stand], [0.3, reach-low], [0.55, reach-low], [0.75, stand]] }]
+  props: [{ type: letter, at: [-1.6, 0.06, 0.7], to: [-1.6, -0.05, -1.6], move: [0.15, 1], scale: 1.5 }]
+  fx: { fill: 1.5 }
+
+11A:
+  set: coast
+  time: sunrise
+  cam: { pos: [0.5, 1.5, 4.0], look: [-8, 1.0, 1.5] }
+  figs: [{ who: F, at: [-3, 0, 1.6], to: [-15, 0, 1.9], move: [0, 1], yaw: -90, pose: stand }]
+11B:
+  set: coast
+  time: sunrise
+  cam: { pos: [14, 27, 13], look: [29, 25.6, 3] }
+  figs: [{ who: M, at: [30, 25, 2.4], to: [37, 25, 7], move: [0.3, 1], yaws: [[0, 90], [1, 55]], pose: stand+head-down }]
+  note: he is already back from the edge (she saw it empty in 10E2) and never looks back
+11C:
+  set: coast
+  time: sunrise
+  cam: { pos: [8.5, 5.2, 7.5], look: [2.6, 0, 3] }
+  fx: { footprints: [0.35, 0.9] }
+11D:
+  set: coast
+  time: sunrise
+  cam: { pos: [0, 1.6, 7], look: [0, 0, 0], lookTo: [0, 3, -80] }
+11E:
+  set: none
+  time: black
+  cam: { pos: [0, 1, 5], look: [0, 1, 0] }
+  fx: { title: true }

@@ -1,0 +1,19 @@
+# Stage 2b — shots that get Blender hero reference frames (first + last frame each).
+# Chosen where the AI generator most needs a strong composition/light reference:
+# the story's turning points, faces in difficult light, and the AI-risky inserts.
+# Add or remove ids freely, then run: node tools/02b_blender.mjs
+hero:
+  - { id: 02A2, why: "writes a line in his song notebook, ring hand stops the pencil — promo hook, hands insert" }
+  - { id: 03D, why: "her face in moonlight, the chorus close-up" }
+  - { id: 04C, why: "the pass on the tea path — two figures, fog depth" }
+  - { id: 04E, why: "the late look-back, fog swallowing him" }
+  - { id: 05B, why: "the fantasy look: gold, halation, 16:9" }
+  - { id: 07A, why: "her in the doorway, his oil lamp the only light on the headland" }
+  - { id: 07B, why: "single-flame chiaroscuro on his face" }
+  - { id: 08C, why: "eyes lock across the lantern courtyard — the break setup" }
+  - { id: 08D, why: "her mother's hand — the break" }
+  - { id: 09A, why: "his face up into the rain, streetlamp backlight" }
+  - { id: 10C, why: "the aerial: both of them apart in one frame" }
+  - { id: 10D, why: "he plays at dawn, her far below" }
+  - { id: 10F, why: "she hears the song and turns away — the emotional end" }
+  - { id: 11C, why: "the final image: footprints erased" }

@@ -1,0 +1,10 @@
+import puppeteer from 'puppeteer-core';
+const browser = await puppeteer.launch({executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',headless:true,args:['--use-angle=metal','--enable-gpu','--ignore-gpu-blocklist']});
+const page = await browser.newPage(); page.on('pageerror',e=>console.error('pe',e.message));
+await page.setViewport({width:1920,height:1080});
+await page.goto('http://localhost:5190/?record=1&clean=1',{waitUntil:'networkidle0'});
+await page.waitForFunction('window.previzReady===true');
+const code = process.argv[2];
+const r = await page.evaluate(new Function('return (async()=>{ const P=window.previz; const sh=P.shots.find(s=>s.id==="'+process.argv[3]+'"); await P.renderAt(sh.t0+(sh.t1-sh.t0)*0.5);'+code+'})()'));
+console.log(JSON.stringify(r,null,1));
+await browser.close();

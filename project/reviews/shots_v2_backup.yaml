@@ -1,0 +1,1072 @@
+# Storyboard v2 — single source of truth for every stage.
+# Times in seconds or mm:ss.s. Shots must be contiguous from 0 to the end of the song.
+# fig: [who, x (0-1 centre), h (figure height / frame height; >1 = close-up), pose]
+#   who: M male, F female, H husband (faceless), W wife (faceless)
+#   pose: stand, walk, sit, lie, look-back, head-down, head-up, hand
+# viral: good moment for 9:16 promo (centre composition)
+# status: storyboard -> previz -> pack -> generated -> final
+
+version: 2
+shots:
+
+# ── INTRO 0:00–0:26 · guitar & flute ─────────────────────────────────────────
+- id: 01A
+  scene: 1
+  section: intro
+  start: "0:00"
+  end: "0:05"
+  title: Black water
+  fn: establish
+  frame: macro
+  lens: 100
+  move: static, 60fps slow motion
+  why: no camera move; the water moves
+  location: coast
+  action: a dark swell hits a black boulder and the spray hangs in the air, then falls
+  pressure: cold blue-hour spray, wet black rock
+  micro: a thin thread of foam drains back around the boulder after the impact
+  motif: water (first appearance)
+  light: blue hour, near darkness, faint amber on the spray droplets
+  sound: first guitar notes under the deep thud of the wave
+  end_frame: spray droplets frozen in the air against black rock
+  risk: low
+  fig: []
+
+- id: 01B
+  scene: 1
+  section: intro
+  start: "0:05"
+  end: "0:11"
+  title: The coast
+  fn: establish
+  frame: extreme wide aerial
+  lens: 24
+  move: slow drone push-in with a 5° down-tilt toward the shoreline
+  why: the camera approaches the place where everything happens
+  location: coast
+  action: swells roll toward a curved cove of black boulders; palms sway on the headland
+  pressure: low coastal mist drifting over the water
+  micro: one palm frond whips across the line of the lit window
+  motif: water; a single amber window on the headland, tiny in frame
+  light: deep indigo sky, thin amber line on the horizon
+  sound: flute enters
+  end_frame: the cove fills the frame, the lit window small on the headland at upper right
+  risk: low
+  fig: []
+
+- id: 01C
+  scene: 1
+  section: intro
+  start: "0:11"
+  end: "0:17"
+  title: A figure on the sand
+  fn: establish
+  frame: wide, low near the sand
+  lens: 35
+  move: static
+  why: the space is still; only the wind and her saree move
+  location: coast
+  action: far down the wet beach a woman stands still at the waterline; the end of her saree lifts in the wind
+  pressure: wind flattening the shallow foam, wet sand reflecting the sky
+  micro: she doesn't move while everything around her does
+  motif: water at her feet
+  light: blue hour silhouette, no face visible
+  sound: waves, flute phrase
+  end_frame: tiny silhouette, the saree end streaming sideways
+  risk: low (silhouette, identity not needed)
+  fig: [[F, 0.72, 0.18, stand]]
+
+- id: 01D
+  scene: 1
+  section: intro
+  start: "0:17"
+  end: "0:22"
+  title: The lit window
+  fn: establish
+  frame: wide exterior
+  lens: 50
+  move: static, rain begins to fall through frame
+  why: the rain arriving is the change
+  location: his_house
+  action: an old walauwa house on the headland, one window lit warm amber; the first raindrops streak past
+  pressure: rain starting, wind in the palms beside the house
+  micro: a shadow crosses the amber window, then stops
+  motif: amber = longing; rain = water
+  light: cool blue night, single warm window
+  sound: rain rising under the guitar
+  end_frame: the amber window centred, rain streaks in front
+  risk: low
+  fig: []
+
+- id: 01E
+  scene: 1
+  section: intro
+  start: "0:22"
+  end: "0:26"
+  title: Through the glass
+  fn: pressure
+  frame: medium, outside the window
+  lens: 50
+  move: slow push-in toward the glass
+  why: we move toward the person behind the light
+  location: his_house
+  action: rain runs down the windowpane; behind it a blurred man sits at a desk, still
+  pressure: raindrops sliding down the cold glass
+  micro: his silhouette exhales, shoulders drop
+  motif: rain on his glass (recurring)
+  light: amber lamp inside, blue outside
+  sound: rain on glass; the guitar resolves into the first vocal
+  end_frame: the glass fills the frame, his shape soft behind the drops
+  risk: low
+  fig: [[M, 0.5, 0.55, sit]]
+
+# ── HOOK 0:26–0:39 ───────────────────────────────────────────────────────────
+- id: 02A1
+  scene: 2
+  section: hook
+  start: "0:26"
+  end: "0:30"
+  title: He can't send it
+  fn: pressure
+  frame: medium close-up
+  lens: 50
+  move: slow dolly push-in
+  why: the push lands as he finally exhales
+  location: his_house
+  action: he stares through the rain-streaked window toward the sea, then slowly exhales
+  pressure: tungsten desk lamp warming his right cheek, cold moonlight on the left
+  micro: jaw tight, then a long exhale through the nose, eyes drop a fraction
+  motif: rain on glass, his reflection over the dark sea
+  light: warm/cool split face
+  sound: male vocal begins
+  end_frame: half his face amber, half blue, eyes lowered
+  risk: low
+  viral: true
+  fig: [[M, 0.4, 1.3, sit]]
+
+- id: 02A2
+  scene: 2
+  section: hook
+  start: "0:30"
+  end: "0:34"
+  title: Letter and ring
+  fn: detail
+  frame: insert
+  lens: 85
+  move: static
+  why: the hands are the action
+  location: his_house
+  action: on the teak desk his hand rests on a folded, unsent letter; his thumb turns the gold wedding band on his own finger
+  pressure: lamp light pooling on dark teak
+  micro: thumb turns the ring once; fingers press the folded letter flat
+  motif: the letter (object); the ring (obstacle)
+  light: amber pool, black surroundings
+  sound: vocal line ends, a single guitar note
+  end_frame: ring and folded letter in the same pool of light
+  risk: medium (hands); keep both hands simple, letter folded, no text
+  fig: [[M, 0.5, 1.2, hand]]
+
+- id: 02B1
+  scene: 2
+  section: hook
+  start: "0:34"
+  end: "0:37"
+  title: The polite smile
+  fn: power
+  frame: close-up
+  lens: 85
+  move: static handheld breath
+  why: the hand entering is the event; the camera holds
+  location: her_house
+  action: she stands in a warm doorway smiling at guests; a man's hand enters frame and lightly takes her forearm
+  pressure: guests passing in warm bokeh behind her
+  micro: the smile holds a beat too long; her forearm stiffens under his hand
+  motif: doorway frame (frames within frames)
+  light: golden hallway backlight, cool fill on her face
+  sound: female vocal begins
+  end_frame: her smile and the stranger's hand on her arm in one frame
+  risk: medium (two hands); husband stays out of frame except the hand
+  fig: [[F, 0.45, 1.2, stand], [H, 0.15, 1.0, hand]]
+
+- id: 02B2
+  scene: 2
+  section: hook
+  start: "0:37"
+  end: "0:39"
+  title: Smile fades
+  fn: reaction
+  frame: tight close-up
+  lens: 85
+  move: micro pan right as she looks down
+  why: the camera follows her gaze dropping
+  location: her_house
+  action: when the hand leaves, her smile falls away and she lowers her eyes
+  pressure: warm light on her cheek, the doorway's dark edge cutting the frame
+  micro: corners of the mouth drop, a slow swallow, gaze falls
+  motif: gold stud earring catching light
+  light: golden backlight, shadowed eyes
+  sound: the last word රවටනා held
+  end_frame: eyes down, mouth soft, half her face in shadow
+  risk: low
+  viral: true
+  fig: [[F, 0.5, 1.4, head-down]]
+
+# ── CHORUS 1 0:39–0:59 ───────────────────────────────────────────────────────
+- id: 03A
+  scene: 3
+  section: chorus1
+  start: "0:39"
+  end: "0:45"
+  title: Ocean of thoughts
+  fn: shift
+  frame: medium, through the glass
+  lens: 50
+  move: slow rack focus from his reflection to the sea beyond
+  why: his thoughts go out to the sea, so the focus does too
+  location: his_house
+  action: his reflection floats on the dark window over the moonlit sea; he does not move
+  pressure: rain streaks across his reflected face
+  micro: a slow blink, he leans his forehead closer to the glass
+  motif: reflection over water; rain on his glass
+  light: moonlight on the sea, faint amber from the lamp behind him
+  sound: chorus line 1 (male)
+  end_frame: the sea sharp, his reflection a ghost over it
+  risk: low
+  fig: [[M, 0.35, 0.9, stand]]
+
+- id: 03B
+  scene: 3
+  section: chorus1
+  start: "0:45"
+  end: "0:50"
+  title: She at the waterline
+  fn: establish
+  frame: wide profile, low near the sand
+  lens: 35
+  move: Steadicam begins a slow orbit from her profile
+  why: the orbit brings us toward her face as the chorus repeats
+  location: coast
+  action: barefoot at the water's edge she gazes at the dark horizon, saree end clutched against the wind
+  pressure: wind off the sea, moonlight on wet sand
+  micro: knuckles tighten on the saree end
+  motif: sea at her feet
+  light: silver moon rim on her hair and saree edges, deep navy shadows
+  sound: chorus line 1 repeat (male)
+  end_frame: three-quarter profile, saree streaming behind her
+  risk: low (medium distance)
+  fig: [[F, 0.4, 0.5, stand]]
+
+- id: 03C
+  scene: 3
+  section: chorus1
+  start: "0:50"
+  end: "0:54.5"
+  title: The waves sob
+  fn: detail
+  frame: insert at ankle height
+  lens: 35
+  move: static, 60fps
+  why: the water does the moving
+  location: coast
+  action: white foam washes over her bare feet and pulls back; she does not step away
+  pressure: foam hissing over wet sand, cold water
+  micro: her toes press into the sand as the water pulls
+  motif: water reaching her
+  light: moonlight glinting on the foam
+  sound: female vocal "රළ පෙළ ඉකි ගසනා", wave hiss
+  end_frame: the foam retreating, her feet still planted, the hem dark with water
+  risk: low
+  fig: [[F, 0.5, 0.6, stand]]
+
+- id: 03D
+  scene: 3
+  section: chorus1
+  start: "0:54.5"
+  end: "0:59.5"
+  title: Sleepless night
+  fn: reaction
+  frame: close-up, three-quarter front
+  lens: 85
+  move: the orbit completes to three-quarter front and settles
+  why: the orbit ends on her face, with no more distance between us
+  location: coast
+  action: wind pulls loose strands across her face; she doesn't brush them away
+  pressure: hair whipping in sea wind
+  micro: lips part, she breathes in once and holds it
+  motif: horizon behind her, same sea as his window
+  light: moon rim on her cheek, navy shadow side
+  sound: female vocal "රැය නොනිදා ගෙවුනා"
+  end_frame: her eyes on the horizon, hair across her cheek
+  risk: low
+  viral: true
+  fig: [[F, 0.55, 1.3, stand]]
+
+# ── INTERLUDE 1 0:59–1:24 · flute & guitar ───────────────────────────────────
+- id: 04A
+  scene: 4
+  section: interlude1
+  start: "0:59.5"
+  end: "1:05"
+  title: He walks into the fog
+  fn: establish
+  frame: wide
+  lens: 50
+  move: static
+  why: he walks into a still frame
+  location: tea_path
+  action: in thick morning fog he walks screen left to right along a narrow estate footpath between waist-high tea bushes
+  pressure: fog so thick the far bushes dissolve
+  micro: hands in pockets, eyes on the muddy path
+  motif: mist (water)
+  light: soft diffused morning, cool green
+  sound: flute melody
+  end_frame: he is half the frame height, path curving behind him
+  risk: low
+  fig: [[M, 0.5, 0.35, walk]]
+
+- id: 04B
+  scene: 4
+  section: interlude1
+  start: "1:05"
+  end: "1:10"
+  title: She walks the other way
+  fn: establish
+  frame: wide
+  lens: 50
+  move: static
+  why: mirror of 04A; same frame, opposite direction
+  location: tea_path
+  action: she walks the same footpath screen right to left, the other way, saree end over her head against the damp
+  pressure: wet tea leaves brushing her saree
+  micro: she lifts the saree hem off the mud
+  motif: mist
+  light: soft morning, muted gold breaking through
+  sound: flute melody continues
+  end_frame: she is half the frame height, fog behind
+  risk: low
+  fig: [[F, 0.5, 0.35, walk]]
+
+- id: 04C
+  scene: 4
+  section: interlude1
+  start: "1:10"
+  end: "1:15"
+  title: The pass
+  fn: power
+  frame: medium two-shot
+  lens: 50
+  move: lateral dolly left to right, alongside him
+  why: the camera travels with him through the moment they pass
+  location: tea_path
+  action: he moves left to right, she right to left; they pass on the narrow path without speaking; his shoulder nearly brushes hers; neither looks
+  pressure: the path is too narrow; one of them must turn sideways
+  micro: his hand flexes open then closes at his side; her chin lifts slightly
+  motif: near-miss (they never touch in reality)
+  light: diffused fog light
+  sound: flute holds a long note
+  end_frame: their backs to each other, a gap of fog between them
+  risk: medium (two people interacting); keep a 30 cm gap, no contact
+  viral: true
+  fig: [[M, 0.42, 0.65, walk], [F, 0.6, 0.62, walk]]
+
+- id: 04D
+  scene: 4
+  section: interlude1
+  start: "1:15"
+  end: "1:19"
+  title: He looks back
+  fn: shift
+  frame: medium close-up
+  lens: 85
+  move: static, 48fps slow motion
+  why: the turn is the event
+  location: tea_path
+  action: he stops and slowly looks back over his right shoulder, toward frame left where she went
+  pressure: fog drifting between him and the path behind
+  micro: stops mid-step, head turns, eyes search
+  motif: mist between them
+  light: soft grey-green
+  sound: guitar enters under the flute
+  end_frame: his face in profile looking back into the fog
+  risk: low (single)
+  viral: true
+  fig: [[M, 0.45, 1.1, look-back]]
+
+- id: 04E
+  scene: 4
+  section: interlude1
+  start: "1:19"
+  end: "1:24"
+  title: She looks back too late
+  fn: aftermath
+  frame: medium, then the path
+  lens: 85
+  move: static, 48fps slow motion
+  why: her turn comes after his; the fog has already closed
+  location: tea_path
+  action: further along she slows and half turns over her left shoulder toward frame right; behind her the fog has already swallowed him
+  pressure: the empty fog where he was
+  micro: a half turn, shoulders rise, she stops herself
+  motif: mist erasing him
+  light: soft gold breaking through the fog
+  sound: phrase resolves into verse 1
+  end_frame: her profile turned back, empty fog behind
+  risk: low (single)
+  viral: true
+  fig: [[F, 0.55, 1.0, look-back]]
+
+# ── VERSE 1 FANTASY 1:24–1:43 · frame opens to 16:9 ─────────────────────────
+- id: 05A
+  scene: 5
+  section: fantasy
+  aspect: "16:9"
+  start: "1:24"
+  end: "1:29"
+  title: The life they never had
+  fn: shift
+  frame: insert
+  lens: 40
+  move: gentle handheld sway
+  why: the handheld warmth is new; it tells us this world is different
+  location: veranda
+  action: her hand sets a ceramic cup of tea down on a wooden table; steam rises; no wedding ring on her finger (the real one is gone in this world)
+  pressure: golden morning sun and rising steam
+  micro: her fingers slide the cup across the wood toward someone
+  motif: steam (water, warm this time)
+  light: warm golden hour, halation, soft flare
+  sound: female vocal "මා හමුවූවා නම් බිරිඳක් වී..."
+  end_frame: cup centred, steam lit gold
+  risk: low (no pouring)
+  fig: [[F, 0.4, 1.2, hand]]
+
+- id: 05B
+  scene: 5
+  section: fantasy
+  aspect: "16:9"
+  start: "1:29"
+  end: "1:34"
+  title: She laughs
+  fn: shift
+  frame: medium two-shot
+  lens: 40
+  move: slow push-in
+  why: we lean into the happiness
+  location: veranda
+  action: seated together on the veranda, she laughs at something he said, pushing the cup closer to him; misty valley behind
+  pressure: sunlit mist in the valley, dust motes in the sun
+  micro: she covers her laugh with her fingers, eyes creased
+  motif: the ivory saree (only in the fantasy)
+  light: warm gold, lens flare at the frame edge
+  sound: female line continues
+  end_frame: her laughing, him blurred in the foreground
+  risk: medium (two people at a table)
+  fig: [[M, 0.3, 0.8, sit], [F, 0.65, 0.75, sit]]
+
+- id: 05C
+  scene: 5
+  section: fantasy
+  aspect: "16:9"
+  start: "1:34"
+  end: "1:39"
+  title: His unguarded smile
+  fn: reaction
+  frame: close-up
+  lens: 40
+  move: gentle handheld
+  why: the camera rests on him as he relaxes
+  location: veranda
+  action: he watches her and smiles, all the tension gone from his face
+  pressure: warm sun on his face, steam between them
+  micro: shoulders drop, eyes soften, a slow smile
+  motif: the silver watch on his wrist, resting on the table
+  light: warm gold, soft flare
+  sound: male vocal "මිහිරි මෙවන් මතක පෙළක්..."
+  end_frame: his smile in golden light
+  risk: low
+  fig: [[M, 0.5, 1.3, sit]]
+
+- id: 05D
+  scene: 5
+  section: fantasy
+  aspect: "16:9"
+  start: "1:39"
+  end: "1:43"
+  title: The only touch
+  fn: impact
+  frame: insert
+  lens: 50
+  move: static; the light flares to white at the end
+  why: the flare ends the dream
+  location: veranda
+  action: her hand rests on his wrist over the silver watch; they stay like that; sunlight floods the lens
+  pressure: sunlight swelling until it washes out the frame
+  micro: her thumb moves once across the back of his hand
+  motif: the watch (time they don't have)
+  light: gold blowing out to white
+  sound: line ends; silence for a breath
+  end_frame: white flare
+  risk: medium (two hands); keep it simple, one hand on one wrist
+  viral: true
+  fig: [[F, 0.45, 1.2, hand], [M, 0.6, 1.2, hand]]
+
+# ── VERSE 1 REALITY 1:43–1:52 · back to 2.39 ────────────────────────────────
+- id: 06A
+  scene: 6
+  section: verse1_end
+  start: "1:43"
+  end: "1:48"
+  title: Lonely bed
+  fn: aftermath
+  frame: wide-medium
+  lens: 28
+  move: slow backward dolly-out
+  why: the room grows around her; the empty side grows with it
+  location: bedroom_f
+  action: she sits on the edge of a neatly made four-poster bed, hands folded, looking at the untouched pillow beside her
+  pressure: sheer curtains breathing in the night breeze; the empty half of the bed
+  micro: thumb rubbing her wedding band
+  motif: bed posts and window slats framing her (frames within frames)
+  light: cold desaturated moonlight through tall slatted windows
+  sound: female vocal "මා අද තනි යහනේ"
+  end_frame: a small figure on the edge of a large bed, the empty side lit by moonlight
+  risk: low
+  viral: true
+  fig: [[F, 0.35, 0.45, sit]]
+
+- id: 06B
+  scene: 6
+  section: verse1_end
+  start: "1:48"
+  end: "1:52"
+  title: Another's embrace
+  fn: pressure
+  frame: medium, from above
+  lens: 35
+  move: slow backward dolly-out, matching 06A
+  why: mirror of 06A; same move, same light
+  location: bedroom_m
+  action: he lies awake on his back beside his sleeping wife; she faces away; he stares at the ceiling
+  pressure: same cold moonlight; her slow breathing
+  micro: eyes open, unblinking; jaw clenched
+  motif: the mirror of her empty bed
+  light: cold moonlight through slats striping the sheets
+  sound: male vocal "මා හද අන් තුරුලේ"
+  end_frame: him awake, her back to him, a stripe of moonlight between them
+  risk: medium (wife must stay faceless, back to camera); high rear three-quarter angle, hair and pillow hide her face, no reflections
+  fig: [[M, 0.4, 0.5, lie], [W, 0.62, 0.45, lie]]
+
+# ── INTERLUDE 2 1:52–2:17 · guitar & strings ────────────────────────────────
+- id: 07A
+  scene: 7
+  section: interlude2
+  start: "1:52"
+  end: "1:57"
+  title: Pahana flame
+  fn: detail
+  frame: macro
+  lens: 100
+  move: slow tilt down from the flame
+  why: we drop from the flame to what it lights
+  location: his_study
+  action: a brass pahana oil lamp burns low on a dark teak desk
+  pressure: a draft bending the flame
+  micro: the wick trembles and recovers
+  motif: amber (longing)
+  light: chiaroscuro, a single flame, pitch black around it
+  sound: strings enter
+  end_frame: flame at the top of frame, teak grain glowing below
+  risk: low
+  fig: []
+
+- id: 07B
+  scene: 7
+  section: interlude2
+  start: "1:57"
+  end: "2:02"
+  title: One last line
+  fn: detail
+  frame: macro insert
+  lens: 100
+  move: rack focus from the pen nib to the flame behind
+  why: the words go out of focus; we never read them
+  location: his_study
+  action: he unfolds the same letter from 02A2 and adds one last line at the bottom; the handwriting is out of focus
+  pressure: flame light shivering on wet ink
+  micro: the pen hesitates over the page, then writes
+  motif: the letter being made
+  light: warm flame, deep shadow
+  sound: guitar phrase, faint scratch of the nib
+  end_frame: blurred lines of ink, sharp flame behind
+  risk: medium (text); keep the handwriting out of focus
+  fig: []
+
+- id: 07C
+  scene: 7
+  section: interlude2
+  start: "2:02"
+  end: "2:08"
+  title: He stops
+  fn: shift
+  frame: medium close-up
+  lens: 50
+  move: static
+  why: nothing moves except him
+  location: his_study
+  action: he stops after the last line, sets the pen down and presses his palm against his mouth
+  pressure: the lamp flickering on his face, books fading into dark behind
+  micro: palm over mouth, eyes closed, a slow breath out through the fingers
+  motif: amber flame on one side of his face
+  light: single flame, chiaroscuro
+  sound: strings swell
+  end_frame: eyes closed, hand over his mouth
+  risk: low
+  fig: [[M, 0.45, 1.1, sit]]
+
+- id: 07D
+  scene: 7
+  section: interlude2
+  start: "2:08"
+  end: "2:13"
+  title: Folded away
+  fn: detail
+  frame: insert
+  lens: 85
+  move: static
+  why: hands do the action
+  location: his_study
+  action: he folds the letter again along its old creases and slides it into his shirt pocket; his wedding band catches the flame
+  pressure: flame light glinting on the ring
+  micro: careful fold, a press of the palm over the pocket
+  motif: letter + ring together again
+  light: amber flame
+  sound: guitar phrase
+  end_frame: palm resting flat over the pocket
+  risk: medium (hands folding paper); keep simple, close and slow
+  fig: [[M, 0.5, 1.2, hand]]
+
+- id: 07E
+  scene: 7
+  section: interlude2
+  start: "2:13"
+  end: "2:17"
+  title: Flame to lanterns
+  fn: transition
+  frame: macro
+  lens: 100
+  move: static, focus slowly softens
+  why: the defocus turns the flame into a bokeh circle, then matches to lanterns
+  location: his_study
+  action: the flame bends in a draft and gutters; the blur becomes a circle of light
+  pressure: the draft, the oil running low
+  micro: the flame narrows, leans, steadies for a moment, then softens
+  motif: amber circle → courtyard lantern bokeh (match cut)
+  light: amber circle on black
+  sound: strings resolve into verse 2
+  end_frame: one soft amber bokeh circle on black
+  risk: low
+  fig: []
+
+# ── VERSE 2 2:17–2:37 · courtyard ────────────────────────────────────────────
+- id: 08A
+  scene: 8
+  section: verse2
+  start: "2:17"
+  end: "2:20"
+  title: The gathering
+  fn: establish
+  frame: wide
+  lens: 35
+  move: slow drift right, from bokeh into focus
+  why: matches the 07E bokeh, then resolves into the place
+  location: courtyard
+  action: an evening family gathering under hanging lanterns; he stands at the edge with a glass he hasn't touched
+  pressure: warm lanterns, clay-tile roofs, guests moving between
+  micro: glass held at chest height, motionless
+  motif: lantern bokeh (amber)
+  light: warm lanterns, cool evening sky
+  sound: female vocal "රහසින් බැඳුනා නම්..."
+  end_frame: him at the left third, guests soft in front
+  risk: medium (crowd); 4-6 guests only, as dark silhouettes against the lanterns, deep depth separation, no readable faces
+  fig: [[M, 0.25, 0.4, stand]]
+
+- id: 08B
+  scene: 8
+  section: verse2
+  start: "2:20"
+  end: "2:28"
+  title: Her social role
+  fn: power
+  frame: medium
+  lens: 85
+  move: static
+  why: she is stuck in place; the camera stays fixed too
+  location: courtyard
+  action: across the courtyard she stands beside her husband (shoulder only) greeting guests, smiling on autopilot
+  pressure: guests crossing in front of her, briefly blocking her
+  micro: nodding, a smile that doesn't reach her eyes, fingers twisting her saree end
+  motif: frames within frames (pillars, guests)
+  light: lantern amber, cool fill
+  sound: female line continues
+  end_frame: her face between two passing guests
+  risk: medium (guests); keep them soft foreground passes
+  fig: [[F, 0.55, 0.8, stand], [H, 0.8, 0.85, stand]]
+
+- id: 08C
+  scene: 8
+  section: verse2
+  start: "2:28"
+  end: "2:33"
+  title: Eyes lock
+  fn: shift
+  frame: over-the-shoulder
+  lens: 85
+  move: slow push-in past his shoulder, rack focus onto her eyes
+  why: his look reaches her, and the focus follows it
+  location: courtyard
+  action: past his blurred shoulder, across the crowd, she looks up and their eyes lock
+  pressure: lantern bokeh and passing guests between them
+  micro: her breath catches; her lips part
+  motif: amber bokeh between them
+  light: warm circular bokeh, her face lit by a lantern
+  sound: male vocal "නුහුරු හැඟුම් සලිත සිතුම්..."
+  end_frame: her eyes sharp, his shoulder a dark blur at frame right
+  risk: low (she is a single in focus)
+  viral: true
+  fig: [[M, 0.85, 1.3, stand], [F, 0.4, 0.45, stand]]
+
+- id: 08D
+  scene: 8
+  section: verse2
+  start: "2:33"
+  end: "2:37"
+  title: The hand
+  fn: impact
+  frame: medium close-up
+  lens: 85
+  move: static; a pause, then the hand
+  why: stillness before the break
+  location: courtyard
+  action: a man's hand settles on her shoulder; she breaks the look and turns her face away; a guest crosses the frame
+  pressure: the weight of the hand; a guest wiping across the frame
+  micro: shoulder stiffens under the hand, eyes close for a beat, she turns
+  motif: the husband's hand (obstacle made visible)
+  light: lantern amber going cold as she turns into shadow
+  sound: line ends; strings drop out for a breath
+  end_frame: her profile turned away, his hand still on her shoulder
+  risk: medium (hand on shoulder); husband faceless
+  viral: true
+  fig: [[F, 0.5, 1.1, stand], [H, 0.2, 1.0, hand]]
+
+- id: 08E
+  scene: 8
+  section: verse2
+  start: "2:37"
+  end: "2:39"
+  title: She doesn't look again
+  fn: reaction
+  frame: close-up
+  lens: 85
+  move: static
+  why: she holds still; so does the camera
+  location: courtyard
+  action: turned away from him, she keeps her eyes on the ground while a guest talks to her; the lantern light has slid off her face
+  pressure: lantern warmth behind her, her face now in cool shadow
+  micro: she swallows and nods at the guest without hearing a word
+  motif: amber left behind (light on the back of her head, not her face)
+  light: cool fill on her face, warm rim on her hair
+  sound: female vocal "නුහුරට හුරු හුළඟේ" begins
+  end_frame: her face in shadow, eyes down, warm rim light on her hair
+  risk: low
+  fig: [[F, 0.5, 1.3, head-down]]
+
+# ── VERSE 2 CLIMAX 2:39–2:45 · drizzle ───────────────────────────────────────
+- id: 09A
+  scene: 9
+  section: rain
+  start: "2:39"
+  end: "2:41"
+  title: He walks out
+  fn: aftermath
+  frame: wide
+  lens: 35
+  move: static
+  why: he leaves the frame's light behind
+  location: street
+  action: he walks out of the courtyard gate into the dark wet lane, toward us; the lanterns stay behind him
+  pressure: fine drizzle, wet road shining
+  micro: he sets the untouched glass down on the gate wall as he passes
+  motif: water (rain), amber left behind
+  light: slate blue drizzle, amber lanterns behind, streetlamp ahead
+  sound: female vocal "නුහුරට හුරු හුළඟේ"
+  end_frame: him walking toward us out of the light, lanterns glowing behind him
+  risk: low
+  fig: [[M, 0.5, 0.45, walk]]
+
+- id: 09B
+  scene: 9
+  section: rain
+  start: "2:41"
+  end: "2:45"
+  title: Hearts wept
+  fn: reaction
+  frame: tight close-up
+  lens: 85
+  move: imperceptible push-in, faint handheld tremor
+  why: the push matches his breath tightening
+  location: street
+  action: he stops in the drizzle and tilts his head up; rain runs down his face
+  pressure: fine diagonal rain sparkling against the streetlamp
+  micro: wet lashes, a held breath, throat swallows once
+  motif: rain carries the tears (no tear drop)
+  light: slate blue face, amber streetlamp orbs behind
+  sound: male vocal "එහෙමයි හිත් හැඬුවේ"
+  end_frame: face upturned into the rain, eyes closed
+  risk: low (rain instead of tears)
+  fig: [[M, 0.5, 1.4, head-up]]
+
+# ── FINAL CHORUS 2:45–3:19 · dawn ────────────────────────────────────────────
+- id: 10A
+  scene: 10
+  section: final
+  start: "2:45"
+  end: "2:53"
+  title: The cliff at dawn
+  fn: establish
+  frame: medium-wide, low angle
+  lens: 35
+  move: slow crane rise from behind him
+  why: rising reveals where he is standing, high above the sea
+  location: cliff
+  action: he stands at the cliff edge before dawn, the folded letter in his hand, wind pulling at his shirt
+  pressure: strong wind off the sea, violet sky
+  micro: the letter pinched between two fingers, his thumb running along its fold
+  motif: the letter; the sea below
+  light: pre-dawn violet-blue, the first rose at the horizon
+  sound: male vocal hook "තහනම් පෙමකට බැඳුණු..."
+  end_frame: him at the right third, the cove opening below
+  risk: low (single, back/profile)
+  fig: [[M, 0.65, 0.55, stand]]
+
+- id: 10B
+  scene: 10
+  section: final
+  start: "2:53"
+  end: "2:58"
+  title: She walks the tide line
+  fn: establish
+  frame: wide
+  lens: 50
+  move: lateral tracking with her
+  why: we travel with her along the water
+  location: coast
+  action: far below on the cove she walks slowly along the tide line, saree end in the wind
+  pressure: dawn surf sliding up the sand around her feet
+  micro: arms folded tight across her chest
+  motif: sea at her feet
+  light: violet turning rose-gold on the wet sand
+  sound: female vocal "අප අපම රවටනා..."
+  end_frame: her walking left to right, waves behind
+  risk: low
+  fig: [[F, 0.5, 0.4, walk]]
+
+- id: 10C
+  scene: 10
+  section: final
+  start: "2:58"
+  end: "3:04"
+  title: Same dawn, apart
+  fn: power
+  frame: extreme wide aerial
+  lens: 24
+  move: rising crane / drone with a slow pan right
+  why: the rise puts both of them in one frame for the first time in reality
+  location: cliff
+  action: from high above, he is a tiny figure on the headland at frame right and she is a tiny figure on the curve of beach at frame left, walking toward the foot of his cliff; the cove between them
+  pressure: surf lines tracing the curve of the cove, mist lifting off the cliff
+  micro: neither moves, but one gust lifts her saree and his shirt at the same moment
+  motif: water between them
+  light: violet sky opening to rose-gold
+  sound: male chorus "නිම් හිම් නැති දුර සිතුම් සාගරේ"
+  end_frame: two tiny figures at opposite ends of the cove
+  risk: low (tiny silhouettes, identity not needed)
+  viral: true
+  fig: [[M, 0.78, 0.08, stand], [F, 0.3, 0.06, walk]]
+
+- id: 10D
+  scene: 10
+  section: final
+  start: "3:04"
+  end: "3:09"
+  title: He lets it go
+  fn: impact
+  frame: close-up insert
+  lens: 85
+  move: static; a beat of stillness first
+  why: the pause before the release
+  location: cliff
+  action: his fingers open; the wind takes the folded letter out of his hand and over the edge
+  pressure: wind gusting up the cliff face
+  micro: fingers open slowly, then the hand stays open in the air
+  motif: the letter leaves him
+  light: rose-gold rim on his fingers
+  sound: male chorus repeat
+  end_frame: his empty open hand against the sky
+  risk: medium (paper in wind); keep it a simple folded letter
+  viral: true
+  fig: [[M, 0.55, 1.2, hand]]
+
+- id: 10E
+  scene: 10
+  section: final
+  start: "3:09"
+  end: "3:14.5"
+  title: It falls to her
+  fn: shift
+  frame: medium
+  lens: 50
+  move: tilt down following the falling letter, landing on her
+  why: the camera follows the letter down to her
+  location: coast
+  action: the letter tumbles down through the air and lands in the shallow surf a few steps from her; she looks up toward the cliff
+  pressure: incoming foam spreading around the paper
+  micro: she stops, looks up, her hand rises to shade her eyes
+  motif: the letter reaches the water
+  light: rose-gold dawn on the wet sand
+  sound: female vocal "රළ පෙළ ඉකි ගසනා"
+  end_frame: the letter in the foam, her looking up
+  risk: medium (falling paper); build from two plates, never one continuous fall — (1) letter tumbling against the sky, (2) folded letter landing in foam near her feet, then her look up
+  fig: [[F, 0.6, 0.6, head-up]]
+
+- id: 10F
+  scene: 10
+  section: final
+  start: "3:14.5"
+  end: "3:19.5"
+  title: She doesn't reach
+  fn: aftermath
+  frame: medium close-up
+  lens: 85
+  move: static
+  why: she doesn't move, so neither does the camera
+  location: coast
+  action: the foam pulls the unopened letter away under the water; she watches it go and does not reach for it
+  pressure: the pull of the retreating wave
+  micro: her hand starts to lift, then closes and falls back to her side
+  motif: water takes the letter
+  light: rose-gold on her face, first sun
+  sound: female vocal "රැය නොනිදා ගෙවුනා"
+  end_frame: her face, calm and wet-eyed, golden light
+  risk: low
+  viral: true
+  fig: [[F, 0.5, 1.2, stand]]
+
+# ── OUTRO 3:19–3:48 · guitar fade ────────────────────────────────────────────
+- id: 11A
+  scene: 11
+  section: outro
+  start: "3:19.5"
+  end: "3:25"
+  title: She walks away
+  fn: exit
+  frame: wide
+  lens: 35
+  move: static
+  why: she leaves the frame; the frame stays
+  location: coast
+  action: she walks away along the shoreline, her back to us, getting smaller
+  pressure: the low sun stretching her shadow on the wet sand
+  micro: she lets the saree end fall from her shoulder and doesn't fix it
+  motif: sea beside her
+  light: pale gold and peach
+  sound: guitar outro
+  end_frame: a small figure far down the beach
+  risk: low
+  fig: [[F, 0.55, 0.22, walk]]
+
+- id: 11B
+  scene: 11
+  section: outro
+  start: "3:25"
+  end: "3:31"
+  title: The empty cliff
+  fn: exit
+  frame: wide
+  lens: 35
+  move: static
+  why: he leaves; the frame stays on the empty place
+  location: cliff
+  action: he turns from the cliff edge and walks out of frame; the headland is empty
+  pressure: wind flattening the grass on the headland
+  micro: one last glance down before turning
+  motif: the empty spot at the edge where he let the letter go
+  light: sunrise behind the headland
+  sound: guitar
+  end_frame: empty cliff edge against the sunrise
+  risk: low
+  fig: [[M, 0.6, 0.3, walk]]
+
+- id: 11C
+  scene: 11
+  section: outro
+  start: "3:31"
+  end: "3:38"
+  title: Footprints
+  fn: aftermath
+  frame: high angle medium-wide
+  lens: 35
+  move: locked off
+  why: nothing moves except the water
+  location: coast
+  action: a single trail of her bare footprints leads to the water's edge; one gentle wave slides up and smooths them away
+  pressure: translucent foam over mirror-wet sand
+  micro: the raised sand edge of one footprint collapses just before the foam smooths it
+  motif: water erases (final image)
+  light: pastel dawn, peach and pale gold
+  sound: last guitar phrases
+  end_frame: smooth wet sand, no footprints
+  risk: medium (water physics); generate as a still with gentle wave motion
+  fig: []
+
+- id: 11D
+  scene: 11
+  section: outro
+  start: "3:38"
+  end: "3:45"
+  title: Sunrise
+  fn: exit
+  frame: wide
+  lens: 35
+  move: slow tilt up from the sand to the horizon
+  why: the camera finally lifts away from the ground
+  location: coast
+  action: the empty beach and calm sea under the rising sun
+  pressure: calm water after the night's swells
+  micro: one last low wave catches the sunrise as the tilt reaches the horizon
+  motif: the same sea as 01A, calm now
+  light: soft gold
+  sound: final chord rings
+  end_frame: horizon with the sun just above it
+  risk: low
+  fig: []
+
+- id: 11E
+  scene: 11
+  section: outro
+  start: "3:45"
+  end: "3:47.976"
+  title: Title
+  fn: exit
+  frame: black
+  lens: 0
+  move: fade to black, title
+  why: end
+  location: coast
+  action: fade to black; the title තහනම් පෙමකට බැඳුණු appears and fades
+  pressure: "-"
+  micro: "-"
+  motif: "-"
+  light: black
+  sound: chord decays to silence
+  end_frame: black
+  risk: low
+  fig: []

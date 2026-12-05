@@ -1,0 +1,12 @@
+{
+  "name": "forbidden-love-tools",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "storyboard": "node 01_storyboard.mjs"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0",
+    "puppeteer-core": "^25.19.0"
+  }
+}

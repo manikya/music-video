@@ -1,0 +1,123 @@
+# Style bible for storyboard v2. Read by every stage's tools.
+title_si: තහනම් පෙමකට බැඳුණු
+title_en: Forbidden Love
+duration: 227.976688
+fps: 24
+aspect: "2.39:1"          # reality
+aspect_fantasy: "16:9"    # Scene 5 only: the frame opens in the fantasy, closes back after
+
+# Five anchors (film-director-video skill, dramaturgy §13)
+anchors:
+  emotion: longing held back. They never touch in reality, only in the fantasy
+  motif: water between them (rain on his glass, sea at her feet, mist, drizzle, tide); frames within frames that split them apart
+  object: his unsent confession letter
+  break: 2:33 a husband's hand settles on her shoulder while their eyes are locked
+  final_image: her footprints to the water's edge, erased by one wave; sunrise; black
+
+story: >
+  Both are married to other people. He writes her a confession he never sends.
+  They pass on a misty estate path and both look back, but not at the same moment.
+  She imagines the life they could have had; reality is an empty side of the bed for her
+  and a sleeping wife beside him. At a lantern-lit gathering their eyes lock until her
+  husband's hand lands on her shoulder. At dawn he lets the letter go from the cliff; it
+  falls into the surf at her feet and she does not reach for it.
+
+characters:
+  M:
+    label: "[MALE]"
+    card_color: "#6fa8ff"
+    identity: >
+      30-year-old Sri Lankan man, warm brown skin, oval face, short neatly styled black hair,
+      light even beard stubble, dark brown deep-set eyes
+    wardrobe: charcoal linen long-sleeve button-down shirt, sleeves rolled once, dark trousers
+    props: silver round-face wristwatch on left wrist, plain gold wedding band on left ring finger
+  F:
+    label: "[FEMALE]"
+    card_color: "#ff7a8a"
+    identity: >
+      28-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair
+      loosely tied at the nape, dark expressive eyes
+    wardrobe: deep maroon handloom cotton saree, Kandyan-free plain drape, matching blouse
+    wardrobe_fantasy: ivory handloom cotton saree with a thin gold border (Scene 5 only)
+    props: small gold stud earrings, thin gold wedding band
+  H:
+    label: "[HUSBAND]"
+    card_color: "#9aa3ad"
+    identity: her husband. Never show his face. Only a shoulder, a white shirt sleeve, a hand
+  W:
+    label: "[WIFE]"
+    card_color: "#9aa3ad"
+    identity: his wife. Never show her face. Only her back, asleep, dark hair on a pillow
+
+locations:
+  coast: rocky southern Sri Lankan coast near Mirissa/Tangalle. Black boulders, palms, wet dark sand, humid haze
+  his_house: old Sri Lankan walauwa-style house on the headland. Teak window frames, clay-tile roof
+  his_study: teak desk, brass pahana oil lamp, fountain pen, bookshelf in darkness
+  her_house: her family home. Timber shutters, cane chairs, warm hallway, guests
+  tea_path: narrow muddy estate footpath between waist-high tea bushes, hill country near Haputale, thick fog
+  veranda: rustic wooden veranda over a misty valley, modest ceramic cups, brass tray
+  bedroom_f: her heritage bedroom. Four-poster bed, tall slatted windows, sheer curtains
+  bedroom_m: his bedroom. Same moonlight, his wife asleep beside him
+  courtyard: open courtyard of a family home at an evening gathering. Hanging lanterns, fairy lights, clay-tile roofs
+  street: wet lane outside the courtyard, distant amber streetlamp, dark foliage
+  cliff: rocky headland above a curved cove
+
+# Colour script: each section's two card tones (sky/top, ground/bottom) plus grading words
+palette:
+  intro:      { tones: ["#1b2340", "#0d1a22"], grade: "indigo and teal, one small amber practical" }
+  hook:       { tones: ["#14202c", "#3a2a18"], grade: "cool moonlight vs warm tungsten, amber is longing" }
+  chorus1:    { tones: ["#1a2438", "#0a1420"], grade: "moon-silver and navy, no warmth" }
+  interlude1: { tones: ["#4a5a50", "#2c3a2e"], grade: "mist green, wet earth, muted tea-leaf gold" }
+  fantasy:    { tones: ["#e0a85a", "#7a5530"], grade: "honey gold, cream, halation, soft flare" }
+  verse1_end: { tones: ["#1a2230", "#0c1018"], grade: "cold desaturated blue-black" }
+  interlude2: { tones: ["#2a1a0a", "#050403"], grade: "black with a single amber flame" }
+  verse2:     { tones: ["#3a2a1a", "#0f1c24"], grade: "warm lantern bokeh trapped in cool teal evening" }
+  rain:       { tones: ["#2a3644", "#141c24"], grade: "slate blue drizzle, amber streetlamp orbs" }
+  final:      { tones: ["#4a3a6a", "#c98a7a"], grade: "violet-blue opening to pale rose-gold, quiet, not happy" }
+  outro:      { tones: ["#e8c2a0", "#9a8a7a"], grade: "pale peach, silver wet sand, fading gold" }
+
+global_suffix: >
+  35mm film still, anamorphic lens, shallow depth of field, subtle film grain,
+  restrained South Asian drama, photorealistic, natural skin texture
+
+rules:
+  - they never touch in reality; the only touch is in the fantasy (5D)
+  - spouses never show their faces; they appear only as a hand, shoulder, sleeve or back (allowed in 2-figure shots 02B1, 06B, 08B, 08D)
+  - fantasy (Scene 5) shows no wedding rings on either of them
+  - no readable handwriting or text in generated footage; letters stay folded or out of focus (the 11E end title is a graphic added in the edit, not generated)
+  - no liquid pours, no close-up tear drops (rain carries the tears), crowds only as bokeh
+  - M+F in one frame only where the story needs it (04C, 05B, 05D, 08C, 10C); otherwise singles
+  - screen direction: tea path, he walks left→right and she walks right→left; dawn, his cliff is frame right and her beach is frame left
+  - key shots composed so a centre 9:16 crop still works (marked viral)
+
+# English meaning shown under each Sinhala lyric on the cards
+lyrics_en:
+  "තහනම් පෙමකට බැඳුණු සුපෙම් යුවතී": "Bound to a forbidden love, dear maiden"
+  "අප අපම රවටනා...": "We deceive ourselves…"
+  "නිම් හිම් නැති දුර සිතුම් සාගරේ": "In an endless ocean of distant thoughts"
+  "රළ පෙළ ඉකි ගසනා": "The waves sob"
+  "රැය නොනිදා ගෙවුනා": "The night passed sleepless"
+  "මා හමුවූවා නම් බිරිඳක් වී ජීවන ගමනේ": "Had I met you as a wife on life's journey"
+  "මිහිරි මෙවන් මතක පෙළක් නෑ හද සන්තානේ": "There'd be no such sweet memories in my heart"
+  "මා අද තනි යහනේ": "Today I lie on a lonely bed"
+  "මා හද අන් තුරුලේ": "My heart is in another's embrace"
+  "රහසින් බැඳුනා නම් කවුරුවත් ජීවන ගමනේ": "If someone binds themselves in secret on life's journey"
+  "නුහුරු හැඟුම් සලිත සිතුම් මා හද කළඹාවී": "Unfamiliar feelings, trembling thoughts stir my heart"
+  "නුහුරට හුරු හුළඟේ": "In a wind grown used to the unfamiliar"
+  "එහෙමයි හිත් හැඬුවේ": "That is how our hearts wept"
+
+# Which voice sings each line (from the lyrics PDF)
+lyrics_singer:
+  "තහනම් පෙමකට බැඳුණු සුපෙම් යුවතී": M
+  "අප අපම රවටනා...": F
+  "නිම් හිම් නැති දුර සිතුම් සාගරේ": M
+  "රළ පෙළ ඉකි ගසනා": F
+  "රැය නොනිදා ගෙවුනා": F
+  "මා හමුවූවා නම් බිරිඳක් වී ජීවන ගමනේ": F
+  "මිහිරි මෙවන් මතක පෙළක් නෑ හද සන්තානේ": M
+  "මා අද තනි යහනේ": F
+  "මා හද අන් තුරුලේ": M
+  "රහසින් බැඳුනා නම් කවුරුවත් ජීවන ගමනේ": F
+  "නුහුරු හැඟුම් සලිත සිතුම් මා හද කළඹාවී": M
+  "නුහුරට හුරු හුළඟේ": F
+  "එහෙමයි හිත් හැඬුවේ": M

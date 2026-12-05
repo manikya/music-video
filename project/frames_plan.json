@@ -1,0 +1,873 @@
+[
+ {
+  "name": "01A_1",
+  "shot": "01A",
+  "t": 2.5,
+  "layout": "mid",
+  "chars": [],
+  "scene": "50mm anamorphic. His fingers rest on the keys of an old upright piano on a cliff edge against violet pre-dawn sky, a handwritten song sheet with unreadable marks on the music stand, rose light at the horizon. Setting: an old upright piano on the rocky cliff edge above the cove at violet dawn, a handwritten song sheet (unreadable) on the music stand, wind. Wind gusting up from below, lifting the corner of the song sheet and pulling at his shirt cuff. Look: indigo and teal, one small amber practical; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture.",
+  "reuse": "project/story_shots/lifelike/01_01A_piano_cliff_dawn.png"
+ },
+ {
+  "name": "01B_1",
+  "shot": "01B",
+  "t": 8,
+  "layout": "mid",
+  "chars": [],
+  "scene": "24mm anamorphic. An extreme-wide aerial shows black swells, a curved cove of boulders, wind-bent palms, and one tiny amber window on the upper-right headland beneath indigo sky. Setting: rocky southern Sri Lankan coast near Mirissa/Tangalle. Black boulders, palms, wet dark sand, humid haze. Low coastal mist drifting over the water. Look: indigo and teal, one small amber practical; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "01C_1",
+  "shot": "01C",
+  "t": 14,
+  "layout": "mid",
+  "chars": [
+   [
+    "F",
+    "everyday"
+   ]
+  ],
+  "scene": "HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing simple off-white cotton long skirt and blouse, or an ankle-length cotton frock with a muted print; small gold stud earrings (no ring, no wedding band). , 35mm anamorphic. In a low wide view, a tiny woman stands at the waterline in profile, her saree end held sideways by wind above mirror-wet sand and shallow foam. Setting: rocky southern Sri Lankan coast near Mirissa/Tangalle. Black boulders, palms, wet dark sand, humid haze. Wind flattening the shallow foam, wet sand reflecting the sky. Look: indigo and teal, one small amber practical; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "01D_1",
+  "shot": "01D",
+  "t": 19.25,
+  "layout": "first",
+  "chars": [
+   [
+    "M",
+    "outdoor"
+   ]
+  ],
+  "scene": "HIM: 30-year-old Sri Lankan man, warm brown skin, oval face, short neatly styled black hair, light even beard stubble, dark brown deep-set eyes; wearing cream cotton shirt and dark trousers; silver round-face wristwatch on left wrist, plain gold wedding band on left ring finger. , 50mm anamorphic. A wide blue-night exterior frames the old headland house, palms and first rain visible around one warm amber window containing a blurred seated male silhouette. Setting: old Sri Lankan walauwa-style house on the headland. Teak window frames, clay-tile roof. Rain starting, wind in the palms beside the house, drops sliding down the cold glass. Look: indigo and teal, one small amber practical; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "01D_2",
+  "shot": "01D",
+  "t": 23.75,
+  "layout": "last",
+  "chars": [
+   [
+    "M",
+    "outdoor"
+   ]
+  ],
+  "scene": "LATER MOMENT of the same shot (same location, light, wardrobe and people). What has changed by now: HIM: 30-year-old Sri Lankan man, warm brown skin, oval face, short neatly styled black hair, light even beard stubble, dark brown deep-set eyes; wearing cream cotton shirt and dark trousers; silver round-face wristwatch on left wrist, plain gold wedding band on left ring finger. , 50mm anamorphic. Last frame of the shot: the glass fills the frame, his shape soft behind the drops. Setting: old Sri Lankan walauwa-style house on the headland. Teak window frames, clay-tile roof. Look: indigo and teal, one small amber practical; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "02A1_1",
+  "shot": "02A1",
+  "t": 28,
+  "layout": "mid",
+  "chars": [
+   [
+    "M",
+    "home"
+   ]
+  ],
+  "scene": "HIM: 30-year-old Sri Lankan man, warm brown skin, oval face, short neatly styled black hair, light even beard stubble, dark brown deep-set eyes; wearing white or striped cotton sarong and a plain white short-sleeved shirt; silver round-face wristwatch on left wrist, plain gold wedding band on left ring finger. , 50mm anamorphic. Through rain-streaked glass, a seated man is held in medium close-up at an old upright piano between amber lamplight and blue moonlight, his hands on the keys, facing the dark sea. Setting: teak desk, brass pahana oil lamp, an old upright piano against the wall with a handwritten song sheet (unreadable) on the music stand, pencil, bookshelf in darkness. Tungsten lamp warming his right cheek, cold moonlight on the left; rain running down the glass. Look: cool moonlight vs warm tungsten, amber is longing; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "02A2_1",
+  "shot": "02A2",
+  "t": 32,
+  "layout": "mid",
+  "chars": [
+   [
+    "M",
+    "home"
+   ]
+  ],
+  "scene": "HIM: 30-year-old Sri Lankan man, warm brown skin, oval face, short neatly styled black hair, light even beard stubble, dark brown deep-set eyes; wearing white or striped cotton sarong and a plain white short-sleeved shirt; silver round-face wristwatch on left wrist, plain gold wedding band on left ring finger. , 85mm anamorphic. A handwritten song sheet with unreadable marks sits on the music stand of an old upright piano beneath a man's ringed hand and pencil, his silver watch and the black window edge visible within a pool of amber light. Setting: teak desk, brass pahana oil lamp, an old upright piano against the wall with a handwritten song sheet (unreadable) on the music stand, pencil, bookshelf in darkness. Lamp light pooling on the piano's dark wood; the dark window and the sea just past the piano edge. Look: cool moonlight vs warm tungsten, amber is longing; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "02B1_1",
+  "shot": "02B1",
+  "t": 35.25,
+  "layout": "mid",
+  "chars": [
+   [
+    "F",
+    "formal"
+   ],
+   [
+    "P",
+    "all"
+   ]
+  ],
+  "scene": "HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing deep maroon silk saree with a gold border, fitted short-sleeved blouse; small gold stud earrings (no ring, no wedding band). HER MOTHER: her mother. Never show her face. Only a hand and shoulder, or out of focus; wearing muted green/grey cotton saree with blouse. , 50mm anamorphic. In a warm doorway, a young woman faces the guests with a composed smile while an unidentified older woman's sleeve and hand rest lightly around her forearm. Setting: her family home. Timber shutters, cane chairs, warm hallway, guests. Guests passing in warm bokeh behind her. Look: cool moonlight vs warm tungsten, amber is longing; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture.",
+  "reuse": "project/story_shots/lifelike/02_02B1_polite_smile.png"
+ },
+ {
+  "name": "02B2_1",
+  "shot": "02B2",
+  "t": 37.75,
+  "layout": "mid",
+  "chars": [
+   [
+    "F",
+    "formal"
+   ]
+  ],
+  "scene": "HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing deep maroon silk saree with a gold border, fitted short-sleeved blouse; small gold stud earrings (no ring, no wedding band). , 85mm anamorphic. A tight doorway close-up holds the woman with chin lowered and gaze down, one gold stud earring catching warm backlight beside a dark frame edge. Setting: her family home. Timber shutters, cane chairs, warm hallway, guests. Warm light on her cheek, the doorway's dark edge cutting the frame. Look: cool moonlight vs warm tungsten, amber is longing; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "03A_1",
+  "shot": "03A",
+  "t": 42,
+  "layout": "mid",
+  "chars": [
+   [
+    "M",
+    "home"
+   ]
+  ],
+  "scene": "HIM: 30-year-old Sri Lankan man, warm brown skin, oval face, short neatly styled black hair, light even beard stubble, dark brown deep-set eyes; wearing white or striped cotton sarong and a plain white short-sleeved shirt; silver round-face wristwatch on left wrist, plain gold wedding band on left ring finger. , 50mm anamorphic. A man's faint reflection stands close to the rain-marked window, suspended over a dark moonlit sea with amber lamp glow behind his shoulder. Setting: old Sri Lankan walauwa-style house on the headland. Teak window frames, clay-tile roof. The last rain streaks across his reflected face, then stop. Look: moon-silver and navy, no warmth; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "03B_1",
+  "shot": "03B",
+  "t": 47.5,
+  "layout": "mid",
+  "chars": [
+   [
+    "F",
+    "everyday"
+   ]
+  ],
+  "scene": "HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing simple off-white cotton long skirt and blouse, or an ankle-length cotton frock with a muted print; small gold stud earrings (no ring, no wedding band). , 35mm anamorphic. At night a young woman in a simple cotton skirt and blouse stands at an open timber shutter window of her room, seen from behind, the dark moonlit sea beyond. Setting: her room in her family home at night. A sea-facing window with timber shutters opening on the moonlit sea, a small table with an old landline telephone (coiled cord), one lamp, bare floorboards. Cool sea air coming in, the shutter edge trembling, moonlight on the floorboards. Look: moon-silver and navy, no warmth; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "03C_1",
+  "shot": "03C",
+  "t": 52.25,
+  "layout": "mid",
+  "chars": [
+   [
+    "F",
+    "everyday"
+   ]
+  ],
+  "scene": "HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing simple off-white cotton long skirt and blouse, or an ankle-length cotton frock with a muted print; small gold stud earrings (no ring, no wedding band). , 40mm anamorphic. At a night window a young woman's profile is lit by silver moonlight, her eyes on the breaking waves far below, one tear on her cheek. Setting: her room in her family home at night. A sea-facing window with timber shutters opening on the moonlit sea, a small table with an old landline telephone (coiled cord), one lamp, bare floorboards. Foam hissing far below, cold air at the glass. Look: moon-silver and navy, no warmth; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture.",
+  "reuse": "project/story_shots/lifelike/03_03C_window_night_sea.png"
+ },
+ {
+  "name": "03D_1",
+  "shot": "03D",
+  "t": 55.75,
+  "layout": "first",
+  "chars": [
+   [
+    "F",
+    "everyday"
+   ]
+  ],
+  "scene": "HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing simple off-white cotton long skirt and blouse, or an ankle-length cotton frock with a muted print; small gold stud earrings (no ring, no wedding band). , 85mm anamorphic. A close three-quarter view holds a young woman with her head against a timber window frame at night, loose hair across her cheek, lips barely parted, moonlight on her face. Setting: her room in her family home at night. A sea-facing window with timber shutters opening on the moonlit sea, a small table with an old landline telephone (coiled cord), one lamp, bare floorboards. Night wind through the open shutters, moonlight on her cheek. Look: moon-silver and navy, no warmth; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "03D_2",
+  "shot": "03D",
+  "t": 58.25,
+  "layout": "last",
+  "chars": [
+   [
+    "F",
+    "everyday"
+   ]
+  ],
+  "scene": "LATER MOMENT of the same shot (same location, light, wardrobe and people). What has changed by now: HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing simple off-white cotton long skirt and blouse, or an ankle-length cotton frock with a muted print; small gold stud earrings (no ring, no wedding band). , 85mm anamorphic. Last frame of the shot: her eyes on the dark horizon, hair across her cheek, her head resting on the frame. Setting: her room in her family home at night. A sea-facing window with timber shutters opening on the moonlit sea, a small table with an old landline telephone (coiled cord), one lamp, bare floorboards. Look: moon-silver and navy, no warmth; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "04A_1",
+  "shot": "04A",
+  "t": 62.25,
+  "layout": "mid",
+  "chars": [
+   [
+    "M",
+    "outdoor"
+   ]
+  ],
+  "scene": "HIM: 30-year-old Sri Lankan man, warm brown skin, oval face, short neatly styled black hair, light even beard stubble, dark brown deep-set eyes; wearing cream cotton shirt and dark trousers; silver round-face wristwatch on left wrist, plain gold wedding band on left ring finger. , 85mm anamorphic. A wide foggy estate path contains a man mid-step with hands in his pockets and head lowered, waist-high wet tea bushes dissolving into grey-green mist. Setting: narrow muddy estate footpath between waist-high tea bushes on a low-country estate in the hills just behind the coast (Matara side), heavy morning mist. Fog so thick the far bushes dissolve. Look: mist green, wet earth, muted tea-leaf gold; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "04B_1",
+  "shot": "04B",
+  "t": 67.5,
+  "layout": "mid",
+  "chars": [
+   [
+    "F",
+    "everyday"
+   ]
+  ],
+  "scene": "HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing simple off-white cotton long skirt and blouse, or an ankle-length cotton frock with a muted print; small gold stud earrings (no ring, no wedding band). , 85mm anamorphic. A wide mirrored path view shows a woman mid-step beneath a saree end over her head, one hand lifting the hem clear of muddy ground. Setting: narrow muddy estate footpath between waist-high tea bushes on a low-country estate in the hills just behind the coast (Matara side), heavy morning mist. Wet tea leaves brushing her saree. Look: mist green, wet earth, muted tea-leaf gold; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "04C_1",
+  "shot": "04C",
+  "t": 71.25,
+  "layout": "first",
+  "chars": [
+   [
+    "M",
+    "outdoor"
+   ],
+   [
+    "F",
+    "everyday"
+   ]
+  ],
+  "scene": "HIM: 30-year-old Sri Lankan man, warm brown skin, oval face, short neatly styled black hair, light even beard stubble, dark brown deep-set eyes; wearing cream cotton shirt and dark trousers; silver round-face wristwatch on left wrist, plain gold wedding band on left ring finger. HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing simple off-white cotton long skirt and blouse, or an ankle-length cotton frock with a muted print; small gold stud earrings (no ring, no wedding band). , 55mm anamorphic. On the narrow muddy tea path the man walks in from the left, eyes fixed ahead, while the woman approaches from the right a few steps away, saree end over her head, both in grey-green fog. Setting: narrow muddy estate footpath between waist-high tea bushes on a low-country estate in the hills just behind the coast (Matara side), heavy morning mist. The path is too narrow; she has to step into the wet bushes to make room. Look: mist green, wet earth, muted tea-leaf gold; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture.",
+  "reuse": "project/story_shots/lifelike/04_04C_pass_in_fog.png"
+ },
+ {
+  "name": "04C_2",
+  "shot": "04C",
+  "t": 73.75,
+  "layout": "last",
+  "chars": [
+   [
+    "M",
+    "outdoor"
+   ],
+   [
+    "F",
+    "everyday"
+   ]
+  ],
+  "scene": "LATER MOMENT of the same shot (same location, light, wardrobe and people). What has changed by now: HIM: 30-year-old Sri Lankan man, warm brown skin, oval face, short neatly styled black hair, light even beard stubble, dark brown deep-set eyes; wearing cream cotton shirt and dark trousers; silver round-face wristwatch on left wrist, plain gold wedding band on left ring finger. HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing simple off-white cotton long skirt and blouse, or an ankle-length cotton frock with a muted print; small gold stud earrings (no ring, no wedding band). , 55mm anamorphic. Last frame of the shot: their backs to each other, a gap of fog between them. Setting: narrow muddy estate footpath between waist-high tea bushes on a low-country estate in the hills just behind the coast (Matara side), heavy morning mist. Look: mist green, wet earth, muted tea-leaf gold; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "04D_1",
+  "shot": "04D",
+  "t": 77,
+  "layout": "mid",
+  "chars": [
+   [
+    "M",
+    "outdoor"
+   ]
+  ],
+  "scene": "HIM: 30-year-old Sri Lankan man, warm brown skin, oval face, short neatly styled black hair, light even beard stubble, dark brown deep-set eyes; wearing cream cotton shirt and dark trousers; silver round-face wristwatch on left wrist, plain gold wedding band on left ring finger. , 85mm anamorphic. A medium close-up catches the man paused mid-step on the foggy path, body facing away and head already angled over his right shoulder into mist. Setting: narrow muddy estate footpath between waist-high tea bushes on a low-country estate in the hills just behind the coast (Matara side), heavy morning mist. Fog drifting between him and the path behind. Look: mist green, wet earth, muted tea-leaf gold; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "04E_1",
+  "shot": "04E",
+  "t": 80.25,
+  "layout": "first",
+  "chars": [
+   [
+    "F",
+    "everyday"
+   ]
+  ],
+  "scene": "HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing simple off-white cotton long skirt and blouse, or an ankle-length cotton frock with a muted print; small gold stud earrings (no ring, no wedding band). , 85mm anamorphic. A woman walks away along the foggy path mid-step, seen in three-quarter back view with her saree end over her head, soft gold breaking through the fog over the empty path behind her. Setting: narrow muddy estate footpath between waist-high tea bushes on a low-country estate in the hills just behind the coast (Matara side), heavy morning mist. The empty fog where he was. Look: mist green, wet earth, muted tea-leaf gold; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "04E_2",
+  "shot": "04E",
+  "t": 82.75,
+  "layout": "last",
+  "chars": [
+   [
+    "F",
+    "everyday"
+   ]
+  ],
+  "scene": "LATER MOMENT of the same shot (same location, light, wardrobe and people). What has changed by now: HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing simple off-white cotton long skirt and blouse, or an ankle-length cotton frock with a muted print; small gold stud earrings (no ring, no wedding band). , 85mm anamorphic. Last frame of the shot: her profile turned back, the fog swallowing the frame to white. Setting: narrow muddy estate footpath between waist-high tea bushes on a low-country estate in the hills just behind the coast (Matara side), heavy morning mist. Look: mist green, wet earth, muted tea-leaf gold; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "05A_1",
+  "shot": "05A",
+  "t": 86.5,
+  "layout": "mid",
+  "chars": [
+   [
+    "F",
+    "fantasy"
+   ]
+  ],
+  "scene": "HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing soft gold/cream saree with a red border; small gold stud earrings (no ring, no wedding band). , 40mm. A ceramic tea cup sits centered on a sunlit wooden table, steam rising around a woman's hand resting beside the cup in warm golden flare. Setting: rustic wooden veranda over a misty valley, modest ceramic cups, brass tray. Golden morning sun and rising steam. Look: honey gold, cream, halation, soft flare; full-frame 16:9 composition, warm halation; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "05B_1",
+  "shot": "05B",
+  "t": 90.25,
+  "layout": "first",
+  "chars": [
+   [
+    "M",
+    "outdoor"
+   ],
+   [
+    "F",
+    "fantasy"
+   ]
+  ],
+  "scene": "HIM: 30-year-old Sri Lankan man, warm brown skin, oval face, short neatly styled black hair, light even beard stubble, dark brown deep-set eyes; wearing cream cotton shirt and dark trousers; silver round-face wristwatch on left wrist; no ring on his hand. HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing soft gold/cream saree with a red border; small gold stud earrings (no ring, no wedding band). , 40mm. Across a veranda table, a woman sits with fingers near her mouth and an open laughing expression, while a man remains softly blurred opposite her against a misty valley. Setting: rustic wooden veranda over a misty valley, modest ceramic cups, brass tray. Sunlit mist in the valley, dust motes in the sun. Look: honey gold, cream, halation, soft flare; full-frame 16:9 composition, warm halation; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "05B_2",
+  "shot": "05B",
+  "t": 92.75,
+  "layout": "last",
+  "chars": [
+   [
+    "M",
+    "outdoor"
+   ],
+   [
+    "F",
+    "fantasy"
+   ]
+  ],
+  "scene": "LATER MOMENT of the same shot (same location, light, wardrobe and people). What has changed by now: HIM: 30-year-old Sri Lankan man, warm brown skin, oval face, short neatly styled black hair, light even beard stubble, dark brown deep-set eyes; wearing cream cotton shirt and dark trousers; silver round-face wristwatch on left wrist; no ring on his hand. HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing soft gold/cream saree with a red border; small gold stud earrings (no ring, no wedding band). , 40mm. Last frame of the shot: her laughing, him blurred in the foreground. Setting: rustic wooden veranda over a misty valley, modest ceramic cups, brass tray. Look: honey gold, cream, halation, soft flare; full-frame 16:9 composition, warm halation; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "05C_1",
+  "shot": "05C",
+  "t": 95,
+  "layout": "mid",
+  "chars": [
+   [
+    "M",
+    "outdoor"
+   ]
+  ],
+  "scene": "HIM: 30-year-old Sri Lankan man, warm brown skin, oval face, short neatly styled black hair, light even beard stubble, dark brown deep-set eyes; wearing cream cotton shirt and dark trousers; silver round-face wristwatch on left wrist; no ring on his hand. , 28mm. A seated man in golden close-up faces the woman across the table, his silver watch resting beside the steaming cup and his shoulders held easy. Setting: rustic wooden veranda over a misty valley, modest ceramic cups, brass tray. Warm sun on his face, steam between them. Look: honey gold, cream, halation, soft flare; full-frame 16:9 composition, warm halation; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "05C2_1",
+  "shot": "05C2",
+  "t": 97.25,
+  "layout": "mid",
+  "chars": [
+   [
+    "F",
+    "fantasy"
+   ],
+   [
+    "M",
+    "outdoor"
+   ]
+  ],
+  "scene": "HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing soft gold/cream saree with a red border; small gold stud earrings (no ring, no wedding band). HIM: 30-year-old Sri Lankan man, warm brown skin, oval face, short neatly styled black hair, light even beard stubble, dark brown deep-set eyes; wearing cream cotton shirt and dark trousers; silver round-face wristwatch on left wrist; no ring on his hand. , 35mm. In golden backlight a man and a woman in a soft gold saree walk hand in hand between trimmed tea rows, she half turned toward him laughing, no ring on his hand. Setting: narrow muddy estate footpath between waist-high tea bushes on a low-country estate in the hills just behind the coast (Matara side), heavy morning mist. Low gold sun through thinning mist, tea leaves brushing their sleeves. Look: honey gold, cream, halation, soft flare; full-frame 16:9 composition, warm halation; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture.",
+  "reuse": "project/story_shots/lifelike/05_05C2_hand_in_hand_tea.png"
+ },
+ {
+  "name": "05C3_1",
+  "shot": "05C3",
+  "t": 99.75,
+  "layout": "mid",
+  "chars": [
+   [
+    "F",
+    "fantasy"
+   ],
+   [
+    "M",
+    "outdoor"
+   ]
+  ],
+  "scene": "HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing soft gold/cream saree with a red border; small gold stud earrings (no ring, no wedding band). HIM: 30-year-old Sri Lankan man, warm brown skin, oval face, short neatly styled black hair, light even beard stubble, dark brown deep-set eyes; wearing cream cotton shirt and dark trousers; silver round-face wristwatch on left wrist; no ring on his hand. , 35mm. On a sunlit veranda over a misty valley a man and a woman in a soft gold saree sit side by side at an old upright piano, his hands on the keys, her head against his shoulder, no ring on his hand. Setting: rustic wooden veranda over a misty valley, modest ceramic cups, brass tray. Warm sun across the keys, mist in the valley behind the railing. Look: honey gold, cream, halation, soft flare; full-frame 16:9 composition, warm halation; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture.",
+  "reuse": "project/story_shots/lifelike/06_05C3_together_at_piano.png"
+ },
+ {
+  "name": "05D_1",
+  "shot": "05D",
+  "t": 102,
+  "layout": "mid",
+  "chars": [
+   [
+    "F",
+    "fantasy"
+   ],
+   [
+    "M",
+    "outdoor"
+   ]
+  ],
+  "scene": "HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing soft gold/cream saree with a red border; small gold stud earrings (no ring, no wedding band). HIM: 30-year-old Sri Lankan man, warm brown skin, oval face, short neatly styled black hair, light even beard stubble, dark brown deep-set eyes; wearing cream cotton shirt and dark trousers; silver round-face wristwatch on left wrist; no ring on his hand. , 60mm. In a sunlit insert, a woman's hand rests across a man's bare wrist and silver watch on the wooden table, their fingers still beneath golden flare. Setting: rustic wooden veranda over a misty valley, modest ceramic cups, brass tray. Sunlight swelling until it washes out the frame. Look: honey gold, cream, halation, soft flare; full-frame 16:9 composition, warm halation; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "06A_1",
+  "shot": "06A",
+  "t": 105.5,
+  "layout": "mid",
+  "chars": [
+   [
+    "F",
+    "nightdress"
+   ]
+  ],
+  "scene": "HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing simple long pale cotton nightdress; small gold stud earrings (no ring, no wedding band). , 40mm anamorphic. A wide moonlit bedroom frames a young woman seated on the edge of a narrow girlhood bed, hands in her lap and one thumb at her gold stud earring, lips softly parted. Setting: her heritage bedroom. Narrow four-poster girlhood bed, tall slatted windows, sheer curtains. Sheer curtains breathing in the night breeze; the quiet, moonlit room around her. Look: cold desaturated blue-black; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "06B_1",
+  "shot": "06B",
+  "t": 110,
+  "layout": "mid",
+  "chars": [
+   [
+    "M",
+    "home"
+   ],
+   [
+    "W",
+    "home"
+   ]
+  ],
+  "scene": "HIM: 30-year-old Sri Lankan man, warm brown skin, oval face, short neatly styled black hair, light even beard stubble, dark brown deep-set eyes; wearing white or striped cotton sarong and a plain white short-sleeved shirt; silver round-face wristwatch on left wrist, plain gold wedding band on left ring finger. HIS WIFE: his wife, early 30s, warm and loving; her face is shown. Kind eyes, an easy smile, dark hair in a bun; a loving partner in a happy marriage, never cold or distant; wearing lavender cotton dress. , 55mm anamorphic. From high above, a woman sleeps curled into a man's chest under moonlit sheet stripes, his arm around her, her peaceful face visible against his shirt. Setting: his bedroom. Same moonlight, his wife asleep curled into his chest, his arm around her. Same cold moonlight; her slow breathing against his chest. Look: cold desaturated blue-black; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture.",
+  "reuse": "project/story_shots/lifelike/07_06B_warm_marriage_bed.png"
+ },
+ {
+  "name": "07A_1",
+  "shot": "07A",
+  "t": 113.25,
+  "layout": "first",
+  "chars": [
+   [
+    "F",
+    "everyday"
+   ]
+  ],
+  "scene": "HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing simple off-white cotton long skirt and blouse, or an ankle-length cotton frock with a muted print; small gold stud earrings (no ring, no wedding band). , 35mm anamorphic. From behind, a woman stands within her open back doorway, one hand on the frame, facing a dark coast and a lone tiny amber light above her shoulder. Setting: rocky southern Sri Lankan coast near Mirissa/Tangalle. Black boulders, palms, wet dark sand, humid haze. The dark coast, every other window black; sea wind pulling at the door curtain. Look: black with a single amber flame; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "07A_2",
+  "shot": "07A",
+  "t": 115.75,
+  "layout": "last",
+  "chars": [
+   [
+    "F",
+    "everyday"
+   ]
+  ],
+  "scene": "LATER MOMENT of the same shot (same location, light, wardrobe and people). What has changed by now: HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing simple off-white cotton long skirt and blouse, or an ankle-length cotton frock with a muted print; small gold stud earrings (no ring, no wedding band). , 35mm anamorphic. Last frame of the shot: her dark silhouette in the doorway, the amber point above her shoulder. Setting: rocky southern Sri Lankan coast near Mirissa/Tangalle. Black boulders, palms, wet dark sand, humid haze. Look: black with a single amber flame; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "07B_1",
+  "shot": "07B",
+  "t": 118.75,
+  "layout": "first",
+  "chars": [
+   [
+    "M",
+    "home"
+   ]
+  ],
+  "scene": "HIM: 30-year-old Sri Lankan man, warm brown skin, oval face, short neatly styled black hair, light even beard stubble, dark brown deep-set eyes; wearing white or striped cotton sarong and a plain white short-sleeved shirt; silver round-face wristwatch on left wrist, plain gold wedding band on left ring finger. , 38mm anamorphic. A macro view shows an oil-lit pencil tip poised over a handwritten song sheet with illegible, out-of-focus marks on a piano music stand, beside a dark electric desk lamp and amber flame. Setting: teak desk, brass pahana oil lamp, an old upright piano against the wall with a handwritten song sheet (unreadable) on the music stand, pencil, bookshelf in darkness. Flame light shivering on the sheet; the dead desk lamp at the edge of the light. Look: black with a single amber flame; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "07B_2",
+  "shot": "07B",
+  "t": 122.25,
+  "layout": "last",
+  "chars": [
+   [
+    "M",
+    "home"
+   ]
+  ],
+  "scene": "LATER MOMENT of the same shot (same location, light, wardrobe and people). What has changed by now: HIM: 30-year-old Sri Lankan man, warm brown skin, oval face, short neatly styled black hair, light even beard stubble, dark brown deep-set eyes; wearing white or striped cotton sarong and a plain white short-sleeved shirt; silver round-face wristwatch on left wrist, plain gold wedding band on left ring finger. , 38mm anamorphic. Last frame of the shot: eyes closed, hand over his mouth, the song sheet and piano keys blurred below. Setting: teak desk, brass pahana oil lamp, an old upright piano against the wall with a handwritten song sheet (unreadable) on the music stand, pencil, bookshelf in darkness. Look: black with a single amber flame; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "07C_1",
+  "shot": "07C",
+  "t": 126,
+  "layout": "mid",
+  "chars": [
+   [
+    "F",
+    "everyday"
+   ]
+  ],
+  "scene": "HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing simple off-white cotton long skirt and blouse, or an ankle-length cotton frock with a muted print; small gold stud earrings (no ring, no wedding band). , 50mm anamorphic. From the sand, a woman stands inside the fully open back doorway with her head lowered, framed by curtain edges and the dark blue beach outside. Setting: her family home. Timber shutters, cane chairs, warm hallway, guests. Wind pushing against the door; the narrowing gap. Look: black with a single amber flame; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "07D_1",
+  "shot": "07D",
+  "t": 130.5,
+  "layout": "mid",
+  "chars": [
+   [
+    "M",
+    "home"
+   ]
+  ],
+  "scene": "HIM: 30-year-old Sri Lankan man, warm brown skin, oval face, short neatly styled black hair, light even beard stubble, dark brown deep-set eyes; wearing white or striped cotton sarong and a plain white short-sleeved shirt; silver round-face wristwatch on left wrist, plain gold wedding band on left ring finger. , 40mm anamorphic. Amber lamplight isolates a man's ringed right hand on the closed lid of an old upright piano, the handwritten song sheet on the music stand above, the varnished wood sharply visible against surrounding darkness. Setting: teak desk, brass pahana oil lamp, an old upright piano against the wall with a handwritten song sheet (unreadable) on the music stand, pencil, bookshelf in darkness. Flame light glinting on the ring and the piano's varnish. Look: black with a single amber flame; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "07E_1",
+  "shot": "07E",
+  "t": 135,
+  "layout": "mid",
+  "chars": [],
+  "scene": "60mm anamorphic. A narrow oil-lamp flame fills the macro frame against black, its soft amber halo contained within a small circle of darkness. Setting: teak desk, brass pahana oil lamp, an old upright piano against the wall with a handwritten song sheet (unreadable) on the music stand, pencil, bookshelf in darkness. The draft, the oil running low. Look: black with a single amber flame; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "08A_1",
+  "shot": "08A",
+  "t": 140.5,
+  "layout": "mid",
+  "chars": [
+   [
+    "F",
+    "formal"
+   ],
+   [
+    "P",
+    "all"
+   ]
+  ],
+  "scene": "HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing deep maroon silk saree with a gold border, fitted short-sleeved blouse; small gold stud earrings (no ring, no wedding band). HER MOTHER: her mother. Never show her face. Only a hand and shoulder, or out of focus; wearing muted green/grey cotton saree with blouse. , 85mm anamorphic. At a lantern-lit courtyard gathering, a young woman stands beside her mother's cropped shoulder, twisting her saree end while soft, faceless guest silhouettes bracket the frame. Setting: open courtyard of a family home at an evening gathering. Hanging lanterns, fairy lights, clay-tile roofs. Guests crossing in front of her, briefly blocking her. Look: warm lantern bokeh trapped in cool teal evening; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "08B_1",
+  "shot": "08B",
+  "t": 146,
+  "layout": "mid",
+  "chars": [
+   [
+    "M",
+    "outdoor"
+   ],
+   [
+    "W",
+    "gathering"
+   ]
+  ],
+  "scene": "HIM: 30-year-old Sri Lankan man, warm brown skin, oval face, short neatly styled black hair, light even beard stubble, dark brown deep-set eyes; wearing cream cotton shirt and dark trousers; silver round-face wristwatch on left wrist, plain gold wedding band on left ring finger. HIS WIFE: his wife, early 30s, warm and loving; her face is shown. Kind eyes, an easy smile, dark hair in a bun; a loving partner in a happy marriage, never cold or distant; wearing elegant teal/blue silk saree with blouse. , 50mm anamorphic. At the party's edge, a laughing woman in a lavender dress with her hair in a bun links her arm through a man's and whispers to him while both laugh. Setting: open courtyard of a family home at an evening gathering. Hanging lanterns, fairy lights, clay-tile roofs. Warm lanterns, clay-tile roofs, guests moving between; his wife's arm through his. Look: warm lantern bokeh trapped in cool teal evening; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "08C_1",
+  "shot": "08C",
+  "t": 149.25,
+  "layout": "first",
+  "chars": [
+   [
+    "M",
+    "outdoor"
+   ],
+   [
+    "F",
+    "formal"
+   ]
+  ],
+  "scene": "HIM: 30-year-old Sri Lankan man, warm brown skin, oval face, short neatly styled black hair, light even beard stubble, dark brown deep-set eyes; wearing cream cotton shirt and dark trousers; silver round-face wristwatch on left wrist, plain gold wedding band on left ring finger. HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing deep maroon silk saree with a gold border, fitted short-sleeved blouse; small gold stud earrings (no ring, no wedding band). , 200mm anamorphic. Over a blurred man's shoulder and a dark hand on a glass, a young woman stands across lantern bokeh with her gaze raised and head slightly lowered. Setting: open courtyard of a family home at an evening gathering. Hanging lanterns, fairy lights, clay-tile roofs. Lantern bokeh and passing guests between them. Look: warm lantern bokeh trapped in cool teal evening; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture.",
+  "reuse": "project/story_shots/lifelike/08_08C_eyes_lock.png"
+ },
+ {
+  "name": "08C_2",
+  "shot": "08C",
+  "t": 151.75,
+  "layout": "last",
+  "chars": [
+   [
+    "M",
+    "outdoor"
+   ],
+   [
+    "F",
+    "formal"
+   ]
+  ],
+  "scene": "LATER MOMENT of the same shot (same location, light, wardrobe and people). What has changed by now: HIM: 30-year-old Sri Lankan man, warm brown skin, oval face, short neatly styled black hair, light even beard stubble, dark brown deep-set eyes; wearing cream cotton shirt and dark trousers; silver round-face wristwatch on left wrist, plain gold wedding band on left ring finger. HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing deep maroon silk saree with a gold border, fitted short-sleeved blouse; small gold stud earrings (no ring, no wedding band). , 200mm anamorphic. Last frame of the shot: her eyes sharp, his shoulder and the still hand on the glass a dark blur at frame right. Setting: open courtyard of a family home at an evening gathering. Hanging lanterns, fairy lights, clay-tile roofs. Look: warm lantern bokeh trapped in cool teal evening; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "08D_1",
+  "shot": "08D",
+  "t": 155,
+  "layout": "mid",
+  "chars": [
+   [
+    "F",
+    "formal"
+   ],
+   [
+    "P",
+    "all"
+   ]
+  ],
+  "scene": "HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing deep maroon silk saree with a gold border, fitted short-sleeved blouse; small gold stud earrings (no ring, no wedding band). HER MOTHER: her mother. Never show her face. Only a hand and shoulder, or out of focus; wearing muted green/grey cotton saree with blouse. , 85mm anamorphic. A young woman stands in shadowed profile with eyes lowered while an unidentified older woman's hand rests on her shoulder, warm lantern rim light outlining her hair. Setting: open courtyard of a family home at an evening gathering. Hanging lanterns, fairy lights, clay-tile roofs. The weight of the hand; a guest wiping across the frame; the warm bokeh between them goes out. Look: warm lantern bokeh trapped in cool teal evening; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "08E_1",
+  "shot": "08E",
+  "t": 158.5,
+  "layout": "mid",
+  "chars": [
+   [
+    "M",
+    "outdoor"
+   ]
+  ],
+  "scene": "HIM: 30-year-old Sri Lankan man, warm brown skin, oval face, short neatly styled black hair, light even beard stubble, dark brown deep-set eyes; wearing cream cotton shirt and dark trousers; silver round-face wristwatch on left wrist, plain gold wedding band on left ring finger. , 85mm anamorphic. A man stands in cool evening shadow at the edge of the gathering, one hand resting still on an untouched glass, his other hand open at his side. Setting: open courtyard of a family home at an evening gathering. Hanging lanterns, fairy lights, clay-tile roofs. The lantern beside him swings away in the breeze; the warmth leaves his face too. Look: warm lantern bokeh trapped in cool teal evening; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "09A_1",
+  "shot": "09A",
+  "t": 161.25,
+  "layout": "first",
+  "chars": [
+   [
+    "F",
+    "formal"
+   ]
+  ],
+  "scene": "HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing deep maroon silk saree with a gold border, fitted short-sleeved blouse; small gold stud earrings (no ring, no wedding band). , 50mm anamorphic. In a wet lane beneath distant courtyard lanterns, a young woman in a deep maroon silk saree stands head lowered in fine diagonal drizzle, her eyes wet and lips trembling. Setting: wet lane outside the courtyard, distant amber streetlamp, dark foliage. Fine diagonal drizzle sparkling against the streetlamp, wet road shining. Look: slate blue drizzle, amber streetlamp orbs; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture.",
+  "reuse": "project/story_shots/lifelike/09_09A_rain_crying.png"
+ },
+ {
+  "name": "09A_2",
+  "shot": "09A",
+  "t": 163.75,
+  "layout": "last",
+  "chars": [
+   [
+    "F",
+    "formal"
+   ]
+  ],
+  "scene": "LATER MOMENT of the same shot (same location, light, wardrobe and people). What has changed by now: HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing deep maroon silk saree with a gold border, fitted short-sleeved blouse; small gold stud earrings (no ring, no wedding band). , 50mm anamorphic. Last frame of the shot: her face upturned into the rain, eyes closed, tears and rain on her cheeks. Setting: wet lane outside the courtyard, distant amber streetlamp, dark foliage. Look: slate blue drizzle, amber streetlamp orbs; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "10A_1",
+  "shot": "10A",
+  "t": 167,
+  "layout": "first",
+  "chars": [
+   [
+    "M",
+    "outdoor"
+   ]
+  ],
+  "scene": "HIM: 30-year-old Sri Lankan man, warm brown skin, oval face, short neatly styled black hair, light even beard stubble, dark brown deep-set eyes; wearing cream cotton shirt and dark trousers; silver round-face wristwatch on left wrist, plain gold wedding band on left ring finger. , 35mm anamorphic. At the violet cliff edge, a man sits in back-profile at an old upright piano with a handwritten song sheet on the stand, the dark cove opening far below. Setting: an old upright piano on the rocky cliff edge above the cove at violet dawn, a handwritten song sheet (unreadable) on the music stand, wind. Strong wind off the sea, violet sky. Look: violet-blue opening to pale rose-gold, quiet, not happy; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "10A_2",
+  "shot": "10A",
+  "t": 171,
+  "layout": "last",
+  "chars": [
+   [
+    "M",
+    "outdoor"
+   ]
+  ],
+  "scene": "LATER MOMENT of the same shot (same location, light, wardrobe and people). What has changed by now: HIM: 30-year-old Sri Lankan man, warm brown skin, oval face, short neatly styled black hair, light even beard stubble, dark brown deep-set eyes; wearing cream cotton shirt and dark trousers; silver round-face wristwatch on left wrist, plain gold wedding band on left ring finger. , 35mm anamorphic. Last frame of the shot: him at the piano at the right third, his hands on the last chord, the cove opening below. Setting: an old upright piano on the rocky cliff edge above the cove at violet dawn, a handwritten song sheet (unreadable) on the music stand, wind. Look: violet-blue opening to pale rose-gold, quiet, not happy; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "10B_1",
+  "shot": "10B",
+  "t": 175.5,
+  "layout": "mid",
+  "chars": [
+   [
+    "F",
+    "everyday"
+   ]
+  ],
+  "scene": "HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing simple off-white cotton long skirt and blouse, or an ankle-length cotton frock with a muted print; small gold stud earrings (no ring, no wedding band). , 50mm anamorphic. A wide dawn shoreline frame holds a woman mid-step along the tide line, arms folded tight across her chest and her long skirt lifted by wind. Setting: rocky southern Sri Lankan coast near Mirissa/Tangalle. Black boulders, palms, wet dark sand, humid haze. Dawn surf sliding up the sand around her feet. Look: violet-blue opening to pale rose-gold, quiet, not happy; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "10C_1",
+  "shot": "10C",
+  "t": 179.5,
+  "layout": "first",
+  "chars": [
+   [
+    "F",
+    "everyday"
+   ]
+  ],
+  "scene": "HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing simple off-white cotton long skirt and blouse, or an ankle-length cotton frock with a muted print; small gold stud earrings (no ring, no wedding band). , 50mm anamorphic. At night a young woman in a simple cotton skirt and blouse sits at a small table beside an old landline telephone with a coiled cord, one lamp lighting her wet face, her hand on the receiver. Setting: her room in her family home at night. A sea-facing window with timber shutters opening on the moonlit sea, a small table with an old landline telephone (coiled cord), one lamp, bare floorboards. One lamp, dark window behind her, the coiled cord trembling in her hand. Look: violet-blue opening to pale rose-gold, quiet, not happy; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "10C_2",
+  "shot": "10C",
+  "t": 182.5,
+  "layout": "last",
+  "chars": [
+   [
+    "F",
+    "everyday"
+   ]
+  ],
+  "scene": "LATER MOMENT of the same shot (same location, light, wardrobe and people). What has changed by now: HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing simple off-white cotton long skirt and blouse, or an ankle-length cotton frock with a muted print; small gold stud earrings (no ring, no wedding band). , 50mm anamorphic. Last frame of the shot: the receiver lifted, her finger on the dial, tears on her cheeks. Setting: her room in her family home at night. A sea-facing window with timber shutters opening on the moonlit sea, a small table with an old landline telephone (coiled cord), one lamp, bare floorboards. Look: violet-blue opening to pale rose-gold, quiet, not happy; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "10D_1",
+  "shot": "10D",
+  "t": 185.25,
+  "layout": "first",
+  "chars": [
+   [
+    "F",
+    "everyday"
+   ]
+  ],
+  "scene": "HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing simple off-white cotton long skirt and blouse, or an ankle-length cotton frock with a muted print; small gold stud earrings (no ring, no wedding band). , 85mm anamorphic. In close-up a young woman holds an old telephone receiver to her ear, her eyes closed and tears on her cheek in warm lamplight. Setting: her room in her family home at night. A sea-facing window with timber shutters opening on the moonlit sea, a small table with an old landline telephone (coiled cord), one lamp, bare floorboards. The faint ring tone in the silence, the lamp ticking. Look: violet-blue opening to pale rose-gold, quiet, not happy; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture.",
+  "reuse": "project/story_shots/lifelike/10_10D_landline_no_answer.png"
+ },
+ {
+  "name": "10D_2",
+  "shot": "10D",
+  "t": 187.75,
+  "layout": "last",
+  "chars": [
+   [
+    "F",
+    "everyday"
+   ]
+  ],
+  "scene": "LATER MOMENT of the same shot (same location, light, wardrobe and people). What has changed by now: HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing simple off-white cotton long skirt and blouse, or an ankle-length cotton frock with a muted print; small gold stud earrings (no ring, no wedding band). , 85mm anamorphic. Last frame of the shot: the receiver still at her ear, her face crumpled with tears. Setting: her room in her family home at night. A sea-facing window with timber shutters opening on the moonlit sea, a small table with an old landline telephone (coiled cord), one lamp, bare floorboards. Look: violet-blue opening to pale rose-gold, quiet, not happy; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "10E_1",
+  "shot": "10E",
+  "t": 190.5,
+  "layout": "mid",
+  "chars": [
+   [
+    "F",
+    "everyday"
+   ]
+  ],
+  "scene": "HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing simple off-white cotton long skirt and blouse, or an ankle-length cotton frock with a muted print; small gold stud earrings (no ring, no wedding band). , 38mm anamorphic. A young woman at night holds an old receiver to her ear and looks out of her window at the dark moonlit sea, her face half lamplit, half silver. Setting: her room in her family home at night. A sea-facing window with timber shutters opening on the moonlit sea, a small table with an old landline telephone (coiled cord), one lamp, bare floorboards. Far surf under the moon, the cord stretched across the table. Look: violet-blue opening to pale rose-gold, quiet, not happy; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "10E2_1",
+  "shot": "10E2",
+  "t": 193.25,
+  "layout": "mid",
+  "chars": [
+   [
+    "F",
+    "everyday"
+   ]
+  ],
+  "scene": "HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing simple off-white cotton long skirt and blouse, or an ankle-length cotton frock with a muted print; small gold stud earrings (no ring, no wedding band). , 70mm anamorphic. An insert of a woman's hand lowering an old landline receiver onto its cradle, the coiled cord hanging, warm lamplight on dark plastic. Setting: her room in her family home at night. A sea-facing window with timber shutters opening on the moonlit sea, a small table with an old landline telephone (coiled cord), one lamp, bare floorboards. The coiled cord swaying, the lamp's glow on the black plastic. Look: violet-blue opening to pale rose-gold, quiet, not happy; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "10F_1",
+  "shot": "10F",
+  "t": 195.75,
+  "layout": "first",
+  "chars": [
+   [
+    "F",
+    "everyday"
+   ]
+  ],
+  "scene": "HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing simple off-white cotton long skirt and blouse, or an ankle-length cotton frock with a muted print; small gold stud earrings (no ring, no wedding band). , 85mm anamorphic. A young woman sits on the floor against a wall in a dark room, knees drawn up and arms around them, a thin line of moonlight across her face and hair. Setting: her room in her family home at night. A sea-facing window with timber shutters opening on the moonlit sea, a small table with an old landline telephone (coiled cord), one lamp, bare floorboards. The dark room, a thin line of moonlight from the window across the floor. Look: violet-blue opening to pale rose-gold, quiet, not happy; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "10F_2",
+  "shot": "10F",
+  "t": 198.25,
+  "layout": "last",
+  "chars": [
+   [
+    "F",
+    "everyday"
+   ]
+  ],
+  "scene": "LATER MOMENT of the same shot (same location, light, wardrobe and people). What has changed by now: HER: 22-year-old Sri Lankan woman, warm brown skin, heart-shaped face, long wavy black hair loosely tied at the nape, dark expressive eyes; wearing simple off-white cotton long skirt and blouse, or an ankle-length cotton frock with a muted print; small gold stud earrings (no ring, no wedding band). , 85mm anamorphic. Last frame of the shot: her forehead down on her knees, moonlight on her hair. Setting: her room in her family home at night. A sea-facing window with timber shutters opening on the moonlit sea, a small table with an old landline telephone (coiled cord), one lamp, bare floorboards. Look: violet-blue opening to pale rose-gold, quiet, not happy; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "11A_1",
+  "shot": "11A",
+  "t": 202.25,
+  "layout": "mid",
+  "chars": [
+   [
+    "M",
+    "home"
+   ],
+   [
+    "D",
+    "home"
+   ],
+   [
+    "W",
+    "home"
+   ],
+   [
+    "S",
+    "home"
+   ]
+  ],
+  "scene": "HIM: 30-year-old Sri Lankan man, warm brown skin, oval face, short neatly styled black hair, light even beard stubble, dark brown deep-set eyes; wearing white or striped cotton sarong and a plain white short-sleeved shirt; silver round-face wristwatch on left wrist, plain gold wedding band on left ring finger. THEIR DAUGHTER (about 6, face shown): his daughter, about 6 years old; warm brown skin, round cheerful face, big dark eyes, black hair in a neat high ponytail; her face is shown; playful and affectionate; wearing pale-yellow cotton frock with a small coral flower print, barefoot, black hair in a neat high ponytail. HIS WIFE: his wife, early 30s, warm and loving; her face is shown. Kind eyes, an easy smile, dark hair in a bun; a loving partner in a happy marriage, never cold or distant; wearing lavender cotton dress. THEIR SON (about 3, face shown): his little son, about 3 years old; warm brown skin, round chubby cheeks, big dark eyes, short black hair; his face is shown; shy and sweet; wearing small pale-blue cotton shirt and dark-blue shorts, barefoot, short black hair. , 35mm anamorphic. A warm dining room at night, a man in a white shirt and sarong in the doorway scoops up a small girl in a cotton frock with two black plaits, his wife in a lavender dress smiling beside a table of dishes, holding the hand of a small boy of about 3 in a pale-blue shirt and shorts. Setting: his dining room at night. A wooden table with rice and curry dishes, a hanging lamp, a doorway, warm family home. Warm lamplight over the dining table, steam rising from the dishes. Look: pale peach, silver wet sand, fading gold; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "11B_1",
+  "shot": "11B",
+  "t": 207.5,
+  "layout": "mid",
+  "chars": [
+   [
+    "M",
+    "home"
+   ],
+   [
+    "W",
+    "home"
+   ],
+   [
+    "D",
+    "home"
+   ],
+   [
+    "S",
+    "home"
+   ]
+  ],
+  "scene": "HIM: 30-year-old Sri Lankan man, warm brown skin, oval face, short neatly styled black hair, light even beard stubble, dark brown deep-set eyes; wearing white or striped cotton sarong and a plain white short-sleeved shirt; silver round-face wristwatch on left wrist, plain gold wedding band on left ring finger. HIS WIFE: his wife, early 30s, warm and loving; her face is shown. Kind eyes, an easy smile, dark hair in a bun; a loving partner in a happy marriage, never cold or distant; wearing lavender cotton dress. THEIR DAUGHTER (about 6, face shown): his daughter, about 6 years old; warm brown skin, round cheerful face, big dark eyes, black hair in a neat high ponytail; her face is shown; playful and affectionate; wearing pale-yellow cotton frock with a small coral flower print, barefoot, black hair in a neat high ponytail. THEIR SON (about 3, face shown): his little son, about 3 years old; warm brown skin, round chubby cheeks, big dark eyes, short black hair; his face is shown; shy and sweet; wearing small pale-blue cotton shirt and dark-blue shorts, barefoot, short black hair. , 35mm anamorphic. At a dining table under a hanging lamp, a man in a white shirt smiles as his wife in a lavender dress serves rice and curry their small daughter with two black plaits laughs while their little boy of about 3 in a pale-blue shirt sits beside his mother. Setting: his dining room at night. A wooden table with rice and curry dishes, a hanging lamp, a doorway, warm family home. Lamplight on the dishes, steam rising. Look: pale peach, silver wet sand, fading gold; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture.",
+  "reuse": "project/story_shots/lifelike/11_11B_family_dinner.png"
+ },
+ {
+  "name": "11C_1",
+  "shot": "11C",
+  "t": 211.5,
+  "layout": "first",
+  "chars": [],
+  "scene": "35mm anamorphic. A high-angle view shows one clear trail of bare footprints ending at mirror-wet sand beside a thin translucent wave, under peach and pale-gold dawn. Setting: rocky southern Sri Lankan coast near Mirissa/Tangalle. Black boulders, palms, wet dark sand, humid haze. Translucent foam over mirror-wet sand. Look: pale peach, silver wet sand, fading gold; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture.",
+  "reuse": "project/story_shots/lifelike/12_11C_footprints_washed.png"
+ },
+ {
+  "name": "11C_2",
+  "shot": "11C",
+  "t": 215,
+  "layout": "mid",
+  "chars": [],
+  "scene": "MIDDLE MOMENT of the same shot (same location, light, wardrobe and people), progressing: A single trail of her bare footprints leads to the water's edge; one gentle wave slides up and smooths them away; we hold on the smooth wet sand — this is the last image. The raised sand edge of one footprint collapses just before the foam smooths it. Translucent foam over mirror-wet sand. Camera: locked off, 35mm anamorphic. Ends on smooth wet sand, no footprints. Pale peach, silver wet sand, fading gold, anamorphic 2.39:1 look, subtle film grain."
+ },
+ {
+  "name": "11C_3",
+  "shot": "11C",
+  "t": 218.5,
+  "layout": "last",
+  "chars": [],
+  "scene": "LATER MOMENT of the same shot (same location, light, wardrobe and people). What has changed by now: 35mm anamorphic. Last frame of the shot: smooth wet sand, no footprints. Setting: rocky southern Sri Lankan coast near Mirissa/Tangalle. Black boulders, palms, wet dark sand, humid haze. Look: pale peach, silver wet sand, fading gold; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "11E_1",
+  "shot": "11E",
+  "t": 222,
+  "layout": "first",
+  "chars": [],
+  "scene": ". A completely black frame holds no visible objects, lettering, or light, preserving the final chord's empty visual space. Setting: rocky southern Sri Lankan coast near Mirissa/Tangalle. Black boulders, palms, wet dark sand, humid haze. -. Look: pale peach, silver wet sand, fading gold; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ },
+ {
+  "name": "11E_2",
+  "shot": "11E",
+  "t": 225.99,
+  "layout": "last",
+  "chars": [],
+  "scene": "LATER MOMENT of the same shot (same location, light, wardrobe and people). What has changed by now: . Last frame of the shot: black. Setting: rocky southern Sri Lankan coast near Mirissa/Tangalle. Black boulders, palms, wet dark sand, humid haze. Look: pale peach, silver wet sand, fading gold; 2.39:1 anamorphic widescreen look, letterboxed composition; 35mm film still, shallow depth of field, subtle film grain, restrained South Asian drama, photorealistic, natural skin texture."
+ }
+]
